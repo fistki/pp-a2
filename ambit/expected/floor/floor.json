@@ -1,0 +1,1090 @@
+{
+ "app-platform-role": {
+  "n": 5600604,
+  "active_days": 273,
+  "actions": {
+   "DescribeInstances": {
+    "share": 0.2373771425582247,
+    "1h": {
+     "level": 204.0,
+     "days": 258.0416666676667,
+     "k_30d": 30.0,
+     "k_7d": 4.0
+    },
+    "n_regime": 0,
+    "n_transient": 0,
+    "event_rule": "excess >= max(10, 25% of level)",
+    "1m": {
+     "level": 17.0,
+     "days": 258.05902777877776,
+     "k_30d": 18.0,
+     "k_7d": 3.0
+    }
+   },
+   "ListTagsForResource": {
+    "share": 0.09068720455883415,
+    "1h": {
+     "level": 74.0,
+     "days": 258.0416666676667,
+     "k_30d": 99.0,
+     "k_7d": 25.5
+    },
+    "n_regime": 30,
+    "n_transient": 30,
+    "event_rule": "excess >= max(10, 25% of level)",
+    "1m": {
+     "level": 6.0,
+     "days": 258.02430555655553,
+     "k_30d": 103.0,
+     "k_7d": 70.0
+    }
+   },
+   "Decrypt": {
+    "share": 0.03968346226946974,
+    "1h": {
+     "level": 36.0,
+     "days": 258.0416666676667,
+     "k_30d": 7.0,
+     "k_7d": 3.0
+    },
+    "n_regime": 3,
+    "n_transient": 1,
+    "event_rule": "excess >= max(10, 25% of level)",
+    "1m": {
+     "level": 6.0,
+     "days": 258.05555555655553,
+     "k_30d": 6.0,
+     "k_7d": 3.0
+    }
+   },
+   "ListTags20170331": {
+    "share": 0.03967515898709919,
+    "1h": {
+     "level": 36.0,
+     "days": 258.0416666676667,
+     "k_30d": 7.0,
+     "k_7d": 1.5
+    },
+    "n_regime": 2,
+    "n_transient": 1,
+    "event_rule": "excess >= max(10, 25% of level)",
+    "1m": {
+     "level": 6.0,
+     "days": 258.05555555655553,
+     "k_30d": 5.0,
+     "k_7d": 2.0
+    }
+   },
+   "ListTasks": {
+    "share": 0.028509527601356093,
+    "1h": {
+     "level": 24.0,
+     "days": 257.8333333343333,
+     "k_30d": 8.5,
+     "k_7d": 2.0
+    },
+    "n_regime": 5,
+    "n_transient": 0,
+    "event_rule": "excess >= max(10, 25% of level)",
+    "1m": {
+     "level": 4.0,
+     "days": 257.8472222232222,
+     "k_30d": 5.0,
+     "k_7d": 0.5
+    }
+   },
+   "ListClusters": {
+    "share": 0.02530363027808523,
+    "1h": {
+     "level": 8.0,
+     "days": 258.0416666676667,
+     "k_30d": 86.0,
+     "k_7d": 84.0
+    },
+    "n_regime": 0,
+    "n_transient": 1031,
+    "event_rule": "excess >= max(10, 25% of level)",
+    "1m": {
+     "level": 1.0,
+     "days": 258.05555555655553,
+     "k_30d": 84.0,
+     "k_7d": 51.0
+    }
+   },
+   "DescribeTasks": {
+    "share": 0.024735685763939343,
+    "1h": {
+     "level": 24.0,
+     "days": 256.750000001,
+     "k_30d": 6.5,
+     "k_7d": 1.5
+    },
+    "n_regime": 4,
+    "n_transient": 0,
+    "event_rule": "excess >= max(10, 25% of level)",
+    "1m": {
+     "level": 4.0,
+     "days": 256.7631944454444,
+     "k_30d": 5.0,
+     "k_7d": 1.5
+    }
+   },
+   "DescribeSubnets": {
+    "share": 0.019875774592454144,
+    "1h": {
+     "level": 17.0,
+     "days": 258.000000001,
+     "k_30d": 16.0,
+     "k_7d": 1.0
+    },
+    "n_regime": 0,
+    "n_transient": 7,
+    "event_rule": "excess >= max(10, 25% of level)",
+    "1m": {
+     "level": 17.0,
+     "days": 258.000000001,
+     "k_30d": 2.0,
+     "k_7d": 1.0
+    }
+   },
+   "DescribeVpcs": {
+    "share": 0.019873283607742976,
+    "1h": {
+     "level": 17.0,
+     "days": 258.000000001,
+     "k_30d": 17.0,
+     "k_7d": 2.0
+    },
+    "n_regime": 0,
+    "n_transient": 7,
+    "event_rule": "excess >= max(10, 25% of level)",
+    "1m": {
+     "level": 17.0,
+     "days": 258.000000001,
+     "k_30d": 2.0,
+     "k_7d": 1.0
+    }
+   },
+   "DescribeRouteTables": {
+    "share": 0.019869547130676228,
+    "1h": {
+     "level": 17.0,
+     "days": 258.000000001,
+     "k_30d": 17.0,
+     "k_7d": 2.0
+    },
+    "n_regime": 0,
+    "n_transient": 7,
+    "event_rule": "excess >= max(10, 25% of level)",
+    "1m": {
+     "level": 17.0,
+     "days": 258.000000001,
+     "k_30d": 3.0,
+     "k_7d": 2.0
+    }
+   },
+   "DescribeNetworkAcls": {
+    "share": 0.01986373483301684,
+    "1h": {
+     "level": 17.0,
+     "days": 258.0416666676667,
+     "k_30d": 3.0,
+     "k_7d": 1.0
+    },
+    "n_regime": 0,
+    "n_transient": 3,
+    "event_rule": "excess >= max(10, 25% of level)",
+    "1m": {
+     "level": 17.0,
+     "days": 258.0416666676667,
+     "k_30d": 3.0,
+     "k_7d": 1.0
+    }
+   },
+   "DescribeSecurityGroups": {
+    "share": 0.019827407972645667,
+    "1h": {
+     "level": 17.0,
+     "days": 258.000000001,
+     "k_30d": 3.0,
+     "k_7d": 2.0
+    },
+    "n_regime": 0,
+    "n_transient": 6,
+    "event_rule": "excess >= max(10, 25% of level)",
+    "1m": {
+     "level": 17.0,
+     "days": 258.000000001,
+     "k_30d": 2.0,
+     "k_7d": 1.0
+    }
+   },
+   "DescribeInternetGateways": {
+    "share": 0.019824294241756708,
+    "1h": {
+     "level": 17.0,
+     "days": 258.000000001,
+     "k_30d": 2.0,
+     "k_7d": 2.0
+    },
+    "n_regime": 0,
+    "n_transient": 6,
+    "event_rule": "excess >= max(10, 25% of level)",
+    "1m": {
+     "level": 17.0,
+     "days": 258.000000001,
+     "k_30d": 2.0,
+     "k_7d": 1.0
+    }
+   },
+   "DescribeDBInstances": {
+    "share": 0.017178453314379706,
+    "1h": {
+     "level": 12.0,
+     "days": 258.0416666676667,
+     "k_30d": 18.0,
+     "k_7d": 17.0
+    },
+    "n_regime": 0,
+    "n_transient": 978,
+    "event_rule": "excess >= max(10, 25% of level)",
+    "1m": {
+     "level": 1.0,
+     "days": 258.05902777877776,
+     "k_30d": 17.0,
+     "k_7d": 17.0
+    }
+   },
+   "ListFunctions20150331": {
+    "share": 0.01656089668806976,
+    "1h": {
+     "level": 12.0,
+     "days": 258.0416666676667,
+     "k_30d": 34.0,
+     "k_7d": 17.0
+    },
+    "n_regime": 0,
+    "n_transient": 976,
+    "event_rule": "excess >= max(10, 25% of level)",
+    "1m": {
+     "level": 2.0,
+     "days": 258.05555555655553,
+     "k_30d": 17.0,
+     "k_7d": 17.0
+    }
+   },
+   "GetCallerIdentity": {
+    "share": 0.013965498201093874,
+    "1h": {
+     "level": 12.0,
+     "days": 258.0416666676667,
+     "k_30d": 2.0,
+     "k_7d": 1.0
+    },
+    "n_regime": 0,
+    "n_transient": 0,
+    "event_rule": "excess >= max(10, 25% of level)",
+    "1m": {
+     "level": 1.0,
+     "days": 258.05902777877776,
+     "k_30d": 2.0,
+     "k_7d": 1.0
+    }
+   },
+   "GetResources": {
+    "share": 0.013207616102721568,
+    "1h": {
+     "level": 12.0,
+     "days": 258.0416666676667,
+     "k_30d": 3.0,
+     "k_7d": 0.5
+    },
+    "n_regime": 0,
+    "n_transient": 0,
+    "event_rule": "excess >= max(10, 25% of level)",
+    "1m": {
+     "level": 2.0,
+     "days": 258.05555555655553,
+     "k_30d": 3.0,
+     "k_7d": 0.5
+    }
+   },
+   "GetMethod": {
+    "share": 0.013207408520662304,
+    "1h": {
+     "level": 12.0,
+     "days": 258.0416666676667,
+     "k_30d": 3.0,
+     "k_7d": 0.5
+    },
+    "n_regime": 0,
+    "n_transient": 0,
+    "event_rule": "excess >= max(10, 25% of level)",
+    "1m": {
+     "level": 2.0,
+     "days": 258.05555555655553,
+     "k_30d": 3.0,
+     "k_7d": 0.5
+    }
+   },
+   "GetStages": {
+    "share": 0.013206578192425248,
+    "1h": {
+     "level": 12.0,
+     "days": 258.0416666676667,
+     "k_30d": 3.0,
+     "k_7d": 0.5
+    },
+    "n_regime": 0,
+    "n_transient": 0,
+    "event_rule": "excess >= max(10, 25% of level)",
+    "1m": {
+     "level": 2.0,
+     "days": 258.05555555655553,
+     "k_30d": 3.0,
+     "k_7d": 0.5
+    }
+   },
+   "DescribeVolumes": {
+    "share": 0.012881504687618062,
+    "1h": {
+     "level": 6.0,
+     "days": 258.0416666676667,
+     "k_30d": 28.0,
+     "k_7d": 17.0
+    },
+    "n_regime": 0,
+    "n_transient": 996,
+    "event_rule": "excess >= max(10, 25% of level)",
+    "1m": {
+     "level": 1.0,
+     "days": 258.05555555655553,
+     "k_30d": 17.0,
+     "k_7d": 17.0
+    }
+   },
+   "ListResourceTags": {
+    "share": 0.01196689813450155,
+    "1h": {
+     "level": 11.0,
+     "days": 258.0416666676667,
+     "k_30d": 13.0,
+     "k_7d": 0.5
+    },
+    "n_regime": 0,
+    "n_transient": 9,
+    "event_rule": "excess >= max(10, 25% of level)",
+    "1m": {
+     "level": 11.0,
+     "days": 258.0416666676667,
+     "k_30d": 13.0,
+     "k_7d": 4.0
+    }
+   },
+   "GetBucketTagging": {
+    "share": 0.011674830177117316,
+    "1h": {
+     "level": 10.0,
+     "days": 258.0416666676667,
+     "k_30d": 12.0,
+     "k_7d": 0.5
+    },
+    "n_regime": 0,
+    "n_transient": 10,
+    "event_rule": "excess >= max(10, 25% of level)",
+    "1m": {
+     "level": 10.0,
+     "days": 258.0416666676667,
+     "k_30d": 1.5,
+     "k_7d": 0.5
+    }
+   },
+   "GetRestApis": {
+    "share": 0.010233172775529894,
+    "1h": {
+     "level": 6.0,
+     "days": 258.0416666676667,
+     "k_30d": 34.0,
+     "k_7d": 17.0
+    },
+    "n_regime": 0,
+    "n_transient": 1030,
+    "event_rule": "excess >= max(10, 25% of level)",
+    "1m": {
+     "level": 1.0,
+     "days": 258.05555555655553,
+     "k_30d": 17.0,
+     "k_7d": 17.0
+    }
+   },
+   "DescribeAddresses": {
+    "share": 0.010192071527795653,
+    "1h": {
+     "level": 6.0,
+     "days": 258.0416666676667,
+     "k_30d": 34.0,
+     "k_7d": 17.0
+    },
+    "n_regime": 0,
+    "n_transient": 1030,
+    "event_rule": "excess >= max(10, 25% of level)",
+    "1m": {
+     "level": 1.0,
+     "days": 258.05555555655553,
+     "k_30d": 17.0,
+     "k_7d": 17.0
+    }
+   },
+   "DescribeDBClusters": {
+    "share": 0.010054029458385193,
+    "1h": {
+     "level": 6.0,
+     "days": 258.0416666676667,
+     "k_30d": 34.0,
+     "k_7d": 17.0
+    },
+    "n_regime": 0,
+    "n_transient": 1030,
+    "event_rule": "excess >= max(10, 25% of level)",
+    "1m": {
+     "level": 1.0,
+     "days": 258.05555555655553,
+     "k_30d": 17.0,
+     "k_7d": 17.0
+    }
+   }
+  },
+  "freq": "DescribeInstances",
+  "co_share": null
+ },
+ "service-role-ecs": {
+  "n": 2983664,
+  "active_days": 268,
+  "actions": {
+   "DescribeTargetHealth": {
+    "share": 0.8064006527018822,
+    "1h": {
+     "level": 315.0,
+     "days": 248.04166666766665,
+     "k_30d": 519.0,
+     "k_7d": 379.0
+    },
+    "n_regime": 61,
+    "n_transient": 14,
+    "event_rule": "excess >= max(10, 25% of level)",
+    "1m": {
+     "level": 6.0,
+     "days": 248.04652777877777,
+     "k_30d": 20.0,
+     "k_7d": 12.0
+    }
+   },
+   "DescribeTargetGroups": {
+    "share": 0.18190611718275654,
+    "1h": {
+     "level": 3.0,
+     "days": 244.83333333433333,
+     "k_30d": 477.0,
+     "k_7d": 380.0
+    },
+    "n_regime": 2,
+    "n_transient": 76,
+    "event_rule": "excess >= max(10, 25% of level)",
+    "1m": {
+     "level": 6.0,
+     "days": 244.83680555655553,
+     "k_30d": 18.0,
+     "k_7d": 11.0
+    }
+   }
+  },
+  "freq": "DescribeTargetHealth",
+  "co_share": 0.14666666666666667
+ },
+ "admin-sso-role": {
+  "n": 668240,
+  "active_days": 228,
+  "actions": {
+   "UpdateInstanceInformation": {
+    "share": 0.6946093533925505,
+    "1h": {
+     "level": 14.0,
+     "days": 212.66666666766665,
+     "k_30d": 1071.0,
+     "k_7d": 1064.0
+    },
+    "n_regime": 11,
+    "n_transient": 3,
+    "event_rule": "excess >= max(10, 25% of level)",
+    "1m": {
+     "level": 1.0,
+     "days": 212.68958333433332,
+     "k_30d": 20.0,
+     "k_7d": 4.0
+    }
+   },
+   "ListInstanceAssociations": {
+    "share": 0.29784592823191164,
+    "1h": {
+     "level": 6.0,
+     "days": 212.66666666766665,
+     "k_30d": 2.0,
+     "k_7d": 1.0
+    },
+    "n_regime": 2,
+    "n_transient": 0,
+    "event_rule": "excess >= max(10, 25% of level)",
+    "1m": {
+     "level": 1.0,
+     "days": 212.68333333433333,
+     "k_30d": 3.0,
+     "k_7d": 2.0
+    }
+   }
+  },
+  "freq": "UpdateInstanceInformation",
+  "co_share": 0.0
+ },
+ "secaudit-role-b": {
+  "n": 187360,
+  "active_days": 34,
+  "actions": {
+   "DescribeTaskDefinition": {
+    "share": 0.27681124303368065,
+    "1m": {
+     "level": 278.0,
+     "days": 40.900000000999995,
+     "k_30d": 147.0,
+     "k_7d": 97.0
+    }
+   },
+   "GetServiceLastAccessedDetails": {
+    "share": 0.07526586436206015
+   },
+   "Search": {
+    "share": 0.05309748808658428
+   },
+   "ListAttachedRolePolicies": {
+    "share": 0.05119134157176319,
+    "1m": {
+     "level": 44.0,
+     "days": 33.993055556555554,
+     "k_30d": 44.5,
+     "k_7d": 14.5
+    }
+   },
+   "GetPolicyVersion": {
+    "share": 0.03429986807743047
+   },
+   "GetRole": {
+    "share": 0.026976819319925693
+   },
+   "ListRolePolicies": {
+    "share": 0.02620143768677813
+   },
+   "ListRoleTags": {
+    "share": 0.022857604393829254
+   },
+   "FilterLogEvents": {
+    "share": 0.022776835473709716
+   },
+   "GetBucketLocation": {
+    "share": 0.019013003796139245,
+    "1m": {
+     "level": 13.0,
+     "days": 41.03194444544444,
+     "k_30d": 10.0,
+     "k_7d": 10.0
+    }
+   },
+   "GetBucketPublicAccessBlock": {
+    "share": 0.01844762135530248,
+    "1m": {
+     "level": 12.5,
+     "days": 41.03194444544444,
+     "k_30d": 11.0,
+     "k_7d": 11.0
+    }
+   },
+   "DescribeStacks": {
+    "share": 0.011162264760520152
+   },
+   "GetRolePolicy": {
+    "share": 0.011135341787146973
+   },
+   "ListAttachedUserPolicies": {
+    "share": 0.01047303664216676
+   },
+   "ListMFADevices": {
+    "share": 0.01047303664216676
+   }
+  },
+  "freq": "DescribeTaskDefinition",
+  "co_share": null
+ },
+ "service-role-autoscaling": {
+  "n": 59597,
+  "active_days": 210,
+  "actions": {
+   "DescribeInstanceStatus": {
+    "share": 0.3980103882384013,
+    "1h": {
+     "level": 30.0,
+     "days": 56.91666666766666,
+     "k_30d": 38.0,
+     "k_7d": 32.0
+    },
+    "n_regime": 1,
+    "n_transient": 2,
+    "event_rule": "excess >= max(10, 25% of level)",
+    "1m": {
+     "level": 1.0,
+     "days": 56.87847222322222,
+     "k_30d": 3.0,
+     "k_7d": 2.0
+    }
+   },
+   "DescribeTargetHealth": {
+    "share": 0.33661413856853595,
+    "1h": {
+     "level": 30.0,
+     "days": 27.375000001,
+     "k_30d": 35.0,
+     "k_7d": 34.0
+    },
+    "n_regime": 1,
+    "n_transient": 0,
+    "event_rule": "excess >= max(10, 25% of level)",
+    "1m": {
+     "level": 1.0,
+     "days": 27.333333334333332,
+     "k_30d": 2.0,
+     "k_7d": 2.0
+    }
+   },
+   "PutMetricAlarm": {
+    "share": 0.11104850779117881,
+    "1h": {
+     "level": 2.0,
+     "days": 190.250000001,
+     "k_30d": 3.0,
+     "k_7d": 3.0
+    },
+    "n_regime": 0,
+    "n_transient": 0,
+    "event_rule": "excess >= max(10, 25% of level)",
+    "1m": {
+     "level": 2.0,
+     "days": 162.95833333433333,
+     "k_30d": 0.0,
+     "k_7d": 0.0
+    }
+   },
+   "DescribeInstances": {
+    "share": 0.1102561845232855,
+    "1h": {
+     "level": 1.0,
+     "days": 227.750000001,
+     "k_30d": 7.0,
+     "k_7d": 3.0
+    },
+    "n_regime": 0,
+    "n_transient": 4,
+    "event_rule": "excess >= max(10, 25% of level)",
+    "1m": {
+     "level": 1.0,
+     "days": 227.67638888988887,
+     "k_30d": 2.0,
+     "k_7d": 1.0
+    }
+   },
+   "DescribeLaunchTemplateVersions": {
+    "share": 0.026058631921824105,
+    "1m": {
+     "level": 5.0,
+     "days": 25.988888889888887,
+     "k_30d": 8.0,
+     "k_7d": 5.0
+    }
+   },
+   "RunInstances": {
+    "share": 0.011849634650937583,
+    "1m": {
+     "level": 1.0,
+     "days": 12.979861112111111,
+     "k_30d": 3.0,
+     "k_7d": 2.0
+    }
+   }
+  },
+  "freq": "DescribeInstanceStatus",
+  "co_share": 0.0
+ },
+ "analytics-lambda-role": {
+  "n": 48766,
+  "active_days": 306,
+  "actions": {
+   "CreateLogStream": {
+    "share": 0.5112768736186458,
+    "1h": {
+     "level": 4.0,
+     "days": 290.9583333343333,
+     "k_30d": 62.0,
+     "k_7d": 10.0
+    },
+    "n_regime": 4,
+    "n_transient": 37,
+    "event_rule": "excess >= max(10, 25% of level)",
+    "1m": {
+     "level": 1.0,
+     "days": 290.96319444544446,
+     "k_30d": 15.0,
+     "k_7d": 4.0
+    }
+   },
+   "Decrypt": {
+    "share": 0.48872312638135423,
+    "1h": {
+     "level": 4.0,
+     "days": 290.9583333343333,
+     "k_30d": 40.0,
+     "k_7d": 9.5
+    },
+    "n_regime": 8,
+    "n_transient": 27,
+    "event_rule": "excess >= max(10, 25% of level)",
+    "1m": {
+     "level": 1.0,
+     "days": 290.9638888898889,
+     "k_30d": 10.0,
+     "k_7d": 4.0
+    }
+   }
+  },
+  "freq": "CreateLogStream",
+  "co_share": 0.0975609756097561
+ },
+ "secaudit-role": {
+  "n": 24091,
+  "active_days": 51,
+  "actions": {
+   "UpdateInstanceInformation": {
+    "share": 0.6990092710416288,
+    "1h": {
+     "level": 14.0,
+     "days": 36.125000001,
+     "k_30d": 1.0,
+     "k_7d": 1.0
+    },
+    "n_regime": 0,
+    "n_transient": 0,
+    "event_rule": "excess >= max(10, 25% of level)",
+    "1m": {
+     "level": 1.0,
+     "days": 36.106250001,
+     "k_30d": 1.0,
+     "k_7d": 1.0
+    }
+   },
+   "ListInstanceAssociations": {
+    "share": 0.29962734048354844,
+    "1h": {
+     "level": 6.0,
+     "days": 36.125000001,
+     "k_30d": 1.0,
+     "k_7d": 1.0
+    },
+    "n_regime": 0,
+    "n_transient": 0,
+    "event_rule": "excess >= max(10, 25% of level)",
+    "1m": {
+     "level": 1.0,
+     "days": 36.09722222322222,
+     "k_30d": 1.0,
+     "k_7d": 1.0
+    }
+   }
+  },
+  "freq": "UpdateInstanceInformation",
+  "co_share": null
+ },
+ "ecs-task-exec-role": {
+  "n": 50389,
+  "active_days": 122,
+  "actions": {
+   "GetDownloadUrlForLayer": {
+    "share": 0.5951700741005267,
+    "1h": {
+     "level": 22.0,
+     "days": 244.83333333433333,
+     "k_30d": 77.0,
+     "k_7d": 28.0
+    },
+    "n_regime": 10,
+    "n_transient": 105,
+    "event_rule": "excess >= max(10, 25% of level)",
+    "1m": {
+     "level": 11.0,
+     "days": 244.837500001,
+     "k_30d": 10.0,
+     "k_7d": 0.5
+    }
+   },
+   "BatchGetImage": {
+    "share": 0.2902865815552183,
+    "1h": {
+     "level": 12.0,
+     "days": 244.83333333433333,
+     "k_30d": 40.0,
+     "k_7d": 15.0
+    },
+    "n_regime": 33,
+    "n_transient": 52,
+    "event_rule": "excess >= max(10, 25% of level)",
+    "1m": {
+     "level": 6.0,
+     "days": 244.837500001,
+     "k_30d": 5.0,
+     "k_7d": 0.5
+    }
+   },
+   "CreateLogStream": {
+    "share": 0.057985894116596735,
+    "1h": {
+     "level": 2.0,
+     "days": 244.83333333433333,
+     "k_30d": 8.0,
+     "k_7d": 4.0
+    },
+    "n_regime": 0,
+    "n_transient": 4,
+    "event_rule": "excess >= max(10, 25% of level)",
+    "1m": {
+     "level": 1.0,
+     "days": 244.837500001,
+     "k_30d": 2.0,
+     "k_7d": 1.0
+    }
+   },
+   "GetAuthorizationToken": {
+    "share": 0.05655745022765824,
+    "1h": {
+     "level": 2.0,
+     "days": 244.83333333433333,
+     "k_30d": 8.0,
+     "k_7d": 4.0
+    },
+    "n_regime": 0,
+    "n_transient": 4,
+    "event_rule": "excess >= max(10, 25% of level)",
+    "1m": {
+     "level": 1.0,
+     "days": 244.837500001,
+     "k_30d": 2.0,
+     "k_7d": 1.0
+    }
+   }
+  },
+  "freq": "GetDownloadUrlForLayer",
+  "co_share": 0.10434782608695652
+ },
+ "service-role-devopsguru": {
+  "n": 18751,
+  "active_days": 262,
+  "actions": {
+   "GetResources": {
+    "share": 0.6622642668468579,
+    "1h": {
+     "level": 2.0,
+     "days": 246.95833333433333,
+     "k_30d": 0.0,
+     "k_7d": 0.0
+    },
+    "n_regime": 0,
+    "n_transient": 0,
+    "event_rule": "excess >= max(10, 25% of level)",
+    "1m": {
+     "level": 2.0,
+     "days": 246.95833333433333,
+     "k_30d": 0.0,
+     "k_7d": 0.0
+    }
+   },
+   "DescribeAutoScalingGroups": {
+    "share": 0.33429571841022176,
+    "1h": {
+     "level": 1.0,
+     "days": 246.95833333433333,
+     "k_30d": 0.0,
+     "k_7d": 0.0
+    },
+    "n_regime": 0,
+    "n_transient": 0,
+    "event_rule": "excess >= max(10, 25% of level)",
+    "1m": {
+     "level": 1.0,
+     "days": 246.95833333433333,
+     "k_30d": 0.0,
+     "k_7d": 0.0
+    }
+   }
+  },
+  "freq": "GetResources",
+  "co_share": null
+ },
+ "secaudit-admin": {
+  "n": 5708,
+  "active_days": 22,
+  "actions": {}
+ },
+ "logproc-lambda-role": {
+  "n": 3341,
+  "active_days": 23,
+  "actions": {}
+ },
+ "backend-codedeploy-role": {
+  "n": 1403,
+  "active_days": 9,
+  "actions": {}
+ },
+ "service-role-sso": {
+  "n": 768,
+  "active_days": 132,
+  "actions": {
+   "ListDelegatedAdministrators": {
+    "share": 0.5166002656042497,
+    "1h": {
+     "level": 1.0,
+     "days": 126.000000001,
+     "k_30d": 2.0,
+     "k_7d": 2.0
+    },
+    "n_regime": 0,
+    "n_transient": 0,
+    "event_rule": "excess >= max(10, 25% of level)",
+    "1m": {
+     "level": 1.0,
+     "days": 126.00277777877778,
+     "k_30d": 0.0,
+     "k_7d": 0.0
+    }
+   },
+   "ListAttachedRolePolicies": {
+    "share": 0.09694555112881806
+   },
+   "ListRolePolicies": {
+    "share": 0.09694555112881806
+   },
+   "DeleteRole": {
+    "share": 0.09694555112881806
+   },
+   "DetachRolePolicy": {
+    "share": 0.09694555112881806
+   },
+   "GetRole": {
+    "share": 0.09561752988047809
+   }
+  },
+  "freq": "ListDelegatedAdministrators",
+  "co_share": null
+ },
+ "service-role-elb": {
+  "n": 337,
+  "active_days": 139,
+  "actions": {
+   "DeleteNetworkInterface": {
+    "share": 0.4014084507042254,
+    "1h": {
+     "level": 2.0,
+     "days": 288.875000001,
+     "k_30d": 4.0,
+     "k_7d": 2.0
+    },
+    "n_regime": 0,
+    "n_transient": 0,
+    "event_rule": "excess >= max(10, 25% of level)"
+   },
+   "CreateNetworkInterface": {
+    "share": 0.24295774647887325,
+    "1h": {
+     "level": 1.0,
+     "days": 288.875000001,
+     "k_30d": 5.0,
+     "k_7d": 2.0
+    },
+    "n_regime": 0,
+    "n_transient": 0,
+    "event_rule": "excess >= max(10, 25% of level)"
+   },
+   "DescribeVpcs": {
+    "share": 0.24295774647887325,
+    "1h": {
+     "level": 1.0,
+     "days": 88.000000001,
+     "k_30d": 2.0,
+     "k_7d": 2.0
+    },
+    "n_regime": 0,
+    "n_transient": 0,
+    "event_rule": "excess >= max(10, 25% of level)"
+   },
+   "AllocateAddress": {
+    "share": 0.04929577464788732
+   },
+   "AssociateAddress": {
+    "share": 0.04929577464788732
+   },
+   "ModifyNetworkInterfaceAttribute": {
+    "share": 0.014084507042253521
+   }
+  },
+  "freq": "DeleteNetworkInterface",
+  "co_share": null
+ },
+ "service-role-eks": {
+  "n": 6236,
+  "active_days": 2,
+  "actions": {}
+ },
+ "marketplace-resolve-role-1": {
+  "n": 195,
+  "active_days": 13,
+  "actions": {}
+ },
+ "marketplace-lambda-role": {
+  "n": 19980,
+  "active_days": 27,
+  "actions": {}
+ },
+ "monitoring-role-rds": {
+  "n": 152,
+  "active_days": 20,
+  "actions": {}
+ },
+ "service-role-rds": {
+  "n": 105,
+  "active_days": 18,
+  "actions": {}
+ },
+ "marketplace-resolve-role-test": {
+  "n": 124,
+  "active_days": 8,
+  "actions": {}
+ },
+ "ec2-instance-role": {
+  "n": 97,
+  "active_days": 32,
+  "actions": {
+   "RegisterManagedInstance": {
+    "share": 1.0
+   }
+  },
+  "freq": "RegisterManagedInstance",
+  "co_share": null
+ },
+ "apigw-logs-role": {
+  "n": 67,
+  "active_days": 12,
+  "actions": {}
+ }
+}

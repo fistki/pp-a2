@@ -1,0 +1,15 @@
+# Environment of the learned baselines under csgad_baseline/ (GPU pod: Python 3.11, CUDA 12.4).
+# The Ambit scripts need only ambit/requirements.txt.
+torch==2.6.0
+numpy==1.26.4
+scipy==1.13.1
+scikit-learn==1.5.2
+pandas==2.3.3
+matplotlib==3.10.9
+joblib==1.5.3
+tqdm
+# baselines
+gensim==4.4.0
+node2vec==0.5.0
+networkx==3.6.1
+transformers

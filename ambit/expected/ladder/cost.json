@@ -1,0 +1,50 @@
+{
+ "app-platform-role": {
+  "events": 300000,
+  "slots": 344,
+  "stored_identifiers": 983,
+  "frozen_slots": 0,
+  "us_per_event_median": 28.224661946296692,
+  "us_per_event_p99": 49.25765097141266
+ },
+ "service-role-ecs": {
+  "events": 300000,
+  "slots": 156,
+  "stored_identifiers": 2387,
+  "frozen_slots": 0,
+  "us_per_event_median": 27.738511562347412,
+  "us_per_event_p99": 42.36029461026193
+ },
+ "admin-sso-role": {
+  "events": 155473,
+  "slots": 89,
+  "stored_identifiers": 1376,
+  "frozen_slots": 0,
+  "us_per_event_median": 84.04068648815155,
+  "us_per_event_p99": 101.16070508956908
+ },
+ "secaudit-role-b": {
+  "events": 185715,
+  "slots": 744,
+  "stored_identifiers": 5519,
+  "frozen_slots": 0,
+  "us_per_event_median": 26.572495698928833,
+  "us_per_event_p99": 55.94775080680842
+ },
+ "ecs-task-exec-role": {
+  "events": 22402,
+  "slots": 29,
+  "stored_identifiers": 3163,
+  "frozen_slots": 0,
+  "us_per_event_median": 37.686899304389954,
+  "us_per_event_p99": 91.36248379945759
+ },
+ "marketplace-lambda-role": {
+  "events": 146,
+  "slots": 32,
+  "stored_identifiers": 85,
+  "frozen_slots": 0,
+  "us_per_event_median": 30.802562832832336,
+  "us_per_event_p99": 46.533904969692244
+ }
+}

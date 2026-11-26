@@ -1,0 +1,32 @@
+cff-version: 1.2.0
+message: "If you use this code or dataset, please cite the paper below. The code is MIT licensed, the dataset CC BY 4.0."
+title: "Ambit: Behavioral Boundaries for Detecting Stolen Non-Human Identity Credentials in Cloud Audit Logs"
+authors:
+  - family-names: Seo
+    given-names: Joonho
+    affiliation: Pusan National University
+  - family-names: Kim
+    given-names: Jae-seok
+    affiliation: Pusan National University
+  - family-names: Pratiwi
+    given-names: Millati
+    affiliation: Pusan National University
+  - family-names: Choi
+    given-names: Yoon-Ho
+    affiliation: Pusan National University
+repository-code: "https://github.com/fistki/pp-a2"
+license: MIT
+preferred-citation:
+  type: article
+  title: "Ambit: Behavioral Boundaries for Detecting Stolen Non-Human Identity Credentials in Cloud Audit Logs"
+  authors:
+    - family-names: Seo
+      given-names: Joonho
+    - family-names: Kim
+      given-names: Jae-seok
+    - family-names: Pratiwi
+      given-names: Millati
+    - family-names: Choi
+      given-names: Yoon-Ho
+  journal: "Manuscript under review"
+  year: 2026

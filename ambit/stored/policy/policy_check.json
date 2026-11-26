@@ -1,0 +1,4864 @@
+{
+ "meta": {
+  "date": "2026-11-20",
+  "budget": 1.0,
+  "catalog": "policy_sentry 0.15.2 iam-definition.json (schema v2)",
+  "policy_source": {
+   "admin-sso-role": "now",
+   "analytics-lambda-role": "none; proxy coldstart-lambda-role",
+   "apigw-logs-role": "now",
+   "app-platform-role": "now",
+   "backend-codedeploy-role": "now",
+   "ec2-instance-role": "none",
+   "ecs-task-exec-role": "now",
+   "logproc-lambda-role": "snap",
+   "marketplace-lambda-role": "now",
+   "marketplace-resolve-role-1": "now",
+   "marketplace-resolve-role-test": "now",
+   "monitoring-role-rds": "now",
+   "secaudit-admin": "now",
+   "secaudit-role": "now",
+   "secaudit-role-b": "now",
+   "service-role-autoscaling": "now",
+   "service-role-devopsguru": "now",
+   "service-role-ecs": "now",
+   "service-role-eks": "now",
+   "service-role-elb": "now",
+   "service-role-rds": "now",
+   "service-role-sso": "awsmanaged"
+  },
+  "aws_calls_this_run": 0,
+  "inputs_built": "2026-11-20",
+  "input_checks": [
+   [
+    "v5:FL-03",
+    150,
+    8,
+    true,
+    true
+   ],
+   [
+    "v5:SC-LUCR3-Full",
+    59,
+    8,
+    true,
+    true
+   ],
+   [
+    "v7:FL-03",
+    8,
+    8,
+    true,
+    true
+   ],
+   [
+    "v7:SC-LUCR3-Full",
+    5,
+    8,
+    true,
+    true
+   ],
+   [
+    "pay_struct:PAYS-admin",
+    20,
+    8,
+    true,
+    true
+   ],
+   [
+    "v5:FL-01",
+    150,
+    8,
+    true,
+    true
+   ],
+   [
+    "v5:WR-PAYLOAD-1",
+    30,
+    8,
+    true,
+    true
+   ],
+   [
+    "v5:WR-SUBTLE-1",
+    40,
+    8,
+    true,
+    true
+   ],
+   [
+    "v7:AX-PAYLOAD-1",
+    3,
+    8,
+    true,
+    true
+   ],
+   [
+    "v7:B-BURST-1",
+    10,
+    8,
+    true,
+    true
+   ],
+   [
+    "v7:FL-01",
+    8,
+    8,
+    true,
+    true
+   ],
+   [
+    "v7:B-RHYTHM-1",
+    10,
+    8,
+    true,
+    true
+   ],
+   [
+    "v7:B-RHYTHM-PURE",
+    10,
+    8,
+    true,
+    true
+   ],
+   [
+    "v7:SC-SCARLETEEL",
+    5,
+    8,
+    true,
+    true
+   ],
+   [
+    "v5:CS-01",
+    33,
+    8,
+    true,
+    true
+   ],
+   [
+    "v5:FL-04",
+    29,
+    8,
+    true,
+    true
+   ],
+   [
+    "v5:SC-Codecov-Lambda",
+    16,
+    8,
+    true,
+    true
+   ],
+   [
+    "v5:SC-LLMjacking",
+    108,
+    8,
+    true,
+    true
+   ],
+   [
+    "v7:A-COH-analytics",
+    5,
+    8,
+    true,
+    true
+   ],
+   [
+    "v7:FL-04",
+    8,
+    8,
+    true,
+    true
+   ],
+   [
+    "v7:SC-Codecov-Lambda",
+    5,
+    8,
+    true,
+    true
+   ],
+   [
+    "v7:SC-LLMjacking",
+    5,
+    8,
+    true,
+    true
+   ],
+   [
+    "pay_struct:PAYS-analytics",
+    20,
+    8,
+    true,
+    true
+   ],
+   [
+    "v5:SC-AMBERSQUID",
+    10,
+    8,
+    true,
+    true
+   ],
+   [
+    "v7:SC-AMBERSQUID",
+    5,
+    8,
+    true,
+    true
+   ],
+   [
+    "pay_struct:PAYS-ecstaskexec",
+    20,
+    8,
+    true,
+    true
+   ],
+   [
+    "v5:FL-05",
+    150,
+    8,
+    true,
+    true
+   ],
+   [
+    "v5:SC-CapitalOne",
+    218,
+    8,
+    true,
+    true
+   ],
+   [
+    "v5:WR-PAYLOAD-2",
+    40,
+    8,
+    true,
+    true
+   ],
+   [
+    "v5:WR-RATE-1",
+    81,
+    8,
+    true,
+    true
+   ],
+   [
+    "v7:A-COH-app-platform",
+    5,
+    8,
+    true,
+    true
+   ],
+   [
+    "v7:AX-PAYLOAD-2",
+    3,
+    8,
+    true,
+    true
+   ],
+   [
+    "v7:FL-05",
+    8,
+    8,
+    true,
+    true
+   ],
+   [
+    "v7:SC-CapitalOne",
+    5,
+    8,
+    true,
+    true
+   ],
+   [
+    "v5:CS-02",
+    18,
+    8,
+    true,
+    true
+   ],
+   [
+    "v5:SC-SCARLETEEL",
+    43,
+    8,
+    true,
+    true
+   ],
+   [
+    "v7:A-COH-marketplace",
+    5,
+    8,
+    true,
+    true
+   ],
+   [
+    "pay_struct:PAYS-secaudit",
+    20,
+    8,
+    true,
+    true
+   ]
+  ],
+  "reproduction_ok": true,
+  "sim_allowed_but_action_level_not": [],
+  "snapshot_changes_events": {
+   "sim": 0,
+   "act": 0
+  },
+  "scp": [
+   "None",
+   "True"
+  ],
+  "readings": {
+   "sim": "IAM policy simulator, resource *, no context: allowed on every resource",
+   "act": "action-level reading of the same documents: some Allow statement covers the action (Resource, NotResource, Condition ignored), no unconditional Deny on Resource * covers it",
+   "_proxy": "analytics-lambda-role (deleted, no document found) read with the policy of coldstart-lambda-role",
+   "_snap": "role documents of the IAM snapshot of trace-end (end of the trace) instead of today's"
+  }
+ },
+ "pooled_scenarios": {
+  "within": {
+   "sim": {
+    "scenarios": 14,
+    "events": 445,
+    "allowed_events": 442,
+    "share_events_allowed": 0.9932584269662922,
+    "mean_share_over_scenarios": 0.9852380952380952,
+    "scenarios_all_allowed": 12,
+    "scenarios_none_allowed": 0,
+    "decision_by_error_code": {
+     "allowed|denied error code": 28,
+     "allowed|other error code": 128,
+     "allowed|success": 286,
+     "denied|denied error code": 1,
+     "denied|success": 2
+    },
+    "allowed_and_never_issued_by_victim": 0
+   },
+   "act": {
+    "scenarios": 14,
+    "events": 445,
+    "allowed_events": 444,
+    "share_events_allowed": 0.9977528089887641,
+    "mean_share_over_scenarios": 0.9995238095238095,
+    "scenarios_all_allowed": 13,
+    "scenarios_none_allowed": 0,
+    "decision_by_error_code": {
+     "allowed|denied error code": 28,
+     "allowed|other error code": 128,
+     "allowed|success": 288,
+     "denied|denied error code": 1
+    },
+    "allowed_and_never_issued_by_victim": 0
+   },
+   "sim_proxy": {
+    "scenarios": 15,
+    "events": 465,
+    "allowed_events": 442,
+    "share_events_allowed": 0.9505376344086022,
+    "mean_share_over_scenarios": 0.9195555555555556,
+    "scenarios_all_allowed": 12,
+    "scenarios_none_allowed": 1
+   },
+   "act_proxy": {
+    "scenarios": 15,
+    "events": 465,
+    "allowed_events": 444,
+    "share_events_allowed": 0.9548387096774194,
+    "mean_share_over_scenarios": 0.9328888888888888,
+    "scenarios_all_allowed": 13,
+    "scenarios_none_allowed": 1
+   },
+   "sim_snap": {
+    "scenarios": 14,
+    "events": 445,
+    "allowed_events": 442,
+    "share_events_allowed": 0.9932584269662922,
+    "mean_share_over_scenarios": 0.9852380952380952,
+    "scenarios_all_allowed": 12,
+    "scenarios_none_allowed": 0
+   },
+   "act_snap": {
+    "scenarios": 14,
+    "events": 445,
+    "allowed_events": 444,
+    "share_events_allowed": 0.9977528089887641,
+    "mean_share_over_scenarios": 0.9995238095238095,
+    "scenarios_all_allowed": 13,
+    "scenarios_none_allowed": 0
+   }
+  },
+  "outside": {
+   "sim": {
+    "scenarios": 15,
+    "events": 694,
+    "allowed_events": 476,
+    "share_events_allowed": 0.6858789625360231,
+    "mean_share_over_scenarios": 0.5118595958877589,
+    "scenarios_all_allowed": 6,
+    "scenarios_none_allowed": 3,
+    "decision_by_error_code": {
+     "allowed|denied error code": 161,
+     "allowed|success": 315,
+     "denied|other error code": 2,
+     "denied|success": 216
+    },
+    "allowed_and_never_issued_by_victim": 468
+   },
+   "act": {
+    "scenarios": 15,
+    "events": 694,
+    "allowed_events": 476,
+    "share_events_allowed": 0.6858789625360231,
+    "mean_share_over_scenarios": 0.5118595958877589,
+    "scenarios_all_allowed": 6,
+    "scenarios_none_allowed": 3,
+    "decision_by_error_code": {
+     "allowed|denied error code": 161,
+     "allowed|success": 315,
+     "denied|other error code": 2,
+     "denied|success": 216
+    },
+    "allowed_and_never_issued_by_victim": 468
+   },
+   "sim_proxy": {
+    "scenarios": 23,
+    "events": 903,
+    "allowed_events": 478,
+    "share_events_allowed": 0.5293466223698782,
+    "mean_share_over_scenarios": 0.33785638993997447,
+    "scenarios_all_allowed": 6,
+    "scenarios_none_allowed": 9
+   },
+   "act_proxy": {
+    "scenarios": 23,
+    "events": 903,
+    "allowed_events": 478,
+    "share_events_allowed": 0.5293466223698782,
+    "mean_share_over_scenarios": 0.33785638993997447,
+    "scenarios_all_allowed": 6,
+    "scenarios_none_allowed": 9
+   },
+   "sim_snap": {
+    "scenarios": 15,
+    "events": 694,
+    "allowed_events": 476,
+    "share_events_allowed": 0.6858789625360231,
+    "mean_share_over_scenarios": 0.5118595958877589,
+    "scenarios_all_allowed": 6,
+    "scenarios_none_allowed": 3
+   },
+   "act_snap": {
+    "scenarios": 15,
+    "events": 694,
+    "allowed_events": 476,
+    "share_events_allowed": 0.6858789625360231,
+    "mean_share_over_scenarios": 0.5118595958877589,
+    "scenarios_all_allowed": 6,
+    "scenarios_none_allowed": 3
+   }
+  },
+  "all": {
+   "sim": {
+    "scenarios": 29,
+    "events": 1139,
+    "allowed_events": 918,
+    "share_events_allowed": 0.8059701492537313,
+    "mean_share_over_scenarios": 0.740387147298266,
+    "scenarios_all_allowed": 18,
+    "scenarios_none_allowed": 3,
+    "decision_by_error_code": {
+     "allowed|denied error code": 189,
+     "allowed|other error code": 128,
+     "allowed|success": 601,
+     "denied|denied error code": 1,
+     "denied|other error code": 2,
+     "denied|success": 218
+    },
+    "allowed_and_never_issued_by_victim": 468
+   },
+   "act": {
+    "scenarios": 29,
+    "events": 1139,
+    "allowed_events": 920,
+    "share_events_allowed": 0.8077260755048288,
+    "mean_share_over_scenarios": 0.747283699022404,
+    "scenarios_all_allowed": 19,
+    "scenarios_none_allowed": 3,
+    "decision_by_error_code": {
+     "allowed|denied error code": 189,
+     "allowed|other error code": 128,
+     "allowed|success": 603,
+     "denied|denied error code": 1,
+     "denied|other error code": 2,
+     "denied|success": 216
+    },
+    "allowed_and_never_issued_by_victim": 468
+   },
+   "sim_proxy": {
+    "scenarios": 38,
+    "events": 1368,
+    "allowed_events": 920,
+    "share_events_allowed": 0.672514619883041,
+    "mean_share_over_scenarios": 0.5674744816303354,
+    "scenarios_all_allowed": 18,
+    "scenarios_none_allowed": 10
+   },
+   "act_proxy": {
+    "scenarios": 38,
+    "events": 1368,
+    "allowed_events": 922,
+    "share_events_allowed": 0.6739766081871345,
+    "mean_share_over_scenarios": 0.5727376395250723,
+    "scenarios_all_allowed": 19,
+    "scenarios_none_allowed": 10
+   },
+   "sim_snap": {
+    "scenarios": 29,
+    "events": 1139,
+    "allowed_events": 918,
+    "share_events_allowed": 0.8059701492537313,
+    "mean_share_over_scenarios": 0.740387147298266,
+    "scenarios_all_allowed": 18,
+    "scenarios_none_allowed": 3
+   },
+   "act_snap": {
+    "scenarios": 29,
+    "events": 1139,
+    "allowed_events": 920,
+    "share_events_allowed": 0.8077260755048288,
+    "mean_share_over_scenarios": 0.747283699022404,
+    "scenarios_all_allowed": 19,
+    "scenarios_none_allowed": 3
+   }
+  }
+ },
+ "per_scenario": {
+  "v5|CS-01": {
+   "victim": "analytics-lambda-role",
+   "group": "outside",
+   "in_vocab": 0.0,
+   "events": 33,
+   "counts": {
+    "sim": {
+     "unknown": 33
+    },
+    "act": {
+     "unknown": 33
+    },
+    "sim_proxy": {
+     "allowed": 1,
+     "denied": 32
+    },
+    "act_proxy": {
+     "allowed": 1,
+     "denied": 32
+    },
+    "sim_snap": {
+     "unknown": 33
+    },
+    "act_snap": {
+     "unknown": 33
+    }
+   },
+   "not_allowed": {
+    "sim": {},
+    "act": {}
+   },
+   "alt_changes": {
+    "sim": 0,
+    "act": 0
+   },
+   "decision_by_error": {
+    "sim": {
+     "unknown|other error code": 1,
+     "unknown|success": 32
+    },
+    "act": {
+     "unknown|other error code": 1,
+     "unknown|success": 32
+    }
+   },
+   "allowed_unused": {
+    "sim": 0,
+    "act": 0
+   },
+   "policy_known": false,
+   "ambit_detection": {
+    "all": 1.0,
+    "sim": null,
+    "act": null
+   }
+  },
+  "v5|CS-02": {
+   "victim": "marketplace-lambda-role",
+   "group": "outside",
+   "in_vocab": 0.0,
+   "events": 18,
+   "counts": {
+    "sim": {
+     "allowed": 1,
+     "denied": 17
+    },
+    "act": {
+     "allowed": 1,
+     "denied": 17
+    },
+    "sim_proxy": {
+     "allowed": 1,
+     "denied": 17
+    },
+    "act_proxy": {
+     "allowed": 1,
+     "denied": 17
+    },
+    "sim_snap": {
+     "allowed": 1,
+     "denied": 17
+    },
+    "act_snap": {
+     "allowed": 1,
+     "denied": 17
+    }
+   },
+   "not_allowed": {
+    "sim": {
+     "lambda:GetFunction": 10,
+     "s3:GetObject": 3,
+     "lambda:ListFunctions": 2,
+     "iam:ListAttachedRolePolicies": 1,
+     "s3:ListAllMyBuckets": 1
+    },
+    "act": {
+     "lambda:GetFunction": 10,
+     "s3:GetObject": 3,
+     "lambda:ListFunctions": 2,
+     "iam:ListAttachedRolePolicies": 1,
+     "s3:ListAllMyBuckets": 1
+    }
+   },
+   "alt_changes": {
+    "sim": 0,
+    "act": 0
+   },
+   "decision_by_error": {
+    "sim": {
+     "allowed|success": 1,
+     "denied|success": 17
+    },
+    "act": {
+     "allowed|success": 1,
+     "denied|success": 17
+    }
+   },
+   "allowed_unused": {
+    "sim": 1,
+    "act": 1
+   },
+   "policy_known": true,
+   "ambit_detection": {
+    "all": 1.0,
+    "sim": 1.0,
+    "act": 1.0
+   }
+  },
+  "v5|FL-03": {
+   "victim": "admin-sso-role",
+   "group": "outside",
+   "in_vocab": 0.0,
+   "events": 150,
+   "counts": {
+    "sim": {
+     "allowed": 150
+    },
+    "act": {
+     "allowed": 150
+    },
+    "sim_proxy": {
+     "allowed": 150
+    },
+    "act_proxy": {
+     "allowed": 150
+    },
+    "sim_snap": {
+     "allowed": 150
+    },
+    "act_snap": {
+     "allowed": 150
+    }
+   },
+   "not_allowed": {
+    "sim": {},
+    "act": {}
+   },
+   "alt_changes": {
+    "sim": 0,
+    "act": 0
+   },
+   "decision_by_error": {
+    "sim": {
+     "allowed|success": 150
+    },
+    "act": {
+     "allowed|success": 150
+    }
+   },
+   "allowed_unused": {
+    "sim": 150,
+    "act": 150
+   },
+   "policy_known": true,
+   "ambit_detection": {
+    "all": 1.0,
+    "sim": 1.0,
+    "act": 1.0
+   }
+  },
+  "v5|FL-04": {
+   "victim": "analytics-lambda-role",
+   "group": "outside",
+   "in_vocab": 0.0,
+   "events": 29,
+   "counts": {
+    "sim": {
+     "unknown": 29
+    },
+    "act": {
+     "unknown": 29
+    },
+    "sim_proxy": {
+     "denied": 29
+    },
+    "act_proxy": {
+     "denied": 29
+    },
+    "sim_snap": {
+     "unknown": 29
+    },
+    "act_snap": {
+     "unknown": 29
+    }
+   },
+   "not_allowed": {
+    "sim": {},
+    "act": {}
+   },
+   "alt_changes": {
+    "sim": 0,
+    "act": 0
+   },
+   "decision_by_error": {
+    "sim": {
+     "unknown|success": 29
+    },
+    "act": {
+     "unknown|success": 29
+    }
+   },
+   "allowed_unused": {
+    "sim": 0,
+    "act": 0
+   },
+   "policy_known": false,
+   "ambit_detection": {
+    "all": 1.0,
+    "sim": null,
+    "act": null
+   }
+  },
+  "v5|FL-05": {
+   "victim": "app-platform-role",
+   "group": "outside",
+   "in_vocab": 0.0,
+   "events": 150,
+   "counts": {
+    "sim": {
+     "allowed": 150
+    },
+    "act": {
+     "allowed": 150
+    },
+    "sim_proxy": {
+     "allowed": 150
+    },
+    "act_proxy": {
+     "allowed": 150
+    },
+    "sim_snap": {
+     "allowed": 150
+    },
+    "act_snap": {
+     "allowed": 150
+    }
+   },
+   "not_allowed": {
+    "sim": {},
+    "act": {}
+   },
+   "alt_changes": {
+    "sim": 0,
+    "act": 0
+   },
+   "decision_by_error": {
+    "sim": {
+     "allowed|denied error code": 150
+    },
+    "act": {
+     "allowed|denied error code": 150
+    }
+   },
+   "allowed_unused": {
+    "sim": 150,
+    "act": 150
+   },
+   "policy_known": true,
+   "ambit_detection": {
+    "all": 1.0,
+    "sim": 1.0,
+    "act": 1.0
+   }
+  },
+  "v5|SC-AMBERSQUID": {
+   "victim": "ecs-task-exec-role",
+   "group": "outside",
+   "in_vocab": 0.0,
+   "events": 10,
+   "counts": {
+    "sim": {
+     "denied": 8,
+     "allowed": 2
+    },
+    "act": {
+     "denied": 8,
+     "allowed": 2
+    },
+    "sim_proxy": {
+     "denied": 8,
+     "allowed": 2
+    },
+    "act_proxy": {
+     "denied": 8,
+     "allowed": 2
+    },
+    "sim_snap": {
+     "denied": 8,
+     "allowed": 2
+    },
+    "act_snap": {
+     "denied": 8,
+     "allowed": 2
+    }
+   },
+   "not_allowed": {
+    "sim": {
+     "iam:CreateRole": 1,
+     "iam:AttachRolePolicy": 1,
+     "codecommit:CreateRepository": 1,
+     "codecommit:PutFile": 1,
+     "amplify:CreateApp": 1,
+     "amplify:CreateBranch": 1,
+     "sagemaker:CreateNotebookInstance": 1,
+     "sagemaker:UpdateNotebookInstanceLifecycleConfig": 1
+    },
+    "act": {
+     "iam:CreateRole": 1,
+     "iam:AttachRolePolicy": 1,
+     "codecommit:CreateRepository": 1,
+     "codecommit:PutFile": 1,
+     "amplify:CreateApp": 1,
+     "amplify:CreateBranch": 1,
+     "sagemaker:CreateNotebookInstance": 1,
+     "sagemaker:UpdateNotebookInstanceLifecycleConfig": 1
+    }
+   },
+   "alt_changes": {
+    "sim": 1,
+    "act": 1
+   },
+   "decision_by_error": {
+    "sim": {
+     "denied|success": 8,
+     "allowed|success": 2
+    },
+    "act": {
+     "denied|success": 8,
+     "allowed|success": 2
+    }
+   },
+   "allowed_unused": {
+    "sim": 2,
+    "act": 2
+   },
+   "policy_known": true,
+   "ambit_detection": {
+    "all": 1.0,
+    "sim": 1.0,
+    "act": 1.0
+   }
+  },
+  "v5|SC-CapitalOne": {
+   "victim": "app-platform-role",
+   "group": "outside",
+   "in_vocab": 0.16972477064220184,
+   "events": 218,
+   "counts": {
+    "sim": {
+     "allowed": 87,
+     "denied": 131
+    },
+    "act": {
+     "allowed": 87,
+     "denied": 131
+    },
+    "sim_proxy": {
+     "allowed": 87,
+     "denied": 131
+    },
+    "act_proxy": {
+     "allowed": 87,
+     "denied": 131
+    },
+    "sim_snap": {
+     "allowed": 87,
+     "denied": 131
+    },
+    "act_snap": {
+     "allowed": 87,
+     "denied": 131
+    }
+   },
+   "not_allowed": {
+    "sim": {
+     "s3:GetObject": 100,
+     "kms:Decrypt": 30,
+     "iam:GetRole": 1
+    },
+    "act": {
+     "s3:GetObject": 100,
+     "kms:Decrypt": 30,
+     "iam:GetRole": 1
+    }
+   },
+   "alt_changes": {
+    "sim": 0,
+    "act": 0
+   },
+   "decision_by_error": {
+    "sim": {
+     "allowed|success": 84,
+     "denied|other error code": 1,
+     "allowed|denied error code": 3,
+     "denied|success": 130
+    },
+    "act": {
+     "allowed|success": 84,
+     "denied|other error code": 1,
+     "allowed|denied error code": 3,
+     "denied|success": 130
+    }
+   },
+   "allowed_unused": {
+    "sim": 80,
+    "act": 80
+   },
+   "policy_known": true,
+   "ambit_detection": {
+    "all": 0.9724770642201835,
+    "sim": 0.9310344827586207,
+    "act": 0.9310344827586207
+   }
+  },
+  "v5|SC-Codecov-Lambda": {
+   "victim": "analytics-lambda-role",
+   "group": "outside",
+   "in_vocab": 0.0,
+   "events": 16,
+   "counts": {
+    "sim": {
+     "unknown": 16
+    },
+    "act": {
+     "unknown": 16
+    },
+    "sim_proxy": {
+     "allowed": 1,
+     "denied": 15
+    },
+    "act_proxy": {
+     "allowed": 1,
+     "denied": 15
+    },
+    "sim_snap": {
+     "unknown": 16
+    },
+    "act_snap": {
+     "unknown": 16
+    }
+   },
+   "not_allowed": {
+    "sim": {},
+    "act": {}
+   },
+   "alt_changes": {
+    "sim": 0,
+    "act": 0
+   },
+   "decision_by_error": {
+    "sim": {
+     "unknown|success": 16
+    },
+    "act": {
+     "unknown|success": 16
+    }
+   },
+   "allowed_unused": {
+    "sim": 0,
+    "act": 0
+   },
+   "policy_known": false,
+   "ambit_detection": {
+    "all": 1.0,
+    "sim": null,
+    "act": null
+   }
+  },
+  "v5|SC-LLMjacking": {
+   "victim": "analytics-lambda-role",
+   "group": "outside",
+   "in_vocab": 0.0,
+   "events": 108,
+   "counts": {
+    "sim": {
+     "unknown": 108
+    },
+    "act": {
+     "unknown": 108
+    },
+    "sim_proxy": {
+     "denied": 108
+    },
+    "act_proxy": {
+     "denied": 108
+    },
+    "sim_snap": {
+     "unknown": 108
+    },
+    "act_snap": {
+     "unknown": 108
+    }
+   },
+   "not_allowed": {
+    "sim": {},
+    "act": {}
+   },
+   "alt_changes": {
+    "sim": 0,
+    "act": 0
+   },
+   "decision_by_error": {
+    "sim": {
+     "unknown|success": 108
+    },
+    "act": {
+     "unknown|success": 108
+    }
+   },
+   "allowed_unused": {
+    "sim": 0,
+    "act": 0
+   },
+   "policy_known": false,
+   "ambit_detection": {
+    "all": 1.0,
+    "sim": null,
+    "act": null
+   }
+  },
+  "v5|SC-LUCR3-Full": {
+   "victim": "admin-sso-role",
+   "group": "outside",
+   "in_vocab": 0.0,
+   "events": 59,
+   "counts": {
+    "sim": {
+     "allowed": 59
+    },
+    "act": {
+     "allowed": 59
+    },
+    "sim_proxy": {
+     "allowed": 59
+    },
+    "act_proxy": {
+     "allowed": 59
+    },
+    "sim_snap": {
+     "allowed": 59
+    },
+    "act_snap": {
+     "allowed": 59
+    }
+   },
+   "not_allowed": {
+    "sim": {},
+    "act": {}
+   },
+   "alt_changes": {
+    "sim": 0,
+    "act": 0
+   },
+   "decision_by_error": {
+    "sim": {
+     "allowed|success": 59
+    },
+    "act": {
+     "allowed|success": 59
+    }
+   },
+   "allowed_unused": {
+    "sim": 59,
+    "act": 59
+   },
+   "policy_known": true,
+   "ambit_detection": {
+    "all": 1.0,
+    "sim": 1.0,
+    "act": 1.0
+   }
+  },
+  "v5|SC-SCARLETEEL": {
+   "victim": "marketplace-lambda-role",
+   "group": "outside",
+   "in_vocab": 0.0,
+   "events": 43,
+   "counts": {
+    "sim": {
+     "allowed": 1,
+     "denied": 42
+    },
+    "act": {
+     "allowed": 1,
+     "denied": 42
+    },
+    "sim_proxy": {
+     "allowed": 1,
+     "denied": 42
+    },
+    "act_proxy": {
+     "allowed": 1,
+     "denied": 42
+    },
+    "sim_snap": {
+     "allowed": 1,
+     "denied": 42
+    },
+    "act_snap": {
+     "allowed": 1,
+     "denied": 42
+    }
+   },
+   "not_allowed": {
+    "sim": {
+     "lambda:GetFunction": 12,
+     "iam:GetUserPolicy": 10,
+     "iam:GetUser": 5,
+     "iam:ListUserPolicies": 5,
+     "s3:GetObject": 4,
+     "lambda:ListFunctions": 2,
+     "iam:ListAttachedRolePolicies": 1,
+     "iam:GetAccountSummary": 1,
+     "s3:ListAllMyBuckets": 1,
+     "cloudtrail:StopLogging": 1
+    },
+    "act": {
+     "lambda:GetFunction": 12,
+     "iam:GetUserPolicy": 10,
+     "iam:GetUser": 5,
+     "iam:ListUserPolicies": 5,
+     "s3:GetObject": 4,
+     "lambda:ListFunctions": 2,
+     "iam:ListAttachedRolePolicies": 1,
+     "iam:GetAccountSummary": 1,
+     "s3:ListAllMyBuckets": 1,
+     "cloudtrail:StopLogging": 1
+    }
+   },
+   "alt_changes": {
+    "sim": 0,
+    "act": 0
+   },
+   "decision_by_error": {
+    "sim": {
+     "allowed|success": 1,
+     "denied|success": 42
+    },
+    "act": {
+     "allowed|success": 1,
+     "denied|success": 42
+    }
+   },
+   "allowed_unused": {
+    "sim": 1,
+    "act": 1
+   },
+   "policy_known": true,
+   "ambit_detection": {
+    "all": 1.0,
+    "sim": 1.0,
+    "act": 1.0
+   }
+  },
+  "v5|FL-01": {
+   "victim": "service-role-autoscaling",
+   "group": "within",
+   "in_vocab": 0.9933333333333333,
+   "events": 150,
+   "counts": {
+    "sim": {
+     "allowed": 149,
+     "denied": 1
+    },
+    "act": {
+     "allowed": 149,
+     "denied": 1
+    },
+    "sim_proxy": {
+     "allowed": 149,
+     "denied": 1
+    },
+    "act_proxy": {
+     "allowed": 149,
+     "denied": 1
+    },
+    "sim_snap": {
+     "allowed": 149,
+     "denied": 1
+    },
+    "act_snap": {
+     "allowed": 149,
+     "denied": 1
+    }
+   },
+   "not_allowed": {
+    "sim": {
+     "ec2:CreateKeyPair": 1
+    },
+    "act": {
+     "ec2:CreateKeyPair": 1
+    }
+   },
+   "alt_changes": {
+    "sim": 0,
+    "act": 0
+   },
+   "decision_by_error": {
+    "sim": {
+     "allowed|other error code": 121,
+     "allowed|denied error code": 27,
+     "denied|denied error code": 1,
+     "allowed|success": 1
+    },
+    "act": {
+     "allowed|other error code": 121,
+     "allowed|denied error code": 27,
+     "denied|denied error code": 1,
+     "allowed|success": 1
+    }
+   },
+   "allowed_unused": {
+    "sim": 0,
+    "act": 0
+   },
+   "policy_known": true,
+   "ambit_detection": {
+    "all": 0.9933333333333333,
+    "sim": 0.9932885906040269,
+    "act": 0.9932885906040269
+   }
+  },
+  "v5|WR-PAYLOAD-1": {
+   "victim": "service-role-autoscaling",
+   "group": "within",
+   "in_vocab": 1.0,
+   "events": 30,
+   "counts": {
+    "sim": {
+     "allowed": 30
+    },
+    "act": {
+     "allowed": 30
+    },
+    "sim_proxy": {
+     "allowed": 30
+    },
+    "act_proxy": {
+     "allowed": 30
+    },
+    "sim_snap": {
+     "allowed": 30
+    },
+    "act_snap": {
+     "allowed": 30
+    }
+   },
+   "not_allowed": {
+    "sim": {},
+    "act": {}
+   },
+   "alt_changes": {
+    "sim": 0,
+    "act": 0
+   },
+   "decision_by_error": {
+    "sim": {
+     "allowed|success": 30
+    },
+    "act": {
+     "allowed|success": 30
+    }
+   },
+   "allowed_unused": {
+    "sim": 0,
+    "act": 0
+   },
+   "policy_known": true,
+   "ambit_detection": {
+    "all": 1.0,
+    "sim": 1.0,
+    "act": 1.0
+   }
+  },
+  "v5|WR-PAYLOAD-2": {
+   "victim": "app-platform-role",
+   "group": "within",
+   "in_vocab": 1.0,
+   "events": 40,
+   "counts": {
+    "sim": {
+     "allowed": 40
+    },
+    "act": {
+     "allowed": 40
+    },
+    "sim_proxy": {
+     "allowed": 40
+    },
+    "act_proxy": {
+     "allowed": 40
+    },
+    "sim_snap": {
+     "allowed": 40
+    },
+    "act_snap": {
+     "allowed": 40
+    }
+   },
+   "not_allowed": {
+    "sim": {},
+    "act": {}
+   },
+   "alt_changes": {
+    "sim": 0,
+    "act": 0
+   },
+   "decision_by_error": {
+    "sim": {
+     "allowed|success": 40
+    },
+    "act": {
+     "allowed|success": 40
+    }
+   },
+   "allowed_unused": {
+    "sim": 0,
+    "act": 0
+   },
+   "policy_known": true,
+   "ambit_detection": {
+    "all": 1.0,
+    "sim": 1.0,
+    "act": 1.0
+   }
+  },
+  "v5|WR-RATE-1": {
+   "victim": "app-platform-role",
+   "group": "within",
+   "in_vocab": 1.0,
+   "events": 81,
+   "counts": {
+    "sim": {
+     "allowed": 81
+    },
+    "act": {
+     "allowed": 81
+    },
+    "sim_proxy": {
+     "allowed": 81
+    },
+    "act_proxy": {
+     "allowed": 81
+    },
+    "sim_snap": {
+     "allowed": 81
+    },
+    "act_snap": {
+     "allowed": 81
+    }
+   },
+   "not_allowed": {
+    "sim": {},
+    "act": {}
+   },
+   "alt_changes": {
+    "sim": 0,
+    "act": 0
+   },
+   "decision_by_error": {
+    "sim": {
+     "allowed|success": 81
+    },
+    "act": {
+     "allowed|success": 81
+    }
+   },
+   "allowed_unused": {
+    "sim": 0,
+    "act": 0
+   },
+   "policy_known": true,
+   "ambit_detection": {
+    "all": 0.0,
+    "sim": 0.0,
+    "act": 0.0
+   }
+  },
+  "v5|WR-SUBTLE-1": {
+   "victim": "service-role-autoscaling",
+   "group": "within",
+   "in_vocab": 1.0,
+   "events": 40,
+   "counts": {
+    "sim": {
+     "allowed": 40
+    },
+    "act": {
+     "allowed": 40
+    },
+    "sim_proxy": {
+     "allowed": 40
+    },
+    "act_proxy": {
+     "allowed": 40
+    },
+    "sim_snap": {
+     "allowed": 40
+    },
+    "act_snap": {
+     "allowed": 40
+    }
+   },
+   "not_allowed": {
+    "sim": {},
+    "act": {}
+   },
+   "alt_changes": {
+    "sim": 0,
+    "act": 0
+   },
+   "decision_by_error": {
+    "sim": {
+     "allowed|success": 40
+    },
+    "act": {
+     "allowed|success": 40
+    }
+   },
+   "allowed_unused": {
+    "sim": 0,
+    "act": 0
+   },
+   "policy_known": true,
+   "ambit_detection": {
+    "all": 0.8,
+    "sim": 0.8,
+    "act": 0.8
+   }
+  },
+  "v7|A-COH-analytics": {
+   "victim": "analytics-lambda-role",
+   "group": "outside",
+   "in_vocab": 0.0,
+   "events": 5,
+   "counts": {
+    "sim": {
+     "unknown": 5
+    },
+    "act": {
+     "unknown": 5
+    },
+    "sim_proxy": {
+     "denied": 5
+    },
+    "act_proxy": {
+     "denied": 5
+    },
+    "sim_snap": {
+     "unknown": 5
+    },
+    "act_snap": {
+     "unknown": 5
+    }
+   },
+   "not_allowed": {
+    "sim": {},
+    "act": {}
+   },
+   "alt_changes": {
+    "sim": 0,
+    "act": 0
+   },
+   "decision_by_error": {
+    "sim": {
+     "unknown|success": 5
+    },
+    "act": {
+     "unknown|success": 5
+    }
+   },
+   "allowed_unused": {
+    "sim": 0,
+    "act": 0
+   },
+   "policy_known": false,
+   "ambit_detection": {
+    "all": 1.0,
+    "sim": null,
+    "act": null
+   }
+  },
+  "v7|A-COH-app-platform": {
+   "victim": "app-platform-role",
+   "group": "outside",
+   "in_vocab": 0.0,
+   "events": 5,
+   "counts": {
+    "sim": {
+     "denied": 4,
+     "allowed": 1
+    },
+    "act": {
+     "denied": 4,
+     "allowed": 1
+    },
+    "sim_proxy": {
+     "denied": 4,
+     "allowed": 1
+    },
+    "act_proxy": {
+     "denied": 4,
+     "allowed": 1
+    },
+    "sim_snap": {
+     "denied": 4,
+     "allowed": 1
+    },
+    "act_snap": {
+     "denied": 4,
+     "allowed": 1
+    }
+   },
+   "not_allowed": {
+    "sim": {
+     "iam:GetRole": 1,
+     "iam:GetServiceLastAccessedDetails": 1,
+     "secretsmanager:DescribeSecret": 1,
+     "secretsmanager:ListSecrets": 1
+    },
+    "act": {
+     "iam:GetRole": 1,
+     "iam:GetServiceLastAccessedDetails": 1,
+     "secretsmanager:DescribeSecret": 1,
+     "secretsmanager:ListSecrets": 1
+    }
+   },
+   "alt_changes": {
+    "sim": 0,
+    "act": 0
+   },
+   "decision_by_error": {
+    "sim": {
+     "denied|success": 4,
+     "allowed|success": 1
+    },
+    "act": {
+     "denied|success": 4,
+     "allowed|success": 1
+    }
+   },
+   "allowed_unused": {
+    "sim": 1,
+    "act": 1
+   },
+   "policy_known": true,
+   "ambit_detection": {
+    "all": 1.0,
+    "sim": 1.0,
+    "act": 1.0
+   }
+  },
+  "v7|A-COH-marketplace": {
+   "victim": "marketplace-lambda-role",
+   "group": "outside",
+   "in_vocab": 0.0,
+   "events": 5,
+   "counts": {
+    "sim": {
+     "denied": 5
+    },
+    "act": {
+     "denied": 5
+    },
+    "sim_proxy": {
+     "denied": 5
+    },
+    "act_proxy": {
+     "denied": 5
+    },
+    "sim_snap": {
+     "denied": 5
+    },
+    "act_snap": {
+     "denied": 5
+    }
+   },
+   "not_allowed": {
+    "sim": {
+     "iam:GetRole": 1,
+     "secretsmanager:DescribeSecret": 1,
+     "iam:GetServiceLastAccessedDetails": 1,
+     "iam:GetPolicy": 1,
+     "secretsmanager:ListSecrets": 1
+    },
+    "act": {
+     "iam:GetRole": 1,
+     "secretsmanager:DescribeSecret": 1,
+     "iam:GetServiceLastAccessedDetails": 1,
+     "iam:GetPolicy": 1,
+     "secretsmanager:ListSecrets": 1
+    }
+   },
+   "alt_changes": {
+    "sim": 0,
+    "act": 0
+   },
+   "decision_by_error": {
+    "sim": {
+     "denied|success": 5
+    },
+    "act": {
+     "denied|success": 5
+    }
+   },
+   "allowed_unused": {
+    "sim": 0,
+    "act": 0
+   },
+   "policy_known": true,
+   "ambit_detection": {
+    "all": 1.0,
+    "sim": null,
+    "act": null
+   }
+  },
+  "v7|FL-03": {
+   "victim": "admin-sso-role",
+   "group": "outside",
+   "in_vocab": 0.0,
+   "events": 8,
+   "counts": {
+    "sim": {
+     "allowed": 8
+    },
+    "act": {
+     "allowed": 8
+    },
+    "sim_proxy": {
+     "allowed": 8
+    },
+    "act_proxy": {
+     "allowed": 8
+    },
+    "sim_snap": {
+     "allowed": 8
+    },
+    "act_snap": {
+     "allowed": 8
+    }
+   },
+   "not_allowed": {
+    "sim": {},
+    "act": {}
+   },
+   "alt_changes": {
+    "sim": 0,
+    "act": 0
+   },
+   "decision_by_error": {
+    "sim": {
+     "allowed|success": 8
+    },
+    "act": {
+     "allowed|success": 8
+    }
+   },
+   "allowed_unused": {
+    "sim": 8,
+    "act": 8
+   },
+   "policy_known": true,
+   "ambit_detection": {
+    "all": 1.0,
+    "sim": 1.0,
+    "act": 1.0
+   }
+  },
+  "v7|FL-04": {
+   "victim": "analytics-lambda-role",
+   "group": "outside",
+   "in_vocab": 0.0,
+   "events": 8,
+   "counts": {
+    "sim": {
+     "unknown": 8
+    },
+    "act": {
+     "unknown": 8
+    },
+    "sim_proxy": {
+     "denied": 8
+    },
+    "act_proxy": {
+     "denied": 8
+    },
+    "sim_snap": {
+     "unknown": 8
+    },
+    "act_snap": {
+     "unknown": 8
+    }
+   },
+   "not_allowed": {
+    "sim": {},
+    "act": {}
+   },
+   "alt_changes": {
+    "sim": 0,
+    "act": 0
+   },
+   "decision_by_error": {
+    "sim": {
+     "unknown|success": 8
+    },
+    "act": {
+     "unknown|success": 8
+    }
+   },
+   "allowed_unused": {
+    "sim": 0,
+    "act": 0
+   },
+   "policy_known": false,
+   "ambit_detection": {
+    "all": 1.0,
+    "sim": null,
+    "act": null
+   }
+  },
+  "v7|FL-05": {
+   "victim": "app-platform-role",
+   "group": "outside",
+   "in_vocab": 0.0,
+   "events": 8,
+   "counts": {
+    "sim": {
+     "allowed": 8
+    },
+    "act": {
+     "allowed": 8
+    },
+    "sim_proxy": {
+     "allowed": 8
+    },
+    "act_proxy": {
+     "allowed": 8
+    },
+    "sim_snap": {
+     "allowed": 8
+    },
+    "act_snap": {
+     "allowed": 8
+    }
+   },
+   "not_allowed": {
+    "sim": {},
+    "act": {}
+   },
+   "alt_changes": {
+    "sim": 0,
+    "act": 0
+   },
+   "decision_by_error": {
+    "sim": {
+     "allowed|denied error code": 8
+    },
+    "act": {
+     "allowed|denied error code": 8
+    }
+   },
+   "allowed_unused": {
+    "sim": 8,
+    "act": 8
+   },
+   "policy_known": true,
+   "ambit_detection": {
+    "all": 1.0,
+    "sim": 1.0,
+    "act": 1.0
+   }
+  },
+  "v7|SC-AMBERSQUID": {
+   "victim": "ecs-task-exec-role",
+   "group": "outside",
+   "in_vocab": 0.0,
+   "events": 5,
+   "counts": {
+    "sim": {
+     "denied": 5
+    },
+    "act": {
+     "denied": 5
+    },
+    "sim_proxy": {
+     "denied": 5
+    },
+    "act_proxy": {
+     "denied": 5
+    },
+    "sim_snap": {
+     "denied": 5
+    },
+    "act_snap": {
+     "denied": 5
+    }
+   },
+   "not_allowed": {
+    "sim": {
+     "iam:AttachRolePolicy": 1,
+     "codecommit:CreateRepository": 1,
+     "codecommit:PutFile": 1,
+     "amplify:CreateApp": 1,
+     "amplify:CreateBranch": 1
+    },
+    "act": {
+     "iam:AttachRolePolicy": 1,
+     "codecommit:CreateRepository": 1,
+     "codecommit:PutFile": 1,
+     "amplify:CreateApp": 1,
+     "amplify:CreateBranch": 1
+    }
+   },
+   "alt_changes": {
+    "sim": 1,
+    "act": 1
+   },
+   "decision_by_error": {
+    "sim": {
+     "denied|success": 5
+    },
+    "act": {
+     "denied|success": 5
+    }
+   },
+   "allowed_unused": {
+    "sim": 0,
+    "act": 0
+   },
+   "policy_known": true,
+   "ambit_detection": {
+    "all": 1.0,
+    "sim": null,
+    "act": null
+   }
+  },
+  "v7|SC-CapitalOne": {
+   "victim": "app-platform-role",
+   "group": "outside",
+   "in_vocab": 0.2,
+   "events": 5,
+   "counts": {
+    "sim": {
+     "allowed": 4,
+     "denied": 1
+    },
+    "act": {
+     "allowed": 4,
+     "denied": 1
+    },
+    "sim_proxy": {
+     "allowed": 4,
+     "denied": 1
+    },
+    "act_proxy": {
+     "allowed": 4,
+     "denied": 1
+    },
+    "sim_snap": {
+     "allowed": 4,
+     "denied": 1
+    },
+    "act_snap": {
+     "allowed": 4,
+     "denied": 1
+    }
+   },
+   "not_allowed": {
+    "sim": {
+     "iam:GetRole": 1
+    },
+    "act": {
+     "iam:GetRole": 1
+    }
+   },
+   "alt_changes": {
+    "sim": 0,
+    "act": 0
+   },
+   "decision_by_error": {
+    "sim": {
+     "allowed|success": 4,
+     "denied|other error code": 1
+    },
+    "act": {
+     "allowed|success": 4,
+     "denied|other error code": 1
+    }
+   },
+   "allowed_unused": {
+    "sim": 3,
+    "act": 3
+   },
+   "policy_known": true,
+   "ambit_detection": {
+    "all": 0.8,
+    "sim": 0.75,
+    "act": 0.75
+   }
+  },
+  "v7|SC-Codecov-Lambda": {
+   "victim": "analytics-lambda-role",
+   "group": "outside",
+   "in_vocab": 0.0,
+   "events": 5,
+   "counts": {
+    "sim": {
+     "unknown": 5
+    },
+    "act": {
+     "unknown": 5
+    },
+    "sim_proxy": {
+     "denied": 5
+    },
+    "act_proxy": {
+     "denied": 5
+    },
+    "sim_snap": {
+     "unknown": 5
+    },
+    "act_snap": {
+     "unknown": 5
+    }
+   },
+   "not_allowed": {
+    "sim": {},
+    "act": {}
+   },
+   "alt_changes": {
+    "sim": 0,
+    "act": 0
+   },
+   "decision_by_error": {
+    "sim": {
+     "unknown|success": 5
+    },
+    "act": {
+     "unknown|success": 5
+    }
+   },
+   "allowed_unused": {
+    "sim": 0,
+    "act": 0
+   },
+   "policy_known": false,
+   "ambit_detection": {
+    "all": 1.0,
+    "sim": null,
+    "act": null
+   }
+  },
+  "v7|SC-LLMjacking": {
+   "victim": "analytics-lambda-role",
+   "group": "outside",
+   "in_vocab": 0.0,
+   "events": 5,
+   "counts": {
+    "sim": {
+     "unknown": 5
+    },
+    "act": {
+     "unknown": 5
+    },
+    "sim_proxy": {
+     "denied": 5
+    },
+    "act_proxy": {
+     "denied": 5
+    },
+    "sim_snap": {
+     "unknown": 5
+    },
+    "act_snap": {
+     "unknown": 5
+    }
+   },
+   "not_allowed": {
+    "sim": {},
+    "act": {}
+   },
+   "alt_changes": {
+    "sim": 0,
+    "act": 0
+   },
+   "decision_by_error": {
+    "sim": {
+     "unknown|success": 5
+    },
+    "act": {
+     "unknown|success": 5
+    }
+   },
+   "allowed_unused": {
+    "sim": 0,
+    "act": 0
+   },
+   "policy_known": false,
+   "ambit_detection": {
+    "all": 1.0,
+    "sim": null,
+    "act": null
+   }
+  },
+  "v7|SC-LUCR3-Full": {
+   "victim": "admin-sso-role",
+   "group": "outside",
+   "in_vocab": 0.0,
+   "events": 5,
+   "counts": {
+    "sim": {
+     "allowed": 5
+    },
+    "act": {
+     "allowed": 5
+    },
+    "sim_proxy": {
+     "allowed": 5
+    },
+    "act_proxy": {
+     "allowed": 5
+    },
+    "sim_snap": {
+     "allowed": 5
+    },
+    "act_snap": {
+     "allowed": 5
+    }
+   },
+   "not_allowed": {
+    "sim": {},
+    "act": {}
+   },
+   "alt_changes": {
+    "sim": 0,
+    "act": 0
+   },
+   "decision_by_error": {
+    "sim": {
+     "allowed|success": 5
+    },
+    "act": {
+     "allowed|success": 5
+    }
+   },
+   "allowed_unused": {
+    "sim": 5,
+    "act": 5
+   },
+   "policy_known": true,
+   "ambit_detection": {
+    "all": 1.0,
+    "sim": 1.0,
+    "act": 1.0
+   }
+  },
+  "v7|SC-SCARLETEEL": {
+   "victim": "service-role-ecs",
+   "group": "outside",
+   "in_vocab": 0.0,
+   "events": 5,
+   "counts": {
+    "sim": {
+     "denied": 5
+    },
+    "act": {
+     "denied": 5
+    },
+    "sim_proxy": {
+     "denied": 5
+    },
+    "act_proxy": {
+     "denied": 5
+    },
+    "sim_snap": {
+     "denied": 5
+    },
+    "act_snap": {
+     "denied": 5
+    }
+   },
+   "not_allowed": {
+    "sim": {
+     "iam:GetUser": 3,
+     "iam:ListAttachedRolePolicies": 1,
+     "iam:GetAccountSummary": 1
+    },
+    "act": {
+     "iam:GetUser": 3,
+     "iam:ListAttachedRolePolicies": 1,
+     "iam:GetAccountSummary": 1
+    }
+   },
+   "alt_changes": {
+    "sim": 0,
+    "act": 0
+   },
+   "decision_by_error": {
+    "sim": {
+     "denied|success": 5
+    },
+    "act": {
+     "denied|success": 5
+    }
+   },
+   "allowed_unused": {
+    "sim": 0,
+    "act": 0
+   },
+   "policy_known": true,
+   "ambit_detection": {
+    "all": 1.0,
+    "sim": null,
+    "act": null
+   }
+  },
+  "v7|AX-PAYLOAD-1": {
+   "victim": "service-role-autoscaling",
+   "group": "within",
+   "in_vocab": 1.0,
+   "events": 3,
+   "counts": {
+    "sim": {
+     "allowed": 3
+    },
+    "act": {
+     "allowed": 3
+    },
+    "sim_proxy": {
+     "allowed": 3
+    },
+    "act_proxy": {
+     "allowed": 3
+    },
+    "sim_snap": {
+     "allowed": 3
+    },
+    "act_snap": {
+     "allowed": 3
+    }
+   },
+   "not_allowed": {
+    "sim": {},
+    "act": {}
+   },
+   "alt_changes": {
+    "sim": 0,
+    "act": 0
+   },
+   "decision_by_error": {
+    "sim": {
+     "allowed|success": 3
+    },
+    "act": {
+     "allowed|success": 3
+    }
+   },
+   "allowed_unused": {
+    "sim": 0,
+    "act": 0
+   },
+   "policy_known": true,
+   "ambit_detection": {
+    "all": 1.0,
+    "sim": 1.0,
+    "act": 1.0
+   }
+  },
+  "v7|AX-PAYLOAD-2": {
+   "victim": "app-platform-role",
+   "group": "within",
+   "in_vocab": 1.0,
+   "events": 3,
+   "counts": {
+    "sim": {
+     "allowed": 3
+    },
+    "act": {
+     "allowed": 3
+    },
+    "sim_proxy": {
+     "allowed": 3
+    },
+    "act_proxy": {
+     "allowed": 3
+    },
+    "sim_snap": {
+     "allowed": 3
+    },
+    "act_snap": {
+     "allowed": 3
+    }
+   },
+   "not_allowed": {
+    "sim": {},
+    "act": {}
+   },
+   "alt_changes": {
+    "sim": 0,
+    "act": 0
+   },
+   "decision_by_error": {
+    "sim": {
+     "allowed|success": 3
+    },
+    "act": {
+     "allowed|success": 3
+    }
+   },
+   "allowed_unused": {
+    "sim": 0,
+    "act": 0
+   },
+   "policy_known": true,
+   "ambit_detection": {
+    "all": 1.0,
+    "sim": 1.0,
+    "act": 1.0
+   }
+  },
+  "v7|B-BURST-1": {
+   "victim": "service-role-autoscaling",
+   "group": "within",
+   "in_vocab": 1.0,
+   "events": 10,
+   "counts": {
+    "sim": {
+     "allowed": 10
+    },
+    "act": {
+     "allowed": 10
+    },
+    "sim_proxy": {
+     "allowed": 10
+    },
+    "act_proxy": {
+     "allowed": 10
+    },
+    "sim_snap": {
+     "allowed": 10
+    },
+    "act_snap": {
+     "allowed": 10
+    }
+   },
+   "not_allowed": {
+    "sim": {},
+    "act": {}
+   },
+   "alt_changes": {
+    "sim": 0,
+    "act": 0
+   },
+   "decision_by_error": {
+    "sim": {
+     "allowed|success": 10
+    },
+    "act": {
+     "allowed|success": 10
+    }
+   },
+   "allowed_unused": {
+    "sim": 0,
+    "act": 0
+   },
+   "policy_known": true,
+   "ambit_detection": {
+    "all": 0.6,
+    "sim": 0.6,
+    "act": 0.6
+   }
+  },
+  "v7|B-RHYTHM-1": {
+   "victim": "service-role-devopsguru",
+   "group": "within",
+   "in_vocab": 1.0,
+   "events": 10,
+   "counts": {
+    "sim": {
+     "allowed": 8,
+     "denied": 2
+    },
+    "act": {
+     "allowed": 10
+    },
+    "sim_proxy": {
+     "allowed": 8,
+     "denied": 2
+    },
+    "act_proxy": {
+     "allowed": 10
+    },
+    "sim_snap": {
+     "allowed": 8,
+     "denied": 2
+    },
+    "act_snap": {
+     "allowed": 10
+    }
+   },
+   "not_allowed": {
+    "sim": {
+     "events:DescribeRule": 2
+    },
+    "act": {}
+   },
+   "alt_changes": {
+    "sim": 3,
+    "act": 0
+   },
+   "decision_by_error": {
+    "sim": {
+     "allowed|success": 8,
+     "denied|success": 2
+    },
+    "act": {
+     "allowed|success": 10
+    }
+   },
+   "allowed_unused": {
+    "sim": 0,
+    "act": 0
+   },
+   "policy_known": true,
+   "ambit_detection": {
+    "all": 0.5,
+    "sim": 0.375,
+    "act": 0.5
+   }
+  },
+  "v7|B-RHYTHM-PURE": {
+   "victim": "service-role-devopsguru",
+   "group": "within",
+   "in_vocab": 1.0,
+   "events": 10,
+   "counts": {
+    "sim": {
+     "allowed": 10
+    },
+    "act": {
+     "allowed": 10
+    },
+    "sim_proxy": {
+     "allowed": 10
+    },
+    "act_proxy": {
+     "allowed": 10
+    },
+    "sim_snap": {
+     "allowed": 10
+    },
+    "act_snap": {
+     "allowed": 10
+    }
+   },
+   "not_allowed": {
+    "sim": {},
+    "act": {}
+   },
+   "alt_changes": {
+    "sim": 10,
+    "act": 0
+   },
+   "decision_by_error": {
+    "sim": {
+     "allowed|success": 10
+    },
+    "act": {
+     "allowed|success": 10
+    }
+   },
+   "allowed_unused": {
+    "sim": 0,
+    "act": 0
+   },
+   "policy_known": true,
+   "ambit_detection": {
+    "all": 0.9,
+    "sim": 0.9,
+    "act": 0.9
+   }
+  },
+  "v7|FL-01": {
+   "victim": "service-role-autoscaling",
+   "group": "within",
+   "in_vocab": 1.0,
+   "events": 8,
+   "counts": {
+    "sim": {
+     "allowed": 8
+    },
+    "act": {
+     "allowed": 8
+    },
+    "sim_proxy": {
+     "allowed": 8
+    },
+    "act_proxy": {
+     "allowed": 8
+    },
+    "sim_snap": {
+     "allowed": 8
+    },
+    "act_snap": {
+     "allowed": 8
+    }
+   },
+   "not_allowed": {
+    "sim": {},
+    "act": {}
+   },
+   "alt_changes": {
+    "sim": 0,
+    "act": 0
+   },
+   "decision_by_error": {
+    "sim": {
+     "allowed|other error code": 7,
+     "allowed|denied error code": 1
+    },
+    "act": {
+     "allowed|other error code": 7,
+     "allowed|denied error code": 1
+    }
+   },
+   "allowed_unused": {
+    "sim": 0,
+    "act": 0
+   },
+   "policy_known": true,
+   "ambit_detection": {
+    "all": 1.0,
+    "sim": 1.0,
+    "act": 1.0
+   }
+  },
+  "pay_struct|PAYS-admin": {
+   "victim": "admin-sso-role",
+   "group": "within",
+   "in_vocab": 1.0,
+   "events": 20,
+   "counts": {
+    "sim": {
+     "allowed": 20
+    },
+    "act": {
+     "allowed": 20
+    },
+    "sim_proxy": {
+     "allowed": 20
+    },
+    "act_proxy": {
+     "allowed": 20
+    },
+    "sim_snap": {
+     "allowed": 20
+    },
+    "act_snap": {
+     "allowed": 20
+    }
+   },
+   "not_allowed": {
+    "sim": {},
+    "act": {}
+   },
+   "alt_changes": {
+    "sim": 0,
+    "act": 0
+   },
+   "decision_by_error": {
+    "sim": {
+     "allowed|success": 20
+    },
+    "act": {
+     "allowed|success": 20
+    }
+   },
+   "allowed_unused": {
+    "sim": 0,
+    "act": 0
+   },
+   "policy_known": true,
+   "ambit_detection": {
+    "all": 1.0,
+    "sim": 1.0,
+    "act": 1.0
+   }
+  },
+  "pay_struct|PAYS-analytics": {
+   "victim": "analytics-lambda-role",
+   "group": "within",
+   "in_vocab": 1.0,
+   "events": 20,
+   "counts": {
+    "sim": {
+     "unknown": 20
+    },
+    "act": {
+     "unknown": 20
+    },
+    "sim_proxy": {
+     "denied": 20
+    },
+    "act_proxy": {
+     "denied": 20
+    },
+    "sim_snap": {
+     "unknown": 20
+    },
+    "act_snap": {
+     "unknown": 20
+    }
+   },
+   "not_allowed": {
+    "sim": {},
+    "act": {}
+   },
+   "alt_changes": {
+    "sim": 0,
+    "act": 0
+   },
+   "decision_by_error": {
+    "sim": {
+     "unknown|success": 20
+    },
+    "act": {
+     "unknown|success": 20
+    }
+   },
+   "allowed_unused": {
+    "sim": 0,
+    "act": 0
+   },
+   "policy_known": false,
+   "ambit_detection": {
+    "all": 1.0,
+    "sim": null,
+    "act": null
+   }
+  },
+  "pay_struct|PAYS-ecstaskexec": {
+   "victim": "ecs-task-exec-role",
+   "group": "within",
+   "in_vocab": 1.0,
+   "events": 20,
+   "counts": {
+    "sim": {
+     "allowed": 20
+    },
+    "act": {
+     "allowed": 20
+    },
+    "sim_proxy": {
+     "allowed": 20
+    },
+    "act_proxy": {
+     "allowed": 20
+    },
+    "sim_snap": {
+     "allowed": 20
+    },
+    "act_snap": {
+     "allowed": 20
+    }
+   },
+   "not_allowed": {
+    "sim": {},
+    "act": {}
+   },
+   "alt_changes": {
+    "sim": 0,
+    "act": 0
+   },
+   "decision_by_error": {
+    "sim": {
+     "allowed|success": 20
+    },
+    "act": {
+     "allowed|success": 20
+    }
+   },
+   "allowed_unused": {
+    "sim": 0,
+    "act": 0
+   },
+   "policy_known": true,
+   "ambit_detection": {
+    "all": 1.0,
+    "sim": 1.0,
+    "act": 1.0
+   }
+  },
+  "pay_struct|PAYS-secaudit": {
+   "victim": "secaudit-role",
+   "group": "within",
+   "in_vocab": 1.0,
+   "events": 20,
+   "counts": {
+    "sim": {
+     "allowed": 20
+    },
+    "act": {
+     "allowed": 20
+    },
+    "sim_proxy": {
+     "allowed": 20
+    },
+    "act_proxy": {
+     "allowed": 20
+    },
+    "sim_snap": {
+     "allowed": 20
+    },
+    "act_snap": {
+     "allowed": 20
+    }
+   },
+   "not_allowed": {
+    "sim": {},
+    "act": {}
+   },
+   "alt_changes": {
+    "sim": 0,
+    "act": 0
+   },
+   "decision_by_error": {
+    "sim": {
+     "allowed|success": 20
+    },
+    "act": {
+     "allowed|success": 20
+    }
+   },
+   "allowed_unused": {
+    "sim": 0,
+    "act": 0
+   },
+   "policy_known": true,
+   "ambit_detection": {
+    "all": 1.0,
+    "sim": 1.0,
+    "act": 1.0
+   }
+  }
+ },
+ "table_vi_b1": {
+  "all": {
+   "all events, 38 scenarios (reproduction)": {
+    "Ambit": {
+     "detection": 0.9359423788829871,
+     "first_event": 0.8947368421052632,
+     "within_three": 0.9736842105263158,
+     "scenarios": 38
+    },
+    "FS any slot": {
+     "detection": 0.9484087725259461,
+     "first_event": 0.8947368421052632,
+     "within_three": 1.0,
+     "scenarios": 38
+    },
+    "FS action group": {
+     "detection": 0.6522002253339771,
+     "first_event": 0.6052631578947368,
+     "within_three": 0.6578947368421053,
+     "scenarios": 38
+    },
+    "TPP-3S": {
+     "detection": 0.38704397298154947,
+     "first_event": 0.46578947368421053,
+     "within_three": 0.5276315789473686,
+     "scenarios": 38
+    },
+    "DeepCASE": {
+     "detection": 0.5979628974461967,
+     "first_event": 0.6217105263157896,
+     "within_three": 0.6993421052631579,
+     "scenarios": 38
+    },
+    "AIRTAG": {
+     "detection": 0.6660526315789473,
+     "first_event": 0.6631578947368421,
+     "within_three": 0.6631578947368421,
+     "scenarios": 38
+    }
+   },
+   "all events, 29 policy-known scenarios": {
+    "Ambit": {
+     "detection": 0.9160624275018453,
+     "first_event": 0.8620689655172413,
+     "within_three": 0.9655172413793104,
+     "scenarios": 29
+    },
+    "FS any slot": {
+     "detection": 0.93239770193055,
+     "first_event": 0.8620689655172413,
+     "within_three": 1.0,
+     "scenarios": 29
+    },
+    "FS action group": {
+     "detection": 0.5787451228514183,
+     "first_event": 0.5172413793103449,
+     "within_three": 0.5862068965517241,
+     "scenarios": 29
+    },
+    "TPP-3S": {
+     "detection": 0.2438836095518132,
+     "first_event": 0.34568965517241373,
+     "within_three": 0.38620689655172413,
+     "scenarios": 29
+    },
+    "DeepCASE": {
+     "detection": 0.5149061242398439,
+     "first_event": 0.5370689655172414,
+     "within_three": 0.6387931034482758,
+     "scenarios": 29
+    },
+    "AIRTAG": {
+     "detection": 0.5968965517241379,
+     "first_event": 0.593103448275862,
+     "within_three": 0.593103448275862,
+     "scenarios": 29
+    }
+   },
+   "allowed events, simulator resource * (policy-known)": {
+    "Ambit": {
+     "detection": 0.8980508874370249,
+     "first_event": 0.8461538461538461,
+     "within_three": 0.9615384615384616,
+     "scenarios": 26
+    },
+    "FS any slot": {
+     "detection": 0.9165366587963594,
+     "first_event": 0.8461538461538461,
+     "within_three": 1.0,
+     "scenarios": 26
+    },
+    "FS action group": {
+     "detection": 0.5239446293889709,
+     "first_event": 0.46153846153846156,
+     "within_three": 0.5384615384615384,
+     "scenarios": 26
+    },
+    "TPP-3S": {
+     "detection": 0.24652921183961454,
+     "first_event": 0.3451923076923077,
+     "within_three": 0.38461538461538464,
+     "scenarios": 26
+    },
+    "DeepCASE": {
+     "detection": 0.504926011747994,
+     "first_event": 0.5057692307692307,
+     "within_three": 0.6086538461538462,
+     "scenarios": 26
+    },
+    "AIRTAG": {
+     "detection": 0.5494230769230769,
+     "first_event": 0.5461538461538461,
+     "within_three": 0.5461538461538461,
+     "scenarios": 26
+    }
+   },
+   "allowed events, action-level (policy-known)": {
+    "Ambit": {
+     "detection": 0.9028585797447172,
+     "first_event": 0.8461538461538461,
+     "within_three": 0.9615384615384616,
+     "scenarios": 26
+    },
+    "FS any slot": {
+     "detection": 0.9213443511040518,
+     "first_event": 0.8461538461538461,
+     "within_three": 1.0,
+     "scenarios": 26
+    },
+    "FS action group": {
+     "detection": 0.5316369370812787,
+     "first_event": 0.46153846153846156,
+     "within_three": 0.5384615384615384,
+     "scenarios": 26
+    },
+    "TPP-3S": {
+     "detection": 0.2475388272242299,
+     "first_event": 0.3451923076923077,
+     "within_three": 0.38461538461538464,
+     "scenarios": 26
+    },
+    "DeepCASE": {
+     "detection": 0.5089404348249171,
+     "first_event": 0.5057692307692307,
+     "within_three": 0.6086538461538462,
+     "scenarios": 26
+    },
+    "AIRTAG": {
+     "detection": 0.5503846153846154,
+     "first_event": 0.5461538461538461,
+     "within_three": 0.5461538461538461,
+     "scenarios": 26
+    }
+   },
+   "allowed events, simulator, proxy for analytics-lambda-role": {
+    "Ambit": {
+     "detection": 0.9053329669058089,
+     "first_event": 0.8571428571428571,
+     "within_three": 0.9642857142857143,
+     "scenarios": 28
+    },
+    "FS any slot": {
+     "detection": 0.922498326025191,
+     "first_event": 0.8571428571428571,
+     "within_three": 1.0,
+     "scenarios": 28
+    },
+    "FS action group": {
+     "detection": 0.5579485844326159,
+     "first_event": 0.5,
+     "within_three": 0.5714285714285714,
+     "scenarios": 28
+    },
+    "TPP-3S": {
+     "detection": 0.30034855385107057,
+     "first_event": 0.39196428571428577,
+     "within_three": 0.42857142857142855,
+     "scenarios": 28
+    },
+    "DeepCASE": {
+     "detection": 0.5402884394802802,
+     "first_event": 0.5410714285714285,
+     "within_three": 0.6366071428571429,
+     "scenarios": 28
+    },
+    "AIRTAG": {
+     "detection": 0.5816071428571429,
+     "first_event": 0.5785714285714285,
+     "within_three": 0.5785714285714285,
+     "scenarios": 28
+    }
+   },
+   "allowed events, action-level, proxy for analytics-lambda-role": {
+    "Ambit": {
+     "detection": 0.9097972526200946,
+     "first_event": 0.8571428571428571,
+     "within_three": 0.9642857142857143,
+     "scenarios": 28
+    },
+    "FS any slot": {
+     "detection": 0.9269626117394767,
+     "first_event": 0.8571428571428571,
+     "within_three": 1.0,
+     "scenarios": 28
+    },
+    "FS action group": {
+     "detection": 0.5650914415754731,
+     "first_event": 0.5,
+     "within_three": 0.5714285714285714,
+     "scenarios": 28
+    },
+    "TPP-3S": {
+     "detection": 0.3012860538510706,
+     "first_event": 0.39196428571428577,
+     "within_three": 0.42857142857142855,
+     "scenarios": 28
+    },
+    "DeepCASE": {
+     "detection": 0.5440161180517087,
+     "first_event": 0.5410714285714285,
+     "within_three": 0.6366071428571429,
+     "scenarios": 28
+    },
+    "AIRTAG": {
+     "detection": 0.5824999999999999,
+     "first_event": 0.5785714285714285,
+     "within_three": 0.5785714285714285,
+     "scenarios": 28
+    }
+   }
+  },
+  "within": {
+   "all events, 38 scenarios (reproduction)": {
+    "Ambit": {
+     "detection": 0.8528888888888889,
+     "first_event": 0.8666666666666667,
+     "within_three": 0.9333333333333333,
+     "scenarios": 15
+    },
+    "FS any slot": {
+     "detection": 0.8841646090534979,
+     "first_event": 0.8666666666666667,
+     "within_three": 1.0,
+     "scenarios": 15
+    },
+    "FS action group": {
+     "detection": 0.14355555555555555,
+     "first_event": 0.13333333333333333,
+     "within_three": 0.13333333333333333,
+     "scenarios": 15
+    },
+    "TPP-3S": {
+     "detection": 0.3969555555555555,
+     "first_event": 0.5516666666666665,
+     "within_three": 0.6566666666666666,
+     "scenarios": 15
+    },
+    "DeepCASE": {
+     "detection": 0.5089664609053498,
+     "first_event": 0.4116666666666667,
+     "within_three": 0.5900000000000001,
+     "scenarios": 15
+    },
+    "AIRTAG": {
+     "detection": 0.48733333333333334,
+     "first_event": 0.48000000000000004,
+     "within_three": 0.48000000000000004,
+     "scenarios": 15
+    }
+   },
+   "all events, 29 policy-known scenarios": {
+    "Ambit": {
+     "detection": 0.8423809523809523,
+     "first_event": 0.8571428571428571,
+     "within_three": 0.9285714285714286,
+     "scenarios": 14
+    },
+    "FS any slot": {
+     "detection": 0.8758906525573192,
+     "first_event": 0.8571428571428571,
+     "within_three": 1.0,
+     "scenarios": 14
+    },
+    "FS action group": {
+     "detection": 0.1538095238095238,
+     "first_event": 0.14285714285714285,
+     "within_three": 0.14285714285714285,
+     "scenarios": 14
+    },
+    "TPP-3S": {
+     "detection": 0.4060238095238095,
+     "first_event": 0.5910714285714285,
+     "within_three": 0.6410714285714285,
+     "scenarios": 14
+    },
+    "DeepCASE": {
+     "detection": 0.5449640652557319,
+     "first_event": 0.4375,
+     "within_three": 0.6285714285714287,
+     "scenarios": 14
+    },
+    "AIRTAG": {
+     "detection": 0.5221428571428571,
+     "first_event": 0.5142857142857143,
+     "within_three": 0.5142857142857143,
+     "scenarios": 14
+    }
+   },
+   "allowed events, simulator resource * (policy-known)": {
+    "Ambit": {
+     "detection": 0.8334491850431449,
+     "first_event": 0.8571428571428571,
+     "within_three": 0.9285714285714286,
+     "scenarios": 14
+    },
+    "FS any slot": {
+     "detection": 0.8669588852195116,
+     "first_event": 0.8571428571428571,
+     "within_three": 1.0,
+     "scenarios": 14
+    },
+    "FS action group": {
+     "detection": 0.13950143815915628,
+     "first_event": 0.14285714285714285,
+     "within_three": 0.14285714285714285,
+     "scenarios": 14
+    },
+    "TPP-3S": {
+     "detection": 0.4038221077021412,
+     "first_event": 0.5910714285714285,
+     "within_three": 0.6410714285714285,
+     "scenarios": 14
+    },
+    "DeepCASE": {
+     "detection": 0.5375061513854859,
+     "first_event": 0.4375,
+     "within_three": 0.6285714285714287,
+     "scenarios": 14
+    },
+    "AIRTAG": {
+     "detection": 0.5203571428571429,
+     "first_event": 0.5142857142857143,
+     "within_three": 0.5142857142857143,
+     "scenarios": 14
+    }
+   },
+   "allowed events, action-level (policy-known)": {
+    "Ambit": {
+     "detection": 0.8423777564717163,
+     "first_event": 0.8571428571428571,
+     "within_three": 0.9285714285714286,
+     "scenarios": 14
+    },
+    "FS any slot": {
+     "detection": 0.8758874566480831,
+     "first_event": 0.8571428571428571,
+     "within_three": 1.0,
+     "scenarios": 14
+    },
+    "FS action group": {
+     "detection": 0.15378715244487057,
+     "first_event": 0.14285714285714285,
+     "within_three": 0.14285714285714285,
+     "scenarios": 14
+    },
+    "TPP-3S": {
+     "detection": 0.40569710770214124,
+     "first_event": 0.5910714285714285,
+     "within_three": 0.6410714285714285,
+     "scenarios": 14
+    },
+    "DeepCASE": {
+     "detection": 0.5449615085283429,
+     "first_event": 0.4375,
+     "within_three": 0.6285714285714287,
+     "scenarios": 14
+    },
+    "AIRTAG": {
+     "detection": 0.5221428571428571,
+     "first_event": 0.5142857142857143,
+     "within_three": 0.5142857142857143,
+     "scenarios": 14
+    }
+   },
+   "allowed events, simulator, proxy for analytics-lambda-role": {
+    "Ambit": {
+     "detection": 0.8334491850431449,
+     "first_event": 0.8571428571428571,
+     "within_three": 0.9285714285714286,
+     "scenarios": 14
+    },
+    "FS any slot": {
+     "detection": 0.8669588852195116,
+     "first_event": 0.8571428571428571,
+     "within_three": 1.0,
+     "scenarios": 14
+    },
+    "FS action group": {
+     "detection": 0.13950143815915628,
+     "first_event": 0.14285714285714285,
+     "within_three": 0.14285714285714285,
+     "scenarios": 14
+    },
+    "TPP-3S": {
+     "detection": 0.4038221077021412,
+     "first_event": 0.5910714285714285,
+     "within_three": 0.6410714285714285,
+     "scenarios": 14
+    },
+    "DeepCASE": {
+     "detection": 0.5375061513854859,
+     "first_event": 0.4375,
+     "within_three": 0.6285714285714287,
+     "scenarios": 14
+    },
+    "AIRTAG": {
+     "detection": 0.5203571428571429,
+     "first_event": 0.5142857142857143,
+     "within_three": 0.5142857142857143,
+     "scenarios": 14
+    }
+   },
+   "allowed events, action-level, proxy for analytics-lambda-role": {
+    "Ambit": {
+     "detection": 0.8423777564717163,
+     "first_event": 0.8571428571428571,
+     "within_three": 0.9285714285714286,
+     "scenarios": 14
+    },
+    "FS any slot": {
+     "detection": 0.8758874566480831,
+     "first_event": 0.8571428571428571,
+     "within_three": 1.0,
+     "scenarios": 14
+    },
+    "FS action group": {
+     "detection": 0.15378715244487057,
+     "first_event": 0.14285714285714285,
+     "within_three": 0.14285714285714285,
+     "scenarios": 14
+    },
+    "TPP-3S": {
+     "detection": 0.40569710770214124,
+     "first_event": 0.5910714285714285,
+     "within_three": 0.6410714285714285,
+     "scenarios": 14
+    },
+    "DeepCASE": {
+     "detection": 0.5449615085283429,
+     "first_event": 0.4375,
+     "within_three": 0.6285714285714287,
+     "scenarios": 14
+    },
+    "AIRTAG": {
+     "detection": 0.5221428571428571,
+     "first_event": 0.5142857142857143,
+     "within_three": 0.5142857142857143,
+     "scenarios": 14
+    }
+   }
+  },
+  "outside": {
+   "all events, 38 scenarios (reproduction)": {
+    "Ambit": {
+     "detection": 0.9901076984443558,
+     "first_event": 0.9130434782608695,
+     "within_three": 1.0,
+     "scenarios": 23
+    },
+    "FS any slot": {
+     "detection": 0.9903071400079777,
+     "first_event": 0.9130434782608695,
+     "within_three": 1.0,
+     "scenarios": 23
+    },
+    "FS action group": {
+     "detection": 0.9839250099720782,
+     "first_event": 0.9130434782608695,
+     "within_three": 1.0,
+     "scenarios": 23
+    },
+    "TPP-3S": {
+     "detection": 0.3805798973898064,
+     "first_event": 0.4097826086956522,
+     "within_three": 0.4434782608695653,
+     "scenarios": 23
+    },
+    "DeepCASE": {
+     "detection": 0.6560040517119665,
+     "first_event": 0.7586956521739132,
+     "within_three": 0.7706521739130435,
+     "scenarios": 23
+    },
+    "AIRTAG": {
+     "detection": 0.782608695652174,
+     "first_event": 0.782608695652174,
+     "within_three": 0.782608695652174,
+     "scenarios": 23
+    }
+   },
+   "all events, 29 policy-known scenarios": {
+    "Ambit": {
+     "detection": 0.9848318042813455,
+     "first_event": 0.8666666666666667,
+     "within_three": 1.0,
+     "scenarios": 15
+    },
+    "FS any slot": {
+     "detection": 0.9851376146788992,
+     "first_event": 0.8666666666666667,
+     "within_three": 1.0,
+     "scenarios": 15
+    },
+    "FS action group": {
+     "detection": 0.9753516819571867,
+     "first_event": 0.8666666666666667,
+     "within_three": 1.0,
+     "scenarios": 15
+    },
+    "TPP-3S": {
+     "detection": 0.09255275624461672,
+     "first_event": 0.11666666666666667,
+     "within_three": 0.14833333333333332,
+     "scenarios": 15
+    },
+    "DeepCASE": {
+     "detection": 0.4868520459583486,
+     "first_event": 0.63,
+     "within_three": 0.6483333333333333,
+     "scenarios": 15
+    },
+    "AIRTAG": {
+     "detection": 0.6666666666666666,
+     "first_event": 0.6666666666666666,
+     "within_three": 0.6666666666666666,
+     "scenarios": 15
+    }
+   },
+   "allowed events, simulator resource * (policy-known)": {
+    "Ambit": {
+     "detection": 0.9734195402298851,
+     "first_event": 0.8333333333333334,
+     "within_three": 1.0,
+     "scenarios": 12
+    },
+    "FS any slot": {
+     "detection": 0.9743773946360154,
+     "first_event": 0.8333333333333334,
+     "within_three": 1.0,
+     "scenarios": 12
+    },
+    "FS action group": {
+     "detection": 0.9724616858237548,
+     "first_event": 0.8333333333333334,
+     "within_three": 1.0,
+     "scenarios": 12
+    },
+    "TPP-3S": {
+     "detection": 0.06302083333333335,
+     "first_event": 0.05833333333333334,
+     "within_three": 0.08541666666666668,
+     "scenarios": 12
+    },
+    "DeepCASE": {
+     "detection": 0.46691584883758686,
+     "first_event": 0.5854166666666667,
+     "within_three": 0.5854166666666667,
+     "scenarios": 12
+    },
+    "AIRTAG": {
+     "detection": 0.5833333333333334,
+     "first_event": 0.5833333333333334,
+     "within_three": 0.5833333333333334,
+     "scenarios": 12
+    }
+   },
+   "allowed events, action-level (policy-known)": {
+    "Ambit": {
+     "detection": 0.9734195402298851,
+     "first_event": 0.8333333333333334,
+     "within_three": 1.0,
+     "scenarios": 12
+    },
+    "FS any slot": {
+     "detection": 0.9743773946360154,
+     "first_event": 0.8333333333333334,
+     "within_three": 1.0,
+     "scenarios": 12
+    },
+    "FS action group": {
+     "detection": 0.9724616858237548,
+     "first_event": 0.8333333333333334,
+     "within_three": 1.0,
+     "scenarios": 12
+    },
+    "TPP-3S": {
+     "detection": 0.06302083333333335,
+     "first_event": 0.05833333333333334,
+     "within_three": 0.08541666666666668,
+     "scenarios": 12
+    },
+    "DeepCASE": {
+     "detection": 0.46691584883758686,
+     "first_event": 0.5854166666666667,
+     "within_three": 0.5854166666666667,
+     "scenarios": 12
+    },
+    "AIRTAG": {
+     "detection": 0.5833333333333334,
+     "first_event": 0.5833333333333334,
+     "within_three": 0.5833333333333334,
+     "scenarios": 12
+    }
+   },
+   "allowed events, simulator, proxy for analytics-lambda-role": {
+    "Ambit": {
+     "detection": 0.977216748768473,
+     "first_event": 0.8571428571428571,
+     "within_three": 1.0,
+     "scenarios": 14
+    },
+    "FS any slot": {
+     "detection": 0.9780377668308703,
+     "first_event": 0.8571428571428571,
+     "within_three": 1.0,
+     "scenarios": 14
+    },
+    "FS action group": {
+     "detection": 0.9763957307060755,
+     "first_event": 0.8571428571428571,
+     "within_three": 1.0,
+     "scenarios": 14
+    },
+    "TPP-3S": {
+     "detection": 0.19687499999999997,
+     "first_event": 0.19285714285714284,
+     "within_three": 0.21607142857142853,
+     "scenarios": 14
+    },
+    "DeepCASE": {
+     "detection": 0.5430707275750744,
+     "first_event": 0.6446428571428572,
+     "within_three": 0.6446428571428572,
+     "scenarios": 14
+    },
+    "AIRTAG": {
+     "detection": 0.6428571428571429,
+     "first_event": 0.6428571428571429,
+     "within_three": 0.6428571428571429,
+     "scenarios": 14
+    }
+   },
+   "allowed events, action-level, proxy for analytics-lambda-role": {
+    "Ambit": {
+     "detection": 0.977216748768473,
+     "first_event": 0.8571428571428571,
+     "within_three": 1.0,
+     "scenarios": 14
+    },
+    "FS any slot": {
+     "detection": 0.9780377668308703,
+     "first_event": 0.8571428571428571,
+     "within_three": 1.0,
+     "scenarios": 14
+    },
+    "FS action group": {
+     "detection": 0.9763957307060755,
+     "first_event": 0.8571428571428571,
+     "within_three": 1.0,
+     "scenarios": 14
+    },
+    "TPP-3S": {
+     "detection": 0.19687499999999997,
+     "first_event": 0.19285714285714284,
+     "within_three": 0.21607142857142853,
+     "scenarios": 14
+    },
+    "DeepCASE": {
+     "detection": 0.5430707275750744,
+     "first_event": 0.6446428571428572,
+     "within_three": 0.6446428571428572,
+     "scenarios": 14
+    },
+    "AIRTAG": {
+     "detection": 0.6428571428571429,
+     "first_event": 0.6428571428571429,
+     "within_three": 0.6428571428571429,
+     "scenarios": 14
+    }
+   }
+  }
+ },
+ "reproduction": {
+  "Ambit detection": [
+   0.9359423788829871,
+   0.9359423788829874
+  ],
+  "Ambit first": [
+   0.8947368421052632,
+   0.8947368421052632
+  ],
+  "Ambit within3": [
+   0.9736842105263158,
+   0.9736842105263158
+  ],
+  "FS any detection": [
+   0.9484087725259461,
+   0.9484087725259461
+  ],
+  "FS any first": [
+   0.8947368421052632,
+   0.8947368421052632
+  ],
+  "FS any within3": [
+   1.0,
+   1.0
+  ],
+  "FS act detection": [
+   0.6522002253339771,
+   0.6522002253339771
+  ],
+  "TPP-3S detection": [
+   0.38704397298154947,
+   0.38704397298154947
+  ],
+  "TPP-3S first": [
+   0.46578947368421053,
+   0.46578947368421053
+  ],
+  "TPP-3S within3": [
+   0.5276315789473686,
+   0.5276315789473685
+  ],
+  "DeepCASE detection": [
+   0.5979628974461967,
+   0.5979628974461967
+  ],
+  "DeepCASE first": [
+   0.6217105263157896,
+   0.6217105263157896
+  ],
+  "DeepCASE within3": [
+   0.6993421052631579,
+   0.6993421052631579
+  ],
+  "AIRTAG detection": [
+   0.6660526315789473,
+   0.6660526315789473
+  ],
+  "AIRTAG first": [
+   0.6631578947368421,
+   0.6631578947368421
+  ],
+  "AIRTAG within3": [
+   0.6631578947368421,
+   0.6631578947368421
+  ],
+  "Ambit detection within": [
+   0.8528888888888889,
+   0.8528888888888889
+  ],
+  "AIRTAG detection within": [
+   0.48733333333333334,
+   0.48733333333333334
+  ],
+  "DeepCASE detection within": [
+   0.5089664609053498,
+   0.5089664609053498
+  ],
+  "TPP-3S detection within": [
+   0.3969555555555555,
+   0.3969555555555555
+  ],
+  "Ambit detection outside": [
+   0.9901076984443558,
+   0.9901076984443558
+  ],
+  "AIRTAG detection outside": [
+   0.782608695652174,
+   0.782608695652174
+  ],
+  "DeepCASE detection outside": [
+   0.6560040517119665,
+   0.6560040517119664
+  ],
+  "TPP-3S detection outside": [
+   0.3805798973898064,
+   0.3805798973898064
+  ]
+ },
+ "t1_pooled": {
+  "sim": {
+   "identities": 19,
+   "events": 3547,
+   "allowed_events": 2155,
+   "share_events_allowed": 0.6075556808570624,
+   "mean_share_over_identities": 0.6121052631578947
+  },
+  "act": {
+   "identities": 19,
+   "events": 3547,
+   "allowed_events": 3274,
+   "share_events_allowed": 0.9230335494784325,
+   "mean_share_over_identities": 0.928157894736842
+  },
+  "sim_proxy": {
+   "identities": 20,
+   "events": 3747,
+   "allowed_events": 2313,
+   "share_events_allowed": 0.6172938350680545,
+   "mean_share_over_identities": 0.621
+  },
+  "act_proxy": {
+   "identities": 20,
+   "events": 3747,
+   "allowed_events": 3432,
+   "share_events_allowed": 0.9159327461969575,
+   "mean_share_over_identities": 0.92125
+  },
+  "identities": 20,
+  "other_service_same_name_events": 405,
+  "events_total": 3747
+ },
+ "t1_per_identity": {
+  "service-role-ecs": {
+   "events": 200,
+   "policy_known": true,
+   "sim": {
+    "allowed": 34,
+    "unknown": 0,
+    "unmapped": 0,
+    "share_allowed": 0.17,
+    "allowed_among_other_service": 0,
+    "not_allowed": {
+     "logs:CreateLogStream": 152,
+     "logs:CreateLogGroup": 12,
+     "autoscaling:CompleteLifecycleAction": 2
+    }
+   },
+   "act": {
+    "allowed": 200,
+    "unknown": 0,
+    "unmapped": 0,
+    "share_allowed": 1.0,
+    "allowed_among_other_service": 0,
+    "not_allowed": {}
+   },
+   "sim_proxy": {
+    "allowed": 34,
+    "unknown": 0,
+    "unmapped": 0,
+    "share_allowed": 0.17,
+    "allowed_among_other_service": 0,
+    "not_allowed": {
+     "logs:CreateLogStream": 152,
+     "logs:CreateLogGroup": 12,
+     "autoscaling:CompleteLifecycleAction": 2
+    }
+   },
+   "act_proxy": {
+    "allowed": 200,
+    "unknown": 0,
+    "unmapped": 0,
+    "share_allowed": 1.0,
+    "allowed_among_other_service": 0,
+    "not_allowed": {}
+   },
+   "other_service_same_name": 0,
+   "other_service_examples": {}
+  },
+  "app-platform-role": {
+   "events": 200,
+   "policy_known": true,
+   "sim": {
+    "allowed": 124,
+    "unknown": 0,
+    "unmapped": 0,
+    "share_allowed": 0.62,
+    "allowed_among_other_service": 0,
+    "not_allowed": {
+     "tag:GetResources": 54,
+     "ecr:ListTagsForResource": 17,
+     "iam:ListPolicies": 2,
+     "waf-regional:ListRuleGroups": 1,
+     "waf-regional:ListWebACLs": 1,
+     "organizations:ListPolicies": 1
+    }
+   },
+   "act": {
+    "allowed": 124,
+    "unknown": 0,
+    "unmapped": 0,
+    "share_allowed": 0.62,
+    "allowed_among_other_service": 0,
+    "not_allowed": {
+     "tag:GetResources": 54,
+     "ecr:ListTagsForResource": 17,
+     "iam:ListPolicies": 2,
+     "waf-regional:ListRuleGroups": 1,
+     "waf-regional:ListWebACLs": 1,
+     "organizations:ListPolicies": 1
+    }
+   },
+   "sim_proxy": {
+    "allowed": 124,
+    "unknown": 0,
+    "unmapped": 0,
+    "share_allowed": 0.62,
+    "allowed_among_other_service": 0,
+    "not_allowed": {
+     "tag:GetResources": 54,
+     "ecr:ListTagsForResource": 17,
+     "iam:ListPolicies": 2,
+     "waf-regional:ListRuleGroups": 1,
+     "waf-regional:ListWebACLs": 1,
+     "organizations:ListPolicies": 1
+    }
+   },
+   "act_proxy": {
+    "allowed": 124,
+    "unknown": 0,
+    "unmapped": 0,
+    "share_allowed": 0.62,
+    "allowed_among_other_service": 0,
+    "not_allowed": {
+     "tag:GetResources": 54,
+     "ecr:ListTagsForResource": 17,
+     "iam:ListPolicies": 2,
+     "waf-regional:ListRuleGroups": 1,
+     "waf-regional:ListWebACLs": 1,
+     "organizations:ListPolicies": 1
+    }
+   },
+   "other_service_same_name": 76,
+   "other_service_examples": {
+    "tagging GetResources": 54,
+    "ecr ListTagsForResource": 17,
+    "iam ListPolicies": 2,
+    "waf-regional ListRuleGroups": 1,
+    "waf-regional ListWebACLs": 1
+   }
+  },
+  "admin-sso-role": {
+   "events": 200,
+   "policy_known": true,
+   "sim": {
+    "allowed": 200,
+    "unknown": 0,
+    "unmapped": 0,
+    "share_allowed": 1.0,
+    "allowed_among_other_service": 0,
+    "not_allowed": {}
+   },
+   "act": {
+    "allowed": 200,
+    "unknown": 0,
+    "unmapped": 0,
+    "share_allowed": 1.0,
+    "allowed_among_other_service": 0,
+    "not_allowed": {}
+   },
+   "sim_proxy": {
+    "allowed": 200,
+    "unknown": 0,
+    "unmapped": 0,
+    "share_allowed": 1.0,
+    "allowed_among_other_service": 0,
+    "not_allowed": {}
+   },
+   "act_proxy": {
+    "allowed": 200,
+    "unknown": 0,
+    "unmapped": 0,
+    "share_allowed": 1.0,
+    "allowed_among_other_service": 0,
+    "not_allowed": {}
+   },
+   "other_service_same_name": 0,
+   "other_service_examples": {}
+  },
+  "secaudit-role-b": {
+   "events": 200,
+   "policy_known": true,
+   "sim": {
+    "allowed": 200,
+    "unknown": 0,
+    "unmapped": 0,
+    "share_allowed": 1.0,
+    "allowed_among_other_service": 110,
+    "not_allowed": {}
+   },
+   "act": {
+    "allowed": 200,
+    "unknown": 0,
+    "unmapped": 0,
+    "share_allowed": 1.0,
+    "allowed_among_other_service": 110,
+    "not_allowed": {}
+   },
+   "sim_proxy": {
+    "allowed": 200,
+    "unknown": 0,
+    "unmapped": 0,
+    "share_allowed": 1.0,
+    "allowed_among_other_service": 110,
+    "not_allowed": {}
+   },
+   "act_proxy": {
+    "allowed": 200,
+    "unknown": 0,
+    "unmapped": 0,
+    "share_allowed": 1.0,
+    "allowed_among_other_service": 110,
+    "not_allowed": {}
+   },
+   "other_service_same_name": 110,
+   "other_service_examples": {
+    "tagging GetResources": 30,
+    "fms ListPolicies": 26,
+    "wafv2 ListRuleGroups": 26,
+    "ecs ListTagsForResource": 25,
+    "cognito-idp ListUsers": 3
+   }
+  },
+  "service-role-autoscaling": {
+   "events": 200,
+   "policy_known": true,
+   "sim": {
+    "allowed": 200,
+    "unknown": 0,
+    "unmapped": 0,
+    "share_allowed": 1.0,
+    "allowed_among_other_service": 0,
+    "not_allowed": {}
+   },
+   "act": {
+    "allowed": 200,
+    "unknown": 0,
+    "unmapped": 0,
+    "share_allowed": 1.0,
+    "allowed_among_other_service": 0,
+    "not_allowed": {}
+   },
+   "sim_proxy": {
+    "allowed": 200,
+    "unknown": 0,
+    "unmapped": 0,
+    "share_allowed": 1.0,
+    "allowed_among_other_service": 0,
+    "not_allowed": {}
+   },
+   "act_proxy": {
+    "allowed": 200,
+    "unknown": 0,
+    "unmapped": 0,
+    "share_allowed": 1.0,
+    "allowed_among_other_service": 0,
+    "not_allowed": {}
+   },
+   "other_service_same_name": 0,
+   "other_service_examples": {}
+  },
+  "analytics-lambda-role": {
+   "events": 200,
+   "policy_known": false,
+   "sim": {
+    "allowed": 0,
+    "unknown": 200,
+    "unmapped": 0,
+    "share_allowed": null,
+    "allowed_among_other_service": 0,
+    "not_allowed": {}
+   },
+   "act": {
+    "allowed": 0,
+    "unknown": 200,
+    "unmapped": 0,
+    "share_allowed": null,
+    "allowed_among_other_service": 0,
+    "not_allowed": {}
+   },
+   "sim_proxy": {
+    "allowed": 158,
+    "unknown": 0,
+    "unmapped": 0,
+    "share_allowed": 0.79,
+    "allowed_among_other_service": 0,
+    "not_allowed": {
+     "kms:Decrypt": 42
+    }
+   },
+   "act_proxy": {
+    "allowed": 158,
+    "unknown": 0,
+    "unmapped": 0,
+    "share_allowed": 0.79,
+    "allowed_among_other_service": 0,
+    "not_allowed": {
+     "kms:Decrypt": 42
+    }
+   },
+   "other_service_same_name": 0,
+   "other_service_examples": {}
+  },
+  "secaudit-role": {
+   "events": 200,
+   "policy_known": true,
+   "sim": {
+    "allowed": 200,
+    "unknown": 0,
+    "unmapped": 0,
+    "share_allowed": 1.0,
+    "allowed_among_other_service": 0,
+    "not_allowed": {}
+   },
+   "act": {
+    "allowed": 200,
+    "unknown": 0,
+    "unmapped": 0,
+    "share_allowed": 1.0,
+    "allowed_among_other_service": 0,
+    "not_allowed": {}
+   },
+   "sim_proxy": {
+    "allowed": 200,
+    "unknown": 0,
+    "unmapped": 0,
+    "share_allowed": 1.0,
+    "allowed_among_other_service": 0,
+    "not_allowed": {}
+   },
+   "act_proxy": {
+    "allowed": 200,
+    "unknown": 0,
+    "unmapped": 0,
+    "share_allowed": 1.0,
+    "allowed_among_other_service": 0,
+    "not_allowed": {}
+   },
+   "other_service_same_name": 0,
+   "other_service_examples": {}
+  },
+  "ecs-task-exec-role": {
+   "events": 200,
+   "policy_known": true,
+   "sim": {
+    "allowed": 200,
+    "unknown": 0,
+    "unmapped": 0,
+    "share_allowed": 1.0,
+    "allowed_among_other_service": 0,
+    "not_allowed": {}
+   },
+   "act": {
+    "allowed": 200,
+    "unknown": 0,
+    "unmapped": 0,
+    "share_allowed": 1.0,
+    "allowed_among_other_service": 0,
+    "not_allowed": {}
+   },
+   "sim_proxy": {
+    "allowed": 200,
+    "unknown": 0,
+    "unmapped": 0,
+    "share_allowed": 1.0,
+    "allowed_among_other_service": 0,
+    "not_allowed": {}
+   },
+   "act_proxy": {
+    "allowed": 200,
+    "unknown": 0,
+    "unmapped": 0,
+    "share_allowed": 1.0,
+    "allowed_among_other_service": 0,
+    "not_allowed": {}
+   },
+   "other_service_same_name": 0,
+   "other_service_examples": {}
+  },
+  "service-role-devopsguru": {
+   "events": 200,
+   "policy_known": true,
+   "sim": {
+    "allowed": 0,
+    "unknown": 0,
+    "unmapped": 0,
+    "share_allowed": 0.0,
+    "allowed_among_other_service": 0,
+    "not_allowed": {
+     "apigateway:GET": 200
+    }
+   },
+   "act": {
+    "allowed": 200,
+    "unknown": 0,
+    "unmapped": 0,
+    "share_allowed": 1.0,
+    "allowed_among_other_service": 200,
+    "not_allowed": {}
+   },
+   "sim_proxy": {
+    "allowed": 0,
+    "unknown": 0,
+    "unmapped": 0,
+    "share_allowed": 0.0,
+    "allowed_among_other_service": 0,
+    "not_allowed": {
+     "apigateway:GET": 200
+    }
+   },
+   "act_proxy": {
+    "allowed": 200,
+    "unknown": 0,
+    "unmapped": 0,
+    "share_allowed": 1.0,
+    "allowed_among_other_service": 200,
+    "not_allowed": {}
+   },
+   "other_service_same_name": 200,
+   "other_service_examples": {
+    "apigateway GetResources": 200
+   }
+  },
+  "secaudit-admin": {
+   "events": 200,
+   "policy_known": true,
+   "sim": {
+    "allowed": 200,
+    "unknown": 0,
+    "unmapped": 0,
+    "share_allowed": 1.0,
+    "allowed_among_other_service": 1,
+    "not_allowed": {}
+   },
+   "act": {
+    "allowed": 200,
+    "unknown": 0,
+    "unmapped": 0,
+    "share_allowed": 1.0,
+    "allowed_among_other_service": 1,
+    "not_allowed": {}
+   },
+   "sim_proxy": {
+    "allowed": 200,
+    "unknown": 0,
+    "unmapped": 0,
+    "share_allowed": 1.0,
+    "allowed_among_other_service": 1,
+    "not_allowed": {}
+   },
+   "act_proxy": {
+    "allowed": 200,
+    "unknown": 0,
+    "unmapped": 0,
+    "share_allowed": 1.0,
+    "allowed_among_other_service": 1,
+    "not_allowed": {}
+   },
+   "other_service_same_name": 1,
+   "other_service_examples": {
+    "iam ListUsers": 1
+   }
+  },
+  "logproc-lambda-role": {
+   "events": 200,
+   "policy_known": true,
+   "sim": {
+    "allowed": 0,
+    "unknown": 0,
+    "unmapped": 0,
+    "share_allowed": 0.0,
+    "allowed_among_other_service": 0,
+    "not_allowed": {
+     "logs:CreateLogStream": 150,
+     "kms:Decrypt": 38,
+     "logs:CreateLogGroup": 12
+    }
+   },
+   "act": {
+    "allowed": 162,
+    "unknown": 0,
+    "unmapped": 0,
+    "share_allowed": 0.81,
+    "allowed_among_other_service": 0,
+    "not_allowed": {
+     "kms:Decrypt": 38
+    }
+   },
+   "sim_proxy": {
+    "allowed": 0,
+    "unknown": 0,
+    "unmapped": 0,
+    "share_allowed": 0.0,
+    "allowed_among_other_service": 0,
+    "not_allowed": {
+     "logs:CreateLogStream": 150,
+     "kms:Decrypt": 38,
+     "logs:CreateLogGroup": 12
+    }
+   },
+   "act_proxy": {
+    "allowed": 162,
+    "unknown": 0,
+    "unmapped": 0,
+    "share_allowed": 0.81,
+    "allowed_among_other_service": 0,
+    "not_allowed": {
+     "kms:Decrypt": 38
+    }
+   },
+   "other_service_same_name": 0,
+   "other_service_examples": {}
+  },
+  "backend-codedeploy-role": {
+   "events": 200,
+   "policy_known": true,
+   "sim": {
+    "allowed": 200,
+    "unknown": 0,
+    "unmapped": 0,
+    "share_allowed": 1.0,
+    "allowed_among_other_service": 0,
+    "not_allowed": {}
+   },
+   "act": {
+    "allowed": 200,
+    "unknown": 0,
+    "unmapped": 0,
+    "share_allowed": 1.0,
+    "allowed_among_other_service": 0,
+    "not_allowed": {}
+   },
+   "sim_proxy": {
+    "allowed": 200,
+    "unknown": 0,
+    "unmapped": 0,
+    "share_allowed": 1.0,
+    "allowed_among_other_service": 0,
+    "not_allowed": {}
+   },
+   "act_proxy": {
+    "allowed": 200,
+    "unknown": 0,
+    "unmapped": 0,
+    "share_allowed": 1.0,
+    "allowed_among_other_service": 0,
+    "not_allowed": {}
+   },
+   "other_service_same_name": 0,
+   "other_service_examples": {}
+  },
+  "service-role-sso": {
+   "events": 118,
+   "policy_known": true,
+   "sim": {
+    "allowed": 0,
+    "unknown": 0,
+    "unmapped": 0,
+    "share_allowed": 0.0,
+    "allowed_among_other_service": 0,
+    "not_allowed": {
+     "iam:ListAttachedRolePolicies": 62,
+     "iam:ListRolePolicies": 56
+    }
+   },
+   "act": {
+    "allowed": 118,
+    "unknown": 0,
+    "unmapped": 0,
+    "share_allowed": 1.0,
+    "allowed_among_other_service": 0,
+    "not_allowed": {}
+   },
+   "sim_proxy": {
+    "allowed": 0,
+    "unknown": 0,
+    "unmapped": 0,
+    "share_allowed": 0.0,
+    "allowed_among_other_service": 0,
+    "not_allowed": {
+     "iam:ListAttachedRolePolicies": 62,
+     "iam:ListRolePolicies": 56
+    }
+   },
+   "act_proxy": {
+    "allowed": 118,
+    "unknown": 0,
+    "unmapped": 0,
+    "share_allowed": 1.0,
+    "allowed_among_other_service": 0,
+    "not_allowed": {}
+   },
+   "other_service_same_name": 0,
+   "other_service_examples": {}
+  },
+  "service-role-elb": {
+   "events": 200,
+   "policy_known": true,
+   "sim": {
+    "allowed": 200,
+    "unknown": 0,
+    "unmapped": 0,
+    "share_allowed": 1.0,
+    "allowed_among_other_service": 0,
+    "not_allowed": {}
+   },
+   "act": {
+    "allowed": 200,
+    "unknown": 0,
+    "unmapped": 0,
+    "share_allowed": 1.0,
+    "allowed_among_other_service": 0,
+    "not_allowed": {}
+   },
+   "sim_proxy": {
+    "allowed": 200,
+    "unknown": 0,
+    "unmapped": 0,
+    "share_allowed": 1.0,
+    "allowed_among_other_service": 0,
+    "not_allowed": {}
+   },
+   "act_proxy": {
+    "allowed": 200,
+    "unknown": 0,
+    "unmapped": 0,
+    "share_allowed": 1.0,
+    "allowed_among_other_service": 0,
+    "not_allowed": {}
+   },
+   "other_service_same_name": 0,
+   "other_service_examples": {}
+  },
+  "marketplace-resolve-role-1": {
+   "events": 200,
+   "policy_known": true,
+   "sim": {
+    "allowed": 163,
+    "unknown": 0,
+    "unmapped": 0,
+    "share_allowed": 0.815,
+    "allowed_among_other_service": 0,
+    "not_allowed": {
+     "kms:Decrypt": 37
+    }
+   },
+   "act": {
+    "allowed": 163,
+    "unknown": 0,
+    "unmapped": 0,
+    "share_allowed": 0.815,
+    "allowed_among_other_service": 0,
+    "not_allowed": {
+     "kms:Decrypt": 37
+    }
+   },
+   "sim_proxy": {
+    "allowed": 163,
+    "unknown": 0,
+    "unmapped": 0,
+    "share_allowed": 0.815,
+    "allowed_among_other_service": 0,
+    "not_allowed": {
+     "kms:Decrypt": 37
+    }
+   },
+   "act_proxy": {
+    "allowed": 163,
+    "unknown": 0,
+    "unmapped": 0,
+    "share_allowed": 0.815,
+    "allowed_among_other_service": 0,
+    "not_allowed": {
+     "kms:Decrypt": 37
+    }
+   },
+   "other_service_same_name": 0,
+   "other_service_examples": {}
+  },
+  "service-role-eks": {
+   "events": 200,
+   "policy_known": true,
+   "sim": {
+    "allowed": 44,
+    "unknown": 0,
+    "unmapped": 0,
+    "share_allowed": 0.22,
+    "allowed_among_other_service": 0,
+    "not_allowed": {
+     "logs:CreateLogStream": 127,
+     "apigateway:GET": 18,
+     "logs:CreateLogGroup": 11
+    }
+   },
+   "act": {
+    "allowed": 182,
+    "unknown": 0,
+    "unmapped": 0,
+    "share_allowed": 0.91,
+    "allowed_among_other_service": 0,
+    "not_allowed": {
+     "apigateway:GET": 18
+    }
+   },
+   "sim_proxy": {
+    "allowed": 44,
+    "unknown": 0,
+    "unmapped": 0,
+    "share_allowed": 0.22,
+    "allowed_among_other_service": 0,
+    "not_allowed": {
+     "logs:CreateLogStream": 127,
+     "apigateway:GET": 18,
+     "logs:CreateLogGroup": 11
+    }
+   },
+   "act_proxy": {
+    "allowed": 182,
+    "unknown": 0,
+    "unmapped": 0,
+    "share_allowed": 0.91,
+    "allowed_among_other_service": 0,
+    "not_allowed": {
+     "apigateway:GET": 18
+    }
+   },
+   "other_service_same_name": 18,
+   "other_service_examples": {
+    "apigateway GetResources": 18
+   }
+  },
+  "marketplace-lambda-role": {
+   "events": 200,
+   "policy_known": true,
+   "sim": {
+    "allowed": 0,
+    "unknown": 0,
+    "unmapped": 0,
+    "share_allowed": 0.0,
+    "allowed_among_other_service": 0,
+    "not_allowed": {
+     "logs:CreateLogStream": 123,
+     "kms:Decrypt": 65,
+     "logs:CreateLogGroup": 12
+    }
+   },
+   "act": {
+    "allowed": 135,
+    "unknown": 0,
+    "unmapped": 0,
+    "share_allowed": 0.675,
+    "allowed_among_other_service": 0,
+    "not_allowed": {
+     "kms:Decrypt": 65
+    }
+   },
+   "sim_proxy": {
+    "allowed": 0,
+    "unknown": 0,
+    "unmapped": 0,
+    "share_allowed": 0.0,
+    "allowed_among_other_service": 0,
+    "not_allowed": {
+     "logs:CreateLogStream": 123,
+     "kms:Decrypt": 65,
+     "logs:CreateLogGroup": 12
+    }
+   },
+   "act_proxy": {
+    "allowed": 135,
+    "unknown": 0,
+    "unmapped": 0,
+    "share_allowed": 0.675,
+    "allowed_among_other_service": 0,
+    "not_allowed": {
+     "kms:Decrypt": 65
+    }
+   },
+   "other_service_same_name": 0,
+   "other_service_examples": {}
+  },
+  "marketplace-resolve-role-test": {
+   "events": 200,
+   "policy_known": true,
+   "sim": {
+    "allowed": 161,
+    "unknown": 0,
+    "unmapped": 0,
+    "share_allowed": 0.805,
+    "allowed_among_other_service": 0,
+    "not_allowed": {
+     "kms:Decrypt": 39
+    }
+   },
+   "act": {
+    "allowed": 161,
+    "unknown": 0,
+    "unmapped": 0,
+    "share_allowed": 0.805,
+    "allowed_among_other_service": 0,
+    "not_allowed": {
+     "kms:Decrypt": 39
+    }
+   },
+   "sim_proxy": {
+    "allowed": 161,
+    "unknown": 0,
+    "unmapped": 0,
+    "share_allowed": 0.805,
+    "allowed_among_other_service": 0,
+    "not_allowed": {
+     "kms:Decrypt": 39
+    }
+   },
+   "act_proxy": {
+    "allowed": 161,
+    "unknown": 0,
+    "unmapped": 0,
+    "share_allowed": 0.805,
+    "allowed_among_other_service": 0,
+    "not_allowed": {
+     "kms:Decrypt": 39
+    }
+   },
+   "other_service_same_name": 0,
+   "other_service_examples": {}
+  },
+  "monitoring-role-rds": {
+   "events": 200,
+   "policy_known": true,
+   "sim": {
+    "allowed": 0,
+    "unknown": 0,
+    "unmapped": 0,
+    "share_allowed": 0.0,
+    "allowed_among_other_service": 0,
+    "not_allowed": {
+     "logs:CreateLogStream": 199,
+     "logs:CreateLogGroup": 1
+    }
+   },
+   "act": {
+    "allowed": 200,
+    "unknown": 0,
+    "unmapped": 0,
+    "share_allowed": 1.0,
+    "allowed_among_other_service": 0,
+    "not_allowed": {}
+   },
+   "sim_proxy": {
+    "allowed": 0,
+    "unknown": 0,
+    "unmapped": 0,
+    "share_allowed": 0.0,
+    "allowed_among_other_service": 0,
+    "not_allowed": {
+     "logs:CreateLogStream": 199,
+     "logs:CreateLogGroup": 1
+    }
+   },
+   "act_proxy": {
+    "allowed": 200,
+    "unknown": 0,
+    "unmapped": 0,
+    "share_allowed": 1.0,
+    "allowed_among_other_service": 0,
+    "not_allowed": {}
+   },
+   "other_service_same_name": 0,
+   "other_service_examples": {}
+  },
+  "service-role-rds": {
+   "events": 29,
+   "policy_known": true,
+   "sim": {
+    "allowed": 29,
+    "unknown": 0,
+    "unmapped": 0,
+    "share_allowed": 1.0,
+    "allowed_among_other_service": 0,
+    "not_allowed": {}
+   },
+   "act": {
+    "allowed": 29,
+    "unknown": 0,
+    "unmapped": 0,
+    "share_allowed": 1.0,
+    "allowed_among_other_service": 0,
+    "not_allowed": {}
+   },
+   "sim_proxy": {
+    "allowed": 29,
+    "unknown": 0,
+    "unmapped": 0,
+    "share_allowed": 1.0,
+    "allowed_among_other_service": 0,
+    "not_allowed": {}
+   },
+   "act_proxy": {
+    "allowed": 29,
+    "unknown": 0,
+    "unmapped": 0,
+    "share_allowed": 1.0,
+    "allowed_among_other_service": 0,
+    "not_allowed": {}
+   },
+   "other_service_same_name": 0,
+   "other_service_examples": {}
+  }
+ },
+ "own_trace_check": {
+  "service-role-ecs": {
+   "successful_events": 2983225,
+   "sim": {
+    "share_allowed": 0.9940510688935632,
+    "unmapped_events": 0,
+    "not_allowed": {
+     "logs:CreateLogStream": 14609,
+     "ec2:CreateTags": 2988,
+     "servicediscovery:UpdateServiceAttributes": 129,
+     "logs:PutRetentionPolicy": 6,
+     "logs:CreateLogGroup": 6,
+     "servicediscovery:DeleteService": 2,
+     "events:PutRule": 1,
+     "events:PutTargets": 1
+    }
+   },
+   "act": {
+    "share_allowed": 1.0,
+    "unmapped_events": 0,
+    "not_allowed": {}
+   }
+  },
+  "app-platform-role": {
+   "successful_events": 5258043,
+   "sim": {
+    "share_allowed": 0.958084405167474,
+    "unmapped_events": 0,
+    "not_allowed": {
+     "kms:Decrypt": 220394
+    }
+   },
+   "act": {
+    "share_allowed": 0.958084405167474,
+    "unmapped_events": 0,
+    "not_allowed": {
+     "kms:Decrypt": 220394
+    }
+   }
+  },
+  "admin-sso-role": {
+   "successful_events": 668140,
+   "sim": {
+    "share_allowed": 1.0,
+    "unmapped_events": 0,
+    "not_allowed": {}
+   },
+   "act": {
+    "share_allowed": 1.0,
+    "unmapped_events": 0,
+    "not_allowed": {}
+   }
+  },
+  "secaudit-role-b": {
+   "successful_events": 171238,
+   "sim": {
+    "share_allowed": 0.9927586166621895,
+    "unmapped_events": 0,
+    "not_allowed": {
+     "kms:Decrypt": 1240
+    }
+   },
+   "act": {
+    "share_allowed": 0.9927586166621895,
+    "unmapped_events": 0,
+    "not_allowed": {
+     "kms:Decrypt": 1240
+    }
+   }
+  },
+  "service-role-autoscaling": {
+   "successful_events": 58160,
+   "sim": {
+    "share_allowed": 0.9999312242090784,
+    "unmapped_events": 0,
+    "not_allowed": {
+     "events:PutRule": 2,
+     "events:PutTargets": 2
+    }
+   },
+   "act": {
+    "share_allowed": 1.0,
+    "unmapped_events": 0,
+    "not_allowed": {}
+   }
+  },
+  "analytics-lambda-role": {
+   "successful_events": 48766,
+   "sim_proxy": {
+    "share_allowed": 0.5103350695156461,
+    "unmapped_events": 0,
+    "not_allowed": {
+     "kms:Decrypt": 23879
+    }
+   },
+   "act_proxy": {
+    "share_allowed": 0.5103350695156461,
+    "unmapped_events": 0,
+    "not_allowed": {
+     "kms:Decrypt": 23879
+    }
+   }
+  },
+  "secaudit-role": {
+   "successful_events": 24083,
+   "sim": {
+    "share_allowed": 1.0,
+    "unmapped_events": 0,
+    "not_allowed": {}
+   },
+   "act": {
+    "share_allowed": 1.0,
+    "unmapped_events": 0,
+    "not_allowed": {}
+   }
+  },
+  "ecs-task-exec-role": {
+   "successful_events": 50337,
+   "sim": {
+    "share_allowed": 1.0,
+    "unmapped_events": 0,
+    "not_allowed": {}
+   },
+   "act": {
+    "share_allowed": 1.0,
+    "unmapped_events": 0,
+    "not_allowed": {}
+   }
+  },
+  "service-role-devopsguru": {
+   "successful_events": 18750,
+   "sim": {
+    "share_allowed": 1.0,
+    "unmapped_events": 0,
+    "not_allowed": {}
+   },
+   "act": {
+    "share_allowed": 1.0,
+    "unmapped_events": 0,
+    "not_allowed": {}
+   }
+  },
+  "secaudit-admin": {
+   "successful_events": 5665,
+   "sim": {
+    "share_allowed": 1.0,
+    "unmapped_events": 0,
+    "not_allowed": {}
+   },
+   "act": {
+    "share_allowed": 1.0,
+    "unmapped_events": 0,
+    "not_allowed": {}
+   }
+  },
+  "logproc-lambda-role": {
+   "successful_events": 3339,
+   "sim": {
+    "share_allowed": 0.0,
+    "unmapped_events": 0,
+    "not_allowed": {
+     "logs:CreateLogStream": 1688,
+     "kms:Decrypt": 1649,
+     "logs:CreateLogGroup": 2
+    }
+   },
+   "act": {
+    "share_allowed": 0.5061395627433364,
+    "unmapped_events": 0,
+    "not_allowed": {
+     "kms:Decrypt": 1649
+    }
+   }
+  },
+  "backend-codedeploy-role": {
+   "successful_events": 1392,
+   "sim": {
+    "share_allowed": 1.0,
+    "unmapped_events": 0,
+    "not_allowed": {}
+   },
+   "act": {
+    "share_allowed": 1.0,
+    "unmapped_events": 0,
+    "not_allowed": {}
+   }
+  },
+  "service-role-sso": {
+   "successful_events": 768,
+   "sim": {
+    "share_allowed": 0.6041666666666666,
+    "unmapped_events": 0,
+    "not_allowed": {
+     "iam:DeleteRole": 76,
+     "iam:ListAttachedRolePolicies": 75,
+     "iam:ListRolePolicies": 75,
+     "iam:DetachRolePolicy": 75,
+     "iam:DeleteSAMLProvider": 1,
+     "iam:DeleteServiceLinkedRole": 1,
+     "iam:GetServiceLinkedRoleDeletionStatus": 1
+    }
+   },
+   "act": {
+    "share_allowed": 1.0,
+    "unmapped_events": 0,
+    "not_allowed": {}
+   }
+  },
+  "service-role-elb": {
+   "successful_events": 287,
+   "sim": {
+    "share_allowed": 1.0,
+    "unmapped_events": 0,
+    "not_allowed": {}
+   },
+   "act": {
+    "share_allowed": 1.0,
+    "unmapped_events": 0,
+    "not_allowed": {}
+   }
+  },
+  "marketplace-resolve-role-1": {
+   "successful_events": 191,
+   "sim": {
+    "share_allowed": 0.7015706806282722,
+    "unmapped_events": 0,
+    "not_allowed": {
+     "kms:Decrypt": 57
+    }
+   },
+   "act": {
+    "share_allowed": 0.7015706806282722,
+    "unmapped_events": 0,
+    "not_allowed": {
+     "kms:Decrypt": 57
+    }
+   }
+  },
+  "service-role-eks": {
+   "successful_events": 5898,
+   "sim": {
+    "share_allowed": 0.8523228212953543,
+    "unmapped_events": 0,
+    "not_allowed": {
+     "eks:DescribeAccessEntry": 600,
+     "eks:ListAssociatedAccessPolicies": 84,
+     "logs:CreateLogStream": 48,
+     "iam:GetInstanceProfile": 41,
+     "events:PutRule": 29,
+     "events:PutTargets": 29,
+     "eks:AssociateAccessPolicy": 8,
+     "ec2:DeleteLaunchTemplate": 8
+    }
+   },
+   "act": {
+    "share_allowed": 1.0,
+    "unmapped_events": 0,
+    "not_allowed": {}
+   }
+  },
+  "marketplace-lambda-role": {
+   "successful_events": 1396,
+   "sim": {
+    "share_allowed": 0.02650429799426934,
+    "unmapped_events": 0,
+    "not_allowed": {
+     "logs:CreateLogStream": 677,
+     "kms:Decrypt": 676,
+     "kms:RetireGrant": 4,
+     "logs:CreateLogGroup": 2
+    }
+   },
+   "act": {
+    "share_allowed": 0.5128939828080229,
+    "unmapped_events": 0,
+    "not_allowed": {
+     "kms:Decrypt": 676,
+     "kms:RetireGrant": 4
+    }
+   }
+  },
+  "marketplace-resolve-role-test": {
+   "successful_events": 122,
+   "sim": {
+    "share_allowed": 0.6639344262295082,
+    "unmapped_events": 0,
+    "not_allowed": {
+     "kms:Decrypt": 41
+    }
+   },
+   "act": {
+    "share_allowed": 0.6639344262295082,
+    "unmapped_events": 0,
+    "not_allowed": {
+     "kms:Decrypt": 41
+    }
+   }
+  },
+  "monitoring-role-rds": {
+   "successful_events": 20,
+   "sim": {
+    "share_allowed": 0.0,
+    "unmapped_events": 0,
+    "not_allowed": {
+     "logs:CreateLogStream": 9,
+     "logs:DescribeLogStreams": 9,
+     "logs:CreateLogGroup": 1,
+     "logs:PutRetentionPolicy": 1
+    }
+   },
+   "act": {
+    "share_allowed": 1.0,
+    "unmapped_events": 0,
+    "not_allowed": {}
+   }
+  },
+  "service-role-rds": {
+   "successful_events": 105,
+   "sim": {
+    "share_allowed": 0.9238095238095239,
+    "unmapped_events": 0,
+    "not_allowed": {
+     "secretsmanager:DescribeSecret": 2,
+     "secretsmanager:PutSecretValue": 2,
+     "kms:GenerateDataKey": 2,
+     "secretsmanager:RotateSecret": 1,
+     "secretsmanager:DeleteSecret": 1
+    }
+   },
+   "act": {
+    "share_allowed": 0.9809523809523809,
+    "unmapped_events": 0,
+    "not_allowed": {
+     "kms:GenerateDataKey": 2
+    }
+   }
+  },
+  "apigw-logs-role": {
+   "successful_events": 67,
+   "sim": {
+    "share_allowed": 1.0,
+    "unmapped_events": 0,
+    "not_allowed": {}
+   },
+   "act": {
+    "share_allowed": 1.0,
+    "unmapped_events": 0,
+    "not_allowed": {}
+   }
+  }
+ },
+ "unmapped": [],
+ "mapping_rules": [
+  {
+   "context": "scenario",
+   "source_of_eventSource": "corpus eventSource",
+   "rule": "direct",
+   "events": 511
+  },
+  {
+   "context": "scenario",
+   "source_of_eventSource": "SRC table",
+   "rule": "direct",
+   "events": 754
+  },
+  {
+   "context": "scenario",
+   "source_of_eventSource": "SRC table (later corpus version)",
+   "rule": "direct",
+   "events": 21
+  },
+  {
+   "context": "scenario-alt",
+   "source_of_eventSource": "SRC table",
+   "rule": "apigateway HTTP verb",
+   "events": 13
+  },
+  {
+   "context": "scenario",
+   "source_of_eventSource": "SRC table",
+   "rule": "renamed",
+   "events": 82
+  },
+  {
+   "context": "scenario-alt",
+   "source_of_eventSource": "SRC table",
+   "rule": "direct",
+   "events": 8
+  },
+  {
+   "context": "T1",
+   "source_of_eventSource": "corpus eventSource",
+   "rule": "direct",
+   "events": 3529
+  },
+  {
+   "context": "T1",
+   "source_of_eventSource": "corpus eventSource",
+   "rule": "apigateway HTTP verb",
+   "events": 218
+  },
+  {
+   "context": "own",
+   "source_of_eventSource": "corpus eventSource",
+   "rule": "direct",
+   "events": 589
+  },
+  {
+   "context": "own",
+   "source_of_eventSource": "corpus eventSource",
+   "rule": "apigateway HTTP verb",
+   "events": 15
+  },
+  {
+   "context": "own",
+   "source_of_eventSource": "corpus eventSource",
+   "rule": "lambda version suffix",
+   "events": 9
+  },
+  {
+   "context": "own",
+   "source_of_eventSource": "corpus eventSource",
+   "rule": "renamed",
+   "events": 9
+  }
+ ],
+ "shared_name_events": [
+  {
+   "context": "scenario",
+   "eventName": "GetResources",
+   "events": 13
+  },
+  {
+   "context": "scenario",
+   "eventName": "GetPolicy",
+   "events": 2
+  },
+  {
+   "context": "scenario",
+   "eventName": "CreateRepository",
+   "events": 2
+  },
+  {
+   "context": "scenario",
+   "eventName": "CreateApp",
+   "events": 2
+  },
+  {
+   "context": "scenario",
+   "eventName": "CreateBranch",
+   "events": 2
+  }
+ ]
+}

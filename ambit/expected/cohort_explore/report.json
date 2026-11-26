@@ -1,0 +1,6002 @@
+{
+ "peers": {
+  "K1": {
+   "admin-sso-role": [
+    "secaudit-role",
+    "secaudit-role-b",
+    "service-role-eks",
+    "service-role-rds",
+    "service-role-sso"
+   ],
+   "analytics-lambda-role": [
+    "apigw-logs-role",
+    "backend-codedeploy-role",
+    "logproc-lambda-role",
+    "marketplace-lambda-role",
+    "marketplace-resolve-role-1",
+    "marketplace-resolve-role-test",
+    "service-role-ecs"
+   ],
+   "apigw-logs-role": [
+    "analytics-lambda-role",
+    "backend-codedeploy-role",
+    "logproc-lambda-role",
+    "marketplace-lambda-role",
+    "marketplace-resolve-role-1",
+    "marketplace-resolve-role-test",
+    "service-role-ecs"
+   ],
+   "app-platform-role": [
+    "ec2-instance-role",
+    "monitoring-role-rds"
+   ],
+   "backend-codedeploy-role": [
+    "analytics-lambda-role",
+    "apigw-logs-role",
+    "logproc-lambda-role",
+    "marketplace-lambda-role",
+    "marketplace-resolve-role-1",
+    "marketplace-resolve-role-test",
+    "service-role-ecs"
+   ],
+   "ec2-instance-role": [
+    "app-platform-role",
+    "monitoring-role-rds"
+   ],
+   "ecs-task-exec-role": [
+    "secaudit-admin",
+    "service-role-devopsguru"
+   ],
+   "logproc-lambda-role": [
+    "analytics-lambda-role",
+    "apigw-logs-role",
+    "backend-codedeploy-role",
+    "marketplace-lambda-role",
+    "marketplace-resolve-role-1",
+    "marketplace-resolve-role-test",
+    "service-role-ecs"
+   ],
+   "marketplace-lambda-role": [
+    "analytics-lambda-role",
+    "apigw-logs-role",
+    "backend-codedeploy-role",
+    "logproc-lambda-role",
+    "marketplace-resolve-role-1",
+    "marketplace-resolve-role-test",
+    "service-role-ecs"
+   ],
+   "marketplace-resolve-role-1": [
+    "analytics-lambda-role",
+    "apigw-logs-role",
+    "backend-codedeploy-role",
+    "logproc-lambda-role",
+    "marketplace-lambda-role",
+    "marketplace-resolve-role-test",
+    "service-role-ecs"
+   ],
+   "marketplace-resolve-role-test": [
+    "analytics-lambda-role",
+    "apigw-logs-role",
+    "backend-codedeploy-role",
+    "logproc-lambda-role",
+    "marketplace-lambda-role",
+    "marketplace-resolve-role-1",
+    "service-role-ecs"
+   ],
+   "monitoring-role-rds": [
+    "app-platform-role",
+    "ec2-instance-role"
+   ],
+   "secaudit-admin": [
+    "ecs-task-exec-role",
+    "service-role-devopsguru"
+   ],
+   "secaudit-role": [
+    "admin-sso-role",
+    "secaudit-role-b",
+    "service-role-eks",
+    "service-role-rds",
+    "service-role-sso"
+   ],
+   "secaudit-role-b": [
+    "admin-sso-role",
+    "secaudit-role",
+    "service-role-eks",
+    "service-role-rds",
+    "service-role-sso"
+   ],
+   "service-role-autoscaling": [],
+   "service-role-devopsguru": [
+    "ecs-task-exec-role",
+    "secaudit-admin"
+   ],
+   "service-role-ecs": [
+    "analytics-lambda-role",
+    "apigw-logs-role",
+    "backend-codedeploy-role",
+    "logproc-lambda-role",
+    "marketplace-lambda-role",
+    "marketplace-resolve-role-1",
+    "marketplace-resolve-role-test"
+   ],
+   "service-role-eks": [
+    "admin-sso-role",
+    "secaudit-role",
+    "secaudit-role-b",
+    "service-role-rds",
+    "service-role-sso"
+   ],
+   "service-role-elb": [],
+   "service-role-rds": [
+    "admin-sso-role",
+    "secaudit-role",
+    "secaudit-role-b",
+    "service-role-eks",
+    "service-role-sso"
+   ],
+   "service-role-sso": [
+    "admin-sso-role",
+    "secaudit-role",
+    "secaudit-role-b",
+    "service-role-eks",
+    "service-role-rds"
+   ]
+  },
+  "K2": {
+   "admin-sso-role": [
+    "secaudit-role",
+    "secaudit-admin"
+   ],
+   "analytics-lambda-role": [
+    "marketplace-resolve-role-test",
+    "logproc-lambda-role",
+    "marketplace-resolve-role-1"
+   ],
+   "apigw-logs-role": [
+    "monitoring-role-rds",
+    "logproc-lambda-role",
+    "marketplace-lambda-role"
+   ],
+   "app-platform-role": [
+    "secaudit-role-b"
+   ],
+   "backend-codedeploy-role": [
+    "service-role-autoscaling"
+   ],
+   "ec2-instance-role": [],
+   "ecs-task-exec-role": [
+    "secaudit-admin",
+    "analytics-lambda-role"
+   ],
+   "logproc-lambda-role": [
+    "analytics-lambda-role",
+    "marketplace-lambda-role",
+    "marketplace-resolve-role-test"
+   ],
+   "marketplace-lambda-role": [
+    "logproc-lambda-role",
+    "marketplace-resolve-role-1",
+    "analytics-lambda-role"
+   ],
+   "marketplace-resolve-role-1": [
+    "marketplace-resolve-role-test",
+    "marketplace-lambda-role",
+    "analytics-lambda-role"
+   ],
+   "marketplace-resolve-role-test": [
+    "marketplace-resolve-role-1",
+    "analytics-lambda-role",
+    "logproc-lambda-role"
+   ],
+   "monitoring-role-rds": [
+    "apigw-logs-role",
+    "logproc-lambda-role",
+    "marketplace-lambda-role"
+   ],
+   "secaudit-admin": [
+    "ecs-task-exec-role",
+    "admin-sso-role"
+   ],
+   "secaudit-role": [
+    "admin-sso-role"
+   ],
+   "secaudit-role-b": [
+    "app-platform-role"
+   ],
+   "service-role-autoscaling": [
+    "backend-codedeploy-role"
+   ],
+   "service-role-devopsguru": [],
+   "service-role-ecs": [
+    "service-role-eks"
+   ],
+   "service-role-eks": [
+    "service-role-ecs"
+   ],
+   "service-role-elb": [
+    "service-role-rds"
+   ],
+   "service-role-rds": [
+    "service-role-elb"
+   ],
+   "service-role-sso": []
+  },
+  "K3": {
+   "admin-sso-role": [],
+   "analytics-lambda-role": [
+    "logproc-lambda-role",
+    "marketplace-resolve-role-test",
+    "marketplace-lambda-role"
+   ],
+   "apigw-logs-role": [
+    "monitoring-role-rds",
+    "logproc-lambda-role",
+    "ecs-task-exec-role"
+   ],
+   "app-platform-role": [],
+   "backend-codedeploy-role": [],
+   "ec2-instance-role": [
+    "secaudit-role"
+   ],
+   "ecs-task-exec-role": [
+    "secaudit-admin",
+    "monitoring-role-rds",
+    "apigw-logs-role"
+   ],
+   "logproc-lambda-role": [
+    "analytics-lambda-role",
+    "marketplace-resolve-role-test",
+    "marketplace-lambda-role"
+   ],
+   "marketplace-lambda-role": [
+    "marketplace-resolve-role-1",
+    "logproc-lambda-role",
+    "analytics-lambda-role"
+   ],
+   "marketplace-resolve-role-1": [
+    "marketplace-resolve-role-test",
+    "marketplace-lambda-role",
+    "logproc-lambda-role"
+   ],
+   "marketplace-resolve-role-test": [
+    "marketplace-resolve-role-1",
+    "logproc-lambda-role",
+    "analytics-lambda-role"
+   ],
+   "monitoring-role-rds": [
+    "apigw-logs-role",
+    "logproc-lambda-role",
+    "ecs-task-exec-role"
+   ],
+   "secaudit-admin": [
+    "ecs-task-exec-role"
+   ],
+   "secaudit-role": [
+    "ec2-instance-role"
+   ],
+   "secaudit-role-b": [],
+   "service-role-autoscaling": [],
+   "service-role-devopsguru": [],
+   "service-role-ecs": [],
+   "service-role-eks": [],
+   "service-role-elb": [],
+   "service-role-rds": [],
+   "service-role-sso": []
+  },
+  "K4": {
+   "admin-sso-role": [
+    "service-role-autoscaling"
+   ],
+   "analytics-lambda-role": [
+    "logproc-lambda-role",
+    "marketplace-resolve-role-test",
+    "marketplace-resolve-role-1"
+   ],
+   "apigw-logs-role": [],
+   "app-platform-role": [
+    "secaudit-role-b"
+   ],
+   "backend-codedeploy-role": [
+    "service-role-devopsguru",
+    "service-role-eks"
+   ],
+   "ec2-instance-role": [
+    "secaudit-role"
+   ],
+   "ecs-task-exec-role": [],
+   "logproc-lambda-role": [
+    "analytics-lambda-role",
+    "marketplace-resolve-role-test",
+    "marketplace-resolve-role-1"
+   ],
+   "marketplace-lambda-role": [
+    "marketplace-resolve-role-1",
+    "logproc-lambda-role",
+    "analytics-lambda-role"
+   ],
+   "marketplace-resolve-role-1": [
+    "marketplace-resolve-role-test",
+    "marketplace-lambda-role",
+    "logproc-lambda-role"
+   ],
+   "marketplace-resolve-role-test": [
+    "marketplace-resolve-role-1",
+    "logproc-lambda-role",
+    "analytics-lambda-role"
+   ],
+   "monitoring-role-rds": [],
+   "secaudit-admin": [],
+   "secaudit-role": [
+    "ec2-instance-role"
+   ],
+   "secaudit-role-b": [
+    "app-platform-role"
+   ],
+   "service-role-autoscaling": [
+    "admin-sso-role"
+   ],
+   "service-role-devopsguru": [
+    "backend-codedeploy-role"
+   ],
+   "service-role-ecs": [],
+   "service-role-eks": [
+    "backend-codedeploy-role"
+   ],
+   "service-role-elb": [
+    "service-role-rds"
+   ],
+   "service-role-rds": [
+    "service-role-elb"
+   ],
+   "service-role-sso": []
+  },
+  "K0": {
+   "admin-sso-role": [
+    "analytics-lambda-role",
+    "apigw-logs-role",
+    "app-platform-role",
+    "backend-codedeploy-role",
+    "ec2-instance-role",
+    "ecs-task-exec-role",
+    "logproc-lambda-role",
+    "marketplace-lambda-role",
+    "marketplace-resolve-role-1",
+    "marketplace-resolve-role-test",
+    "monitoring-role-rds",
+    "secaudit-admin",
+    "secaudit-role",
+    "secaudit-role-b",
+    "service-role-autoscaling",
+    "service-role-devopsguru",
+    "service-role-ecs",
+    "service-role-eks",
+    "service-role-elb",
+    "service-role-rds",
+    "service-role-sso"
+   ],
+   "analytics-lambda-role": [
+    "admin-sso-role",
+    "apigw-logs-role",
+    "app-platform-role",
+    "backend-codedeploy-role",
+    "ec2-instance-role",
+    "ecs-task-exec-role",
+    "logproc-lambda-role",
+    "marketplace-lambda-role",
+    "marketplace-resolve-role-1",
+    "marketplace-resolve-role-test",
+    "monitoring-role-rds",
+    "secaudit-admin",
+    "secaudit-role",
+    "secaudit-role-b",
+    "service-role-autoscaling",
+    "service-role-devopsguru",
+    "service-role-ecs",
+    "service-role-eks",
+    "service-role-elb",
+    "service-role-rds",
+    "service-role-sso"
+   ],
+   "apigw-logs-role": [
+    "admin-sso-role",
+    "analytics-lambda-role",
+    "app-platform-role",
+    "backend-codedeploy-role",
+    "ec2-instance-role",
+    "ecs-task-exec-role",
+    "logproc-lambda-role",
+    "marketplace-lambda-role",
+    "marketplace-resolve-role-1",
+    "marketplace-resolve-role-test",
+    "monitoring-role-rds",
+    "secaudit-admin",
+    "secaudit-role",
+    "secaudit-role-b",
+    "service-role-autoscaling",
+    "service-role-devopsguru",
+    "service-role-ecs",
+    "service-role-eks",
+    "service-role-elb",
+    "service-role-rds",
+    "service-role-sso"
+   ],
+   "app-platform-role": [
+    "admin-sso-role",
+    "analytics-lambda-role",
+    "apigw-logs-role",
+    "backend-codedeploy-role",
+    "ec2-instance-role",
+    "ecs-task-exec-role",
+    "logproc-lambda-role",
+    "marketplace-lambda-role",
+    "marketplace-resolve-role-1",
+    "marketplace-resolve-role-test",
+    "monitoring-role-rds",
+    "secaudit-admin",
+    "secaudit-role",
+    "secaudit-role-b",
+    "service-role-autoscaling",
+    "service-role-devopsguru",
+    "service-role-ecs",
+    "service-role-eks",
+    "service-role-elb",
+    "service-role-rds",
+    "service-role-sso"
+   ],
+   "backend-codedeploy-role": [
+    "admin-sso-role",
+    "analytics-lambda-role",
+    "apigw-logs-role",
+    "app-platform-role",
+    "ec2-instance-role",
+    "ecs-task-exec-role",
+    "logproc-lambda-role",
+    "marketplace-lambda-role",
+    "marketplace-resolve-role-1",
+    "marketplace-resolve-role-test",
+    "monitoring-role-rds",
+    "secaudit-admin",
+    "secaudit-role",
+    "secaudit-role-b",
+    "service-role-autoscaling",
+    "service-role-devopsguru",
+    "service-role-ecs",
+    "service-role-eks",
+    "service-role-elb",
+    "service-role-rds",
+    "service-role-sso"
+   ],
+   "ec2-instance-role": [
+    "admin-sso-role",
+    "analytics-lambda-role",
+    "apigw-logs-role",
+    "app-platform-role",
+    "backend-codedeploy-role",
+    "ecs-task-exec-role",
+    "logproc-lambda-role",
+    "marketplace-lambda-role",
+    "marketplace-resolve-role-1",
+    "marketplace-resolve-role-test",
+    "monitoring-role-rds",
+    "secaudit-admin",
+    "secaudit-role",
+    "secaudit-role-b",
+    "service-role-autoscaling",
+    "service-role-devopsguru",
+    "service-role-ecs",
+    "service-role-eks",
+    "service-role-elb",
+    "service-role-rds",
+    "service-role-sso"
+   ],
+   "ecs-task-exec-role": [
+    "admin-sso-role",
+    "analytics-lambda-role",
+    "apigw-logs-role",
+    "app-platform-role",
+    "backend-codedeploy-role",
+    "ec2-instance-role",
+    "logproc-lambda-role",
+    "marketplace-lambda-role",
+    "marketplace-resolve-role-1",
+    "marketplace-resolve-role-test",
+    "monitoring-role-rds",
+    "secaudit-admin",
+    "secaudit-role",
+    "secaudit-role-b",
+    "service-role-autoscaling",
+    "service-role-devopsguru",
+    "service-role-ecs",
+    "service-role-eks",
+    "service-role-elb",
+    "service-role-rds",
+    "service-role-sso"
+   ],
+   "logproc-lambda-role": [
+    "admin-sso-role",
+    "analytics-lambda-role",
+    "apigw-logs-role",
+    "app-platform-role",
+    "backend-codedeploy-role",
+    "ec2-instance-role",
+    "ecs-task-exec-role",
+    "marketplace-lambda-role",
+    "marketplace-resolve-role-1",
+    "marketplace-resolve-role-test",
+    "monitoring-role-rds",
+    "secaudit-admin",
+    "secaudit-role",
+    "secaudit-role-b",
+    "service-role-autoscaling",
+    "service-role-devopsguru",
+    "service-role-ecs",
+    "service-role-eks",
+    "service-role-elb",
+    "service-role-rds",
+    "service-role-sso"
+   ],
+   "marketplace-lambda-role": [
+    "admin-sso-role",
+    "analytics-lambda-role",
+    "apigw-logs-role",
+    "app-platform-role",
+    "backend-codedeploy-role",
+    "ec2-instance-role",
+    "ecs-task-exec-role",
+    "logproc-lambda-role",
+    "marketplace-resolve-role-1",
+    "marketplace-resolve-role-test",
+    "monitoring-role-rds",
+    "secaudit-admin",
+    "secaudit-role",
+    "secaudit-role-b",
+    "service-role-autoscaling",
+    "service-role-devopsguru",
+    "service-role-ecs",
+    "service-role-eks",
+    "service-role-elb",
+    "service-role-rds",
+    "service-role-sso"
+   ],
+   "marketplace-resolve-role-1": [
+    "admin-sso-role",
+    "analytics-lambda-role",
+    "apigw-logs-role",
+    "app-platform-role",
+    "backend-codedeploy-role",
+    "ec2-instance-role",
+    "ecs-task-exec-role",
+    "logproc-lambda-role",
+    "marketplace-lambda-role",
+    "marketplace-resolve-role-test",
+    "monitoring-role-rds",
+    "secaudit-admin",
+    "secaudit-role",
+    "secaudit-role-b",
+    "service-role-autoscaling",
+    "service-role-devopsguru",
+    "service-role-ecs",
+    "service-role-eks",
+    "service-role-elb",
+    "service-role-rds",
+    "service-role-sso"
+   ],
+   "marketplace-resolve-role-test": [
+    "admin-sso-role",
+    "analytics-lambda-role",
+    "apigw-logs-role",
+    "app-platform-role",
+    "backend-codedeploy-role",
+    "ec2-instance-role",
+    "ecs-task-exec-role",
+    "logproc-lambda-role",
+    "marketplace-lambda-role",
+    "marketplace-resolve-role-1",
+    "monitoring-role-rds",
+    "secaudit-admin",
+    "secaudit-role",
+    "secaudit-role-b",
+    "service-role-autoscaling",
+    "service-role-devopsguru",
+    "service-role-ecs",
+    "service-role-eks",
+    "service-role-elb",
+    "service-role-rds",
+    "service-role-sso"
+   ],
+   "monitoring-role-rds": [
+    "admin-sso-role",
+    "analytics-lambda-role",
+    "apigw-logs-role",
+    "app-platform-role",
+    "backend-codedeploy-role",
+    "ec2-instance-role",
+    "ecs-task-exec-role",
+    "logproc-lambda-role",
+    "marketplace-lambda-role",
+    "marketplace-resolve-role-1",
+    "marketplace-resolve-role-test",
+    "secaudit-admin",
+    "secaudit-role",
+    "secaudit-role-b",
+    "service-role-autoscaling",
+    "service-role-devopsguru",
+    "service-role-ecs",
+    "service-role-eks",
+    "service-role-elb",
+    "service-role-rds",
+    "service-role-sso"
+   ],
+   "secaudit-admin": [
+    "admin-sso-role",
+    "analytics-lambda-role",
+    "apigw-logs-role",
+    "app-platform-role",
+    "backend-codedeploy-role",
+    "ec2-instance-role",
+    "ecs-task-exec-role",
+    "logproc-lambda-role",
+    "marketplace-lambda-role",
+    "marketplace-resolve-role-1",
+    "marketplace-resolve-role-test",
+    "monitoring-role-rds",
+    "secaudit-role",
+    "secaudit-role-b",
+    "service-role-autoscaling",
+    "service-role-devopsguru",
+    "service-role-ecs",
+    "service-role-eks",
+    "service-role-elb",
+    "service-role-rds",
+    "service-role-sso"
+   ],
+   "secaudit-role": [
+    "admin-sso-role",
+    "analytics-lambda-role",
+    "apigw-logs-role",
+    "app-platform-role",
+    "backend-codedeploy-role",
+    "ec2-instance-role",
+    "ecs-task-exec-role",
+    "logproc-lambda-role",
+    "marketplace-lambda-role",
+    "marketplace-resolve-role-1",
+    "marketplace-resolve-role-test",
+    "monitoring-role-rds",
+    "secaudit-admin",
+    "secaudit-role-b",
+    "service-role-autoscaling",
+    "service-role-devopsguru",
+    "service-role-ecs",
+    "service-role-eks",
+    "service-role-elb",
+    "service-role-rds",
+    "service-role-sso"
+   ],
+   "secaudit-role-b": [
+    "admin-sso-role",
+    "analytics-lambda-role",
+    "apigw-logs-role",
+    "app-platform-role",
+    "backend-codedeploy-role",
+    "ec2-instance-role",
+    "ecs-task-exec-role",
+    "logproc-lambda-role",
+    "marketplace-lambda-role",
+    "marketplace-resolve-role-1",
+    "marketplace-resolve-role-test",
+    "monitoring-role-rds",
+    "secaudit-admin",
+    "secaudit-role",
+    "service-role-autoscaling",
+    "service-role-devopsguru",
+    "service-role-ecs",
+    "service-role-eks",
+    "service-role-elb",
+    "service-role-rds",
+    "service-role-sso"
+   ],
+   "service-role-autoscaling": [
+    "admin-sso-role",
+    "analytics-lambda-role",
+    "apigw-logs-role",
+    "app-platform-role",
+    "backend-codedeploy-role",
+    "ec2-instance-role",
+    "ecs-task-exec-role",
+    "logproc-lambda-role",
+    "marketplace-lambda-role",
+    "marketplace-resolve-role-1",
+    "marketplace-resolve-role-test",
+    "monitoring-role-rds",
+    "secaudit-admin",
+    "secaudit-role",
+    "secaudit-role-b",
+    "service-role-devopsguru",
+    "service-role-ecs",
+    "service-role-eks",
+    "service-role-elb",
+    "service-role-rds",
+    "service-role-sso"
+   ],
+   "service-role-devopsguru": [
+    "admin-sso-role",
+    "analytics-lambda-role",
+    "apigw-logs-role",
+    "app-platform-role",
+    "backend-codedeploy-role",
+    "ec2-instance-role",
+    "ecs-task-exec-role",
+    "logproc-lambda-role",
+    "marketplace-lambda-role",
+    "marketplace-resolve-role-1",
+    "marketplace-resolve-role-test",
+    "monitoring-role-rds",
+    "secaudit-admin",
+    "secaudit-role",
+    "secaudit-role-b",
+    "service-role-autoscaling",
+    "service-role-ecs",
+    "service-role-eks",
+    "service-role-elb",
+    "service-role-rds",
+    "service-role-sso"
+   ],
+   "service-role-ecs": [
+    "admin-sso-role",
+    "analytics-lambda-role",
+    "apigw-logs-role",
+    "app-platform-role",
+    "backend-codedeploy-role",
+    "ec2-instance-role",
+    "ecs-task-exec-role",
+    "logproc-lambda-role",
+    "marketplace-lambda-role",
+    "marketplace-resolve-role-1",
+    "marketplace-resolve-role-test",
+    "monitoring-role-rds",
+    "secaudit-admin",
+    "secaudit-role",
+    "secaudit-role-b",
+    "service-role-autoscaling",
+    "service-role-devopsguru",
+    "service-role-eks",
+    "service-role-elb",
+    "service-role-rds",
+    "service-role-sso"
+   ],
+   "service-role-eks": [
+    "admin-sso-role",
+    "analytics-lambda-role",
+    "apigw-logs-role",
+    "app-platform-role",
+    "backend-codedeploy-role",
+    "ec2-instance-role",
+    "ecs-task-exec-role",
+    "logproc-lambda-role",
+    "marketplace-lambda-role",
+    "marketplace-resolve-role-1",
+    "marketplace-resolve-role-test",
+    "monitoring-role-rds",
+    "secaudit-admin",
+    "secaudit-role",
+    "secaudit-role-b",
+    "service-role-autoscaling",
+    "service-role-devopsguru",
+    "service-role-ecs",
+    "service-role-elb",
+    "service-role-rds",
+    "service-role-sso"
+   ],
+   "service-role-elb": [
+    "admin-sso-role",
+    "analytics-lambda-role",
+    "apigw-logs-role",
+    "app-platform-role",
+    "backend-codedeploy-role",
+    "ec2-instance-role",
+    "ecs-task-exec-role",
+    "logproc-lambda-role",
+    "marketplace-lambda-role",
+    "marketplace-resolve-role-1",
+    "marketplace-resolve-role-test",
+    "monitoring-role-rds",
+    "secaudit-admin",
+    "secaudit-role",
+    "secaudit-role-b",
+    "service-role-autoscaling",
+    "service-role-devopsguru",
+    "service-role-ecs",
+    "service-role-eks",
+    "service-role-rds",
+    "service-role-sso"
+   ],
+   "service-role-rds": [
+    "admin-sso-role",
+    "analytics-lambda-role",
+    "apigw-logs-role",
+    "app-platform-role",
+    "backend-codedeploy-role",
+    "ec2-instance-role",
+    "ecs-task-exec-role",
+    "logproc-lambda-role",
+    "marketplace-lambda-role",
+    "marketplace-resolve-role-1",
+    "marketplace-resolve-role-test",
+    "monitoring-role-rds",
+    "secaudit-admin",
+    "secaudit-role",
+    "secaudit-role-b",
+    "service-role-autoscaling",
+    "service-role-devopsguru",
+    "service-role-ecs",
+    "service-role-eks",
+    "service-role-elb",
+    "service-role-sso"
+   ],
+   "service-role-sso": [
+    "admin-sso-role",
+    "analytics-lambda-role",
+    "apigw-logs-role",
+    "app-platform-role",
+    "backend-codedeploy-role",
+    "ec2-instance-role",
+    "ecs-task-exec-role",
+    "logproc-lambda-role",
+    "marketplace-lambda-role",
+    "marketplace-resolve-role-1",
+    "marketplace-resolve-role-test",
+    "monitoring-role-rds",
+    "secaudit-admin",
+    "secaudit-role",
+    "secaudit-role-b",
+    "service-role-autoscaling",
+    "service-role-devopsguru",
+    "service-role-ecs",
+    "service-role-eks",
+    "service-role-elb",
+    "service-role-rds"
+   ]
+  }
+ },
+ "big": [
+  "admin-sso-role",
+  "analytics-lambda-role",
+  "app-platform-role",
+  "ecs-task-exec-role",
+  "marketplace-lambda-role",
+  "secaudit-role",
+  "service-role-autoscaling",
+  "service-role-devopsguru",
+  "service-role-ecs",
+  "service-role-eks"
+ ],
+ "B1_benign": {
+  "K1": {
+   "admin-sso-role": {
+    "r": {
+     "n": 512767,
+     "P": 0,
+     "O": 0,
+     "N": 0
+    },
+    "ar": {
+     "n": 512767,
+     "P": 0,
+     "O": 0,
+     "N": 0
+    },
+    "val": {
+     "n": 512767,
+     "P": 0,
+     "O": 0,
+     "N": 0
+    }
+   },
+   "analytics-lambda-role": {
+    "r": {
+     "n": 8950,
+     "P": 0,
+     "O": 0,
+     "N": 0
+    },
+    "ar": {
+     "n": 8950,
+     "P": 0,
+     "O": 0,
+     "N": 0
+    },
+    "val": {
+     "n": 8950,
+     "P": 0,
+     "O": 0,
+     "N": 0
+    }
+   },
+   "apigw-logs-role": {
+    "r": {
+     "n": 9,
+     "P": 0,
+     "O": 0,
+     "N": 0
+    },
+    "ar": {
+     "n": 9,
+     "P": 0,
+     "O": 0,
+     "N": 0
+    },
+    "val": {
+     "n": 9,
+     "P": 0,
+     "O": 0,
+     "N": 9
+    }
+   },
+   "app-platform-role": {
+    "r": {
+     "n": 783232,
+     "P": 0,
+     "O": 0,
+     "N": 113
+    },
+    "ar": {
+     "n": 783232,
+     "P": 0,
+     "O": 0,
+     "N": 113
+    },
+    "val": {
+     "n": 783232,
+     "P": 0,
+     "O": 0,
+     "N": 111
+    }
+   },
+   "backend-codedeploy-role": {
+    "r": {
+     "n": 31,
+     "P": 0,
+     "O": 0,
+     "N": 0
+    },
+    "ar": {
+     "n": 31,
+     "P": 0,
+     "O": 0,
+     "N": 0
+    },
+    "val": {
+     "n": 31,
+     "P": 0,
+     "O": 2,
+     "N": 11
+    }
+   },
+   "ec2-instance-role": {
+    "r": {
+     "n": 9,
+     "P": 0,
+     "O": 0,
+     "N": 0
+    },
+    "ar": {
+     "n": 9,
+     "P": 0,
+     "O": 0,
+     "N": 0
+    },
+    "val": {
+     "n": 9,
+     "P": 0,
+     "O": 0,
+     "N": 9
+    }
+   },
+   "ecs-task-exec-role": {
+    "r": {
+     "n": 27987,
+     "P": 0,
+     "O": 0,
+     "N": 0
+    },
+    "ar": {
+     "n": 27987,
+     "P": 0,
+     "O": 0,
+     "N": 0
+    },
+    "val": {
+     "n": 27987,
+     "P": 0,
+     "O": 0,
+     "N": 0
+    }
+   },
+   "logproc-lambda-role": {
+    "r": {
+     "n": 1530,
+     "P": 0,
+     "O": 0,
+     "N": 0
+    },
+    "ar": {
+     "n": 1530,
+     "P": 0,
+     "O": 0,
+     "N": 0
+    },
+    "val": {
+     "n": 1530,
+     "P": 0,
+     "O": 0,
+     "N": 0
+    }
+   },
+   "marketplace-lambda-role": {
+    "r": {
+     "n": 19834,
+     "P": 0,
+     "O": 0,
+     "N": 0
+    },
+    "ar": {
+     "n": 19834,
+     "P": 0,
+     "O": 0,
+     "N": 0
+    },
+    "val": {
+     "n": 19834,
+     "P": 0,
+     "O": 0,
+     "N": 465
+    }
+   },
+   "marketplace-resolve-role-1": {
+    "r": {
+     "n": 9,
+     "P": 0,
+     "O": 0,
+     "N": 0
+    },
+    "ar": {
+     "n": 9,
+     "P": 0,
+     "O": 0,
+     "N": 0
+    },
+    "val": {
+     "n": 9,
+     "P": 0,
+     "O": 0,
+     "N": 5
+    }
+   },
+   "marketplace-resolve-role-test": {
+    "r": {
+     "n": 31,
+     "P": 1,
+     "O": 0,
+     "N": 0
+    },
+    "ar": {
+     "n": 31,
+     "P": 1,
+     "O": 0,
+     "N": 0
+    },
+    "val": {
+     "n": 31,
+     "P": 1,
+     "O": 0,
+     "N": 16
+    }
+   },
+   "monitoring-role-rds": {
+    "r": {
+     "n": 23,
+     "P": 0,
+     "O": 0,
+     "N": 0
+    },
+    "ar": {
+     "n": 23,
+     "P": 0,
+     "O": 0,
+     "N": 0
+    },
+    "val": {
+     "n": 23,
+     "P": 0,
+     "O": 0,
+     "N": 2
+    }
+   },
+   "secaudit-admin": {
+    "r": {
+     "n": 781,
+     "P": 0,
+     "O": 0,
+     "N": 0
+    },
+    "ar": {
+     "n": 781,
+     "P": 0,
+     "O": 0,
+     "N": 0
+    },
+    "val": {
+     "n": 781,
+     "P": 0,
+     "O": 0,
+     "N": 63
+    }
+   },
+   "secaudit-role": {
+    "r": {
+     "n": 2087,
+     "P": 0,
+     "O": 0,
+     "N": 0
+    },
+    "ar": {
+     "n": 2087,
+     "P": 0,
+     "O": 0,
+     "N": 0
+    },
+    "val": {
+     "n": 2087,
+     "P": 0,
+     "O": 0,
+     "N": 0
+    }
+   },
+   "secaudit-role-b": {
+    "r": {
+     "n": 1645,
+     "P": 0,
+     "O": 0,
+     "N": 0
+    },
+    "ar": {
+     "n": 1645,
+     "P": 0,
+     "O": 1,
+     "N": 0
+    },
+    "val": {
+     "n": 1645,
+     "P": 0,
+     "O": 0,
+     "N": 25
+    }
+   },
+   "service-role-autoscaling": {
+    "r": {
+     "n": 2802,
+     "P": 0,
+     "O": 0,
+     "N": 0
+    },
+    "ar": {
+     "n": 2802,
+     "P": 0,
+     "O": 0,
+     "N": 0
+    },
+    "val": {
+     "n": 2802,
+     "P": 0,
+     "O": 0,
+     "N": 1
+    }
+   },
+   "service-role-devopsguru": {
+    "r": {
+     "n": 2472,
+     "P": 0,
+     "O": 0,
+     "N": 0
+    },
+    "ar": {
+     "n": 2472,
+     "P": 0,
+     "O": 0,
+     "N": 0
+    },
+    "val": {
+     "n": 2472,
+     "P": 0,
+     "O": 0,
+     "N": 0
+    }
+   },
+   "service-role-ecs": {
+    "r": {
+     "n": 348464,
+     "P": 0,
+     "O": 0,
+     "N": 16
+    },
+    "ar": {
+     "n": 348464,
+     "P": 0,
+     "O": 0,
+     "N": 32
+    },
+    "val": {
+     "n": 348464,
+     "P": 0,
+     "O": 0,
+     "N": 65
+    }
+   },
+   "service-role-eks": {
+    "r": {
+     "n": 6049,
+     "P": 3,
+     "O": 4,
+     "N": 13
+    },
+    "ar": {
+     "n": 6049,
+     "P": 2,
+     "O": 7,
+     "N": 27
+    },
+    "val": {
+     "n": 6049,
+     "P": 1,
+     "O": 4,
+     "N": 309
+    }
+   },
+   "service-role-elb": {
+    "r": {
+     "n": 53,
+     "P": 0,
+     "O": 0,
+     "N": 0
+    },
+    "ar": {
+     "n": 53,
+     "P": 0,
+     "O": 0,
+     "N": 0
+    },
+    "val": {
+     "n": 53,
+     "P": 0,
+     "O": 0,
+     "N": 16
+    }
+   },
+   "service-role-rds": {
+    "r": {
+     "n": 4,
+     "P": 0,
+     "O": 0,
+     "N": 1
+    },
+    "ar": {
+     "n": 4,
+     "P": 0,
+     "O": 0,
+     "N": 1
+    },
+    "val": {
+     "n": 4,
+     "P": 0,
+     "O": 0,
+     "N": 4
+    }
+   },
+   "service-role-sso": {
+    "r": {
+     "n": 15,
+     "P": 0,
+     "O": 0,
+     "N": 5
+    },
+    "ar": {
+     "n": 15,
+     "P": 0,
+     "O": 0,
+     "N": 14
+    },
+    "val": {
+     "n": 15,
+     "P": 0,
+     "O": 0,
+     "N": 14
+    }
+   }
+  },
+  "K2": {
+   "admin-sso-role": {
+    "r": {
+     "n": 512767,
+     "P": 0,
+     "O": 0,
+     "N": 0
+    },
+    "ar": {
+     "n": 512767,
+     "P": 0,
+     "O": 0,
+     "N": 0
+    },
+    "val": {
+     "n": 512767,
+     "P": 0,
+     "O": 0,
+     "N": 0
+    }
+   },
+   "analytics-lambda-role": {
+    "r": {
+     "n": 8950,
+     "P": 0,
+     "O": 0,
+     "N": 0
+    },
+    "ar": {
+     "n": 8950,
+     "P": 0,
+     "O": 0,
+     "N": 0
+    },
+    "val": {
+     "n": 8950,
+     "P": 0,
+     "O": 0,
+     "N": 0
+    }
+   },
+   "apigw-logs-role": {
+    "r": {
+     "n": 9,
+     "P": 0,
+     "O": 0,
+     "N": 0
+    },
+    "ar": {
+     "n": 9,
+     "P": 0,
+     "O": 0,
+     "N": 0
+    },
+    "val": {
+     "n": 9,
+     "P": 0,
+     "O": 0,
+     "N": 9
+    }
+   },
+   "app-platform-role": {
+    "r": {
+     "n": 783232,
+     "P": 0,
+     "O": 0,
+     "N": 113
+    },
+    "ar": {
+     "n": 783232,
+     "P": 0,
+     "O": 0,
+     "N": 113
+    },
+    "val": {
+     "n": 783232,
+     "P": 0,
+     "O": 0,
+     "N": 111
+    }
+   },
+   "backend-codedeploy-role": {
+    "r": {
+     "n": 31,
+     "P": 0,
+     "O": 0,
+     "N": 0
+    },
+    "ar": {
+     "n": 31,
+     "P": 0,
+     "O": 0,
+     "N": 0
+    },
+    "val": {
+     "n": 31,
+     "P": 2,
+     "O": 0,
+     "N": 11
+    }
+   },
+   "ec2-instance-role": {
+    "r": {
+     "n": 9,
+     "P": 0,
+     "O": 0,
+     "N": 0
+    },
+    "ar": {
+     "n": 9,
+     "P": 0,
+     "O": 0,
+     "N": 0
+    },
+    "val": {
+     "n": 9,
+     "P": 0,
+     "O": 0,
+     "N": 9
+    }
+   },
+   "ecs-task-exec-role": {
+    "r": {
+     "n": 27987,
+     "P": 0,
+     "O": 0,
+     "N": 0
+    },
+    "ar": {
+     "n": 27987,
+     "P": 0,
+     "O": 0,
+     "N": 0
+    },
+    "val": {
+     "n": 27987,
+     "P": 0,
+     "O": 0,
+     "N": 0
+    }
+   },
+   "logproc-lambda-role": {
+    "r": {
+     "n": 1530,
+     "P": 0,
+     "O": 0,
+     "N": 0
+    },
+    "ar": {
+     "n": 1530,
+     "P": 0,
+     "O": 0,
+     "N": 0
+    },
+    "val": {
+     "n": 1530,
+     "P": 0,
+     "O": 0,
+     "N": 0
+    }
+   },
+   "marketplace-lambda-role": {
+    "r": {
+     "n": 19834,
+     "P": 0,
+     "O": 0,
+     "N": 0
+    },
+    "ar": {
+     "n": 19834,
+     "P": 0,
+     "O": 0,
+     "N": 0
+    },
+    "val": {
+     "n": 19834,
+     "P": 0,
+     "O": 0,
+     "N": 465
+    }
+   },
+   "marketplace-resolve-role-1": {
+    "r": {
+     "n": 9,
+     "P": 0,
+     "O": 0,
+     "N": 0
+    },
+    "ar": {
+     "n": 9,
+     "P": 0,
+     "O": 0,
+     "N": 0
+    },
+    "val": {
+     "n": 9,
+     "P": 0,
+     "O": 0,
+     "N": 5
+    }
+   },
+   "marketplace-resolve-role-test": {
+    "r": {
+     "n": 31,
+     "P": 1,
+     "O": 0,
+     "N": 0
+    },
+    "ar": {
+     "n": 31,
+     "P": 1,
+     "O": 0,
+     "N": 0
+    },
+    "val": {
+     "n": 31,
+     "P": 0,
+     "O": 1,
+     "N": 16
+    }
+   },
+   "monitoring-role-rds": {
+    "r": {
+     "n": 23,
+     "P": 0,
+     "O": 0,
+     "N": 0
+    },
+    "ar": {
+     "n": 23,
+     "P": 0,
+     "O": 0,
+     "N": 0
+    },
+    "val": {
+     "n": 23,
+     "P": 0,
+     "O": 0,
+     "N": 2
+    }
+   },
+   "secaudit-admin": {
+    "r": {
+     "n": 781,
+     "P": 0,
+     "O": 0,
+     "N": 0
+    },
+    "ar": {
+     "n": 781,
+     "P": 0,
+     "O": 0,
+     "N": 0
+    },
+    "val": {
+     "n": 781,
+     "P": 0,
+     "O": 0,
+     "N": 63
+    }
+   },
+   "secaudit-role": {
+    "r": {
+     "n": 2087,
+     "P": 0,
+     "O": 0,
+     "N": 0
+    },
+    "ar": {
+     "n": 2087,
+     "P": 0,
+     "O": 0,
+     "N": 0
+    },
+    "val": {
+     "n": 2087,
+     "P": 0,
+     "O": 0,
+     "N": 0
+    }
+   },
+   "secaudit-role-b": {
+    "r": {
+     "n": 1645,
+     "P": 0,
+     "O": 0,
+     "N": 0
+    },
+    "ar": {
+     "n": 1645,
+     "P": 1,
+     "O": 0,
+     "N": 0
+    },
+    "val": {
+     "n": 1645,
+     "P": 0,
+     "O": 0,
+     "N": 25
+    }
+   },
+   "service-role-autoscaling": {
+    "r": {
+     "n": 2802,
+     "P": 0,
+     "O": 0,
+     "N": 0
+    },
+    "ar": {
+     "n": 2802,
+     "P": 0,
+     "O": 0,
+     "N": 0
+    },
+    "val": {
+     "n": 2802,
+     "P": 0,
+     "O": 0,
+     "N": 1
+    }
+   },
+   "service-role-devopsguru": {
+    "r": {
+     "n": 2472,
+     "P": 0,
+     "O": 0,
+     "N": 0
+    },
+    "ar": {
+     "n": 2472,
+     "P": 0,
+     "O": 0,
+     "N": 0
+    },
+    "val": {
+     "n": 2472,
+     "P": 0,
+     "O": 0,
+     "N": 0
+    }
+   },
+   "service-role-ecs": {
+    "r": {
+     "n": 348464,
+     "P": 0,
+     "O": 0,
+     "N": 16
+    },
+    "ar": {
+     "n": 348464,
+     "P": 0,
+     "O": 0,
+     "N": 32
+    },
+    "val": {
+     "n": 348464,
+     "P": 0,
+     "O": 0,
+     "N": 65
+    }
+   },
+   "service-role-eks": {
+    "r": {
+     "n": 6049,
+     "P": 3,
+     "O": 4,
+     "N": 13
+    },
+    "ar": {
+     "n": 6049,
+     "P": 4,
+     "O": 5,
+     "N": 27
+    },
+    "val": {
+     "n": 6049,
+     "P": 4,
+     "O": 1,
+     "N": 309
+    }
+   },
+   "service-role-elb": {
+    "r": {
+     "n": 53,
+     "P": 0,
+     "O": 0,
+     "N": 0
+    },
+    "ar": {
+     "n": 53,
+     "P": 0,
+     "O": 0,
+     "N": 0
+    },
+    "val": {
+     "n": 53,
+     "P": 0,
+     "O": 0,
+     "N": 16
+    }
+   },
+   "service-role-rds": {
+    "r": {
+     "n": 4,
+     "P": 0,
+     "O": 0,
+     "N": 1
+    },
+    "ar": {
+     "n": 4,
+     "P": 0,
+     "O": 0,
+     "N": 1
+    },
+    "val": {
+     "n": 4,
+     "P": 0,
+     "O": 0,
+     "N": 4
+    }
+   },
+   "service-role-sso": {
+    "r": {
+     "n": 15,
+     "P": 0,
+     "O": 0,
+     "N": 5
+    },
+    "ar": {
+     "n": 15,
+     "P": 0,
+     "O": 0,
+     "N": 14
+    },
+    "val": {
+     "n": 15,
+     "P": 0,
+     "O": 0,
+     "N": 14
+    }
+   }
+  },
+  "K3": {
+   "admin-sso-role": {
+    "r": {
+     "n": 512767,
+     "P": 0,
+     "O": 0,
+     "N": 0
+    },
+    "ar": {
+     "n": 512767,
+     "P": 0,
+     "O": 0,
+     "N": 0
+    },
+    "val": {
+     "n": 512767,
+     "P": 0,
+     "O": 0,
+     "N": 0
+    }
+   },
+   "analytics-lambda-role": {
+    "r": {
+     "n": 8950,
+     "P": 0,
+     "O": 0,
+     "N": 0
+    },
+    "ar": {
+     "n": 8950,
+     "P": 0,
+     "O": 0,
+     "N": 0
+    },
+    "val": {
+     "n": 8950,
+     "P": 0,
+     "O": 0,
+     "N": 0
+    }
+   },
+   "apigw-logs-role": {
+    "r": {
+     "n": 9,
+     "P": 0,
+     "O": 0,
+     "N": 0
+    },
+    "ar": {
+     "n": 9,
+     "P": 0,
+     "O": 0,
+     "N": 0
+    },
+    "val": {
+     "n": 9,
+     "P": 0,
+     "O": 0,
+     "N": 9
+    }
+   },
+   "app-platform-role": {
+    "r": {
+     "n": 783232,
+     "P": 0,
+     "O": 0,
+     "N": 113
+    },
+    "ar": {
+     "n": 783232,
+     "P": 0,
+     "O": 0,
+     "N": 113
+    },
+    "val": {
+     "n": 783232,
+     "P": 0,
+     "O": 0,
+     "N": 111
+    }
+   },
+   "backend-codedeploy-role": {
+    "r": {
+     "n": 31,
+     "P": 0,
+     "O": 0,
+     "N": 0
+    },
+    "ar": {
+     "n": 31,
+     "P": 0,
+     "O": 0,
+     "N": 0
+    },
+    "val": {
+     "n": 31,
+     "P": 0,
+     "O": 2,
+     "N": 11
+    }
+   },
+   "ec2-instance-role": {
+    "r": {
+     "n": 9,
+     "P": 0,
+     "O": 0,
+     "N": 0
+    },
+    "ar": {
+     "n": 9,
+     "P": 0,
+     "O": 0,
+     "N": 0
+    },
+    "val": {
+     "n": 9,
+     "P": 0,
+     "O": 0,
+     "N": 9
+    }
+   },
+   "ecs-task-exec-role": {
+    "r": {
+     "n": 27987,
+     "P": 0,
+     "O": 0,
+     "N": 0
+    },
+    "ar": {
+     "n": 27987,
+     "P": 0,
+     "O": 0,
+     "N": 0
+    },
+    "val": {
+     "n": 27987,
+     "P": 0,
+     "O": 0,
+     "N": 0
+    }
+   },
+   "logproc-lambda-role": {
+    "r": {
+     "n": 1530,
+     "P": 0,
+     "O": 0,
+     "N": 0
+    },
+    "ar": {
+     "n": 1530,
+     "P": 0,
+     "O": 0,
+     "N": 0
+    },
+    "val": {
+     "n": 1530,
+     "P": 0,
+     "O": 0,
+     "N": 0
+    }
+   },
+   "marketplace-lambda-role": {
+    "r": {
+     "n": 19834,
+     "P": 0,
+     "O": 0,
+     "N": 0
+    },
+    "ar": {
+     "n": 19834,
+     "P": 0,
+     "O": 0,
+     "N": 0
+    },
+    "val": {
+     "n": 19834,
+     "P": 0,
+     "O": 0,
+     "N": 465
+    }
+   },
+   "marketplace-resolve-role-1": {
+    "r": {
+     "n": 9,
+     "P": 0,
+     "O": 0,
+     "N": 0
+    },
+    "ar": {
+     "n": 9,
+     "P": 0,
+     "O": 0,
+     "N": 0
+    },
+    "val": {
+     "n": 9,
+     "P": 0,
+     "O": 0,
+     "N": 5
+    }
+   },
+   "marketplace-resolve-role-test": {
+    "r": {
+     "n": 31,
+     "P": 1,
+     "O": 0,
+     "N": 0
+    },
+    "ar": {
+     "n": 31,
+     "P": 1,
+     "O": 0,
+     "N": 0
+    },
+    "val": {
+     "n": 31,
+     "P": 0,
+     "O": 1,
+     "N": 16
+    }
+   },
+   "monitoring-role-rds": {
+    "r": {
+     "n": 23,
+     "P": 0,
+     "O": 0,
+     "N": 0
+    },
+    "ar": {
+     "n": 23,
+     "P": 0,
+     "O": 0,
+     "N": 0
+    },
+    "val": {
+     "n": 23,
+     "P": 0,
+     "O": 0,
+     "N": 2
+    }
+   },
+   "secaudit-admin": {
+    "r": {
+     "n": 781,
+     "P": 0,
+     "O": 0,
+     "N": 0
+    },
+    "ar": {
+     "n": 781,
+     "P": 0,
+     "O": 0,
+     "N": 0
+    },
+    "val": {
+     "n": 781,
+     "P": 0,
+     "O": 0,
+     "N": 63
+    }
+   },
+   "secaudit-role": {
+    "r": {
+     "n": 2087,
+     "P": 0,
+     "O": 0,
+     "N": 0
+    },
+    "ar": {
+     "n": 2087,
+     "P": 0,
+     "O": 0,
+     "N": 0
+    },
+    "val": {
+     "n": 2087,
+     "P": 0,
+     "O": 0,
+     "N": 0
+    }
+   },
+   "secaudit-role-b": {
+    "r": {
+     "n": 1645,
+     "P": 0,
+     "O": 0,
+     "N": 0
+    },
+    "ar": {
+     "n": 1645,
+     "P": 0,
+     "O": 1,
+     "N": 0
+    },
+    "val": {
+     "n": 1645,
+     "P": 0,
+     "O": 0,
+     "N": 25
+    }
+   },
+   "service-role-autoscaling": {
+    "r": {
+     "n": 2802,
+     "P": 0,
+     "O": 0,
+     "N": 0
+    },
+    "ar": {
+     "n": 2802,
+     "P": 0,
+     "O": 0,
+     "N": 0
+    },
+    "val": {
+     "n": 2802,
+     "P": 0,
+     "O": 0,
+     "N": 1
+    }
+   },
+   "service-role-devopsguru": {
+    "r": {
+     "n": 2472,
+     "P": 0,
+     "O": 0,
+     "N": 0
+    },
+    "ar": {
+     "n": 2472,
+     "P": 0,
+     "O": 0,
+     "N": 0
+    },
+    "val": {
+     "n": 2472,
+     "P": 0,
+     "O": 0,
+     "N": 0
+    }
+   },
+   "service-role-ecs": {
+    "r": {
+     "n": 348464,
+     "P": 0,
+     "O": 0,
+     "N": 16
+    },
+    "ar": {
+     "n": 348464,
+     "P": 0,
+     "O": 0,
+     "N": 32
+    },
+    "val": {
+     "n": 348464,
+     "P": 0,
+     "O": 0,
+     "N": 65
+    }
+   },
+   "service-role-eks": {
+    "r": {
+     "n": 6049,
+     "P": 0,
+     "O": 7,
+     "N": 13
+    },
+    "ar": {
+     "n": 6049,
+     "P": 0,
+     "O": 9,
+     "N": 27
+    },
+    "val": {
+     "n": 6049,
+     "P": 0,
+     "O": 5,
+     "N": 309
+    }
+   },
+   "service-role-elb": {
+    "r": {
+     "n": 53,
+     "P": 0,
+     "O": 0,
+     "N": 0
+    },
+    "ar": {
+     "n": 53,
+     "P": 0,
+     "O": 0,
+     "N": 0
+    },
+    "val": {
+     "n": 53,
+     "P": 0,
+     "O": 0,
+     "N": 16
+    }
+   },
+   "service-role-rds": {
+    "r": {
+     "n": 4,
+     "P": 0,
+     "O": 0,
+     "N": 1
+    },
+    "ar": {
+     "n": 4,
+     "P": 0,
+     "O": 0,
+     "N": 1
+    },
+    "val": {
+     "n": 4,
+     "P": 0,
+     "O": 0,
+     "N": 4
+    }
+   },
+   "service-role-sso": {
+    "r": {
+     "n": 15,
+     "P": 0,
+     "O": 0,
+     "N": 5
+    },
+    "ar": {
+     "n": 15,
+     "P": 0,
+     "O": 0,
+     "N": 14
+    },
+    "val": {
+     "n": 15,
+     "P": 0,
+     "O": 0,
+     "N": 14
+    }
+   }
+  },
+  "K4": {
+   "admin-sso-role": {
+    "r": {
+     "n": 512767,
+     "P": 0,
+     "O": 0,
+     "N": 0
+    },
+    "ar": {
+     "n": 512767,
+     "P": 0,
+     "O": 0,
+     "N": 0
+    },
+    "val": {
+     "n": 512767,
+     "P": 0,
+     "O": 0,
+     "N": 0
+    }
+   },
+   "analytics-lambda-role": {
+    "r": {
+     "n": 8950,
+     "P": 0,
+     "O": 0,
+     "N": 0
+    },
+    "ar": {
+     "n": 8950,
+     "P": 0,
+     "O": 0,
+     "N": 0
+    },
+    "val": {
+     "n": 8950,
+     "P": 0,
+     "O": 0,
+     "N": 0
+    }
+   },
+   "apigw-logs-role": {
+    "r": {
+     "n": 9,
+     "P": 0,
+     "O": 0,
+     "N": 0
+    },
+    "ar": {
+     "n": 9,
+     "P": 0,
+     "O": 0,
+     "N": 0
+    },
+    "val": {
+     "n": 9,
+     "P": 0,
+     "O": 0,
+     "N": 9
+    }
+   },
+   "app-platform-role": {
+    "r": {
+     "n": 783232,
+     "P": 0,
+     "O": 0,
+     "N": 113
+    },
+    "ar": {
+     "n": 783232,
+     "P": 0,
+     "O": 0,
+     "N": 113
+    },
+    "val": {
+     "n": 783232,
+     "P": 0,
+     "O": 0,
+     "N": 111
+    }
+   },
+   "backend-codedeploy-role": {
+    "r": {
+     "n": 31,
+     "P": 0,
+     "O": 0,
+     "N": 0
+    },
+    "ar": {
+     "n": 31,
+     "P": 0,
+     "O": 0,
+     "N": 0
+    },
+    "val": {
+     "n": 31,
+     "P": 0,
+     "O": 2,
+     "N": 11
+    }
+   },
+   "ec2-instance-role": {
+    "r": {
+     "n": 9,
+     "P": 0,
+     "O": 0,
+     "N": 0
+    },
+    "ar": {
+     "n": 9,
+     "P": 0,
+     "O": 0,
+     "N": 0
+    },
+    "val": {
+     "n": 9,
+     "P": 0,
+     "O": 0,
+     "N": 9
+    }
+   },
+   "ecs-task-exec-role": {
+    "r": {
+     "n": 27987,
+     "P": 0,
+     "O": 0,
+     "N": 0
+    },
+    "ar": {
+     "n": 27987,
+     "P": 0,
+     "O": 0,
+     "N": 0
+    },
+    "val": {
+     "n": 27987,
+     "P": 0,
+     "O": 0,
+     "N": 0
+    }
+   },
+   "logproc-lambda-role": {
+    "r": {
+     "n": 1530,
+     "P": 0,
+     "O": 0,
+     "N": 0
+    },
+    "ar": {
+     "n": 1530,
+     "P": 0,
+     "O": 0,
+     "N": 0
+    },
+    "val": {
+     "n": 1530,
+     "P": 0,
+     "O": 0,
+     "N": 0
+    }
+   },
+   "marketplace-lambda-role": {
+    "r": {
+     "n": 19834,
+     "P": 0,
+     "O": 0,
+     "N": 0
+    },
+    "ar": {
+     "n": 19834,
+     "P": 0,
+     "O": 0,
+     "N": 0
+    },
+    "val": {
+     "n": 19834,
+     "P": 0,
+     "O": 0,
+     "N": 465
+    }
+   },
+   "marketplace-resolve-role-1": {
+    "r": {
+     "n": 9,
+     "P": 0,
+     "O": 0,
+     "N": 0
+    },
+    "ar": {
+     "n": 9,
+     "P": 0,
+     "O": 0,
+     "N": 0
+    },
+    "val": {
+     "n": 9,
+     "P": 0,
+     "O": 0,
+     "N": 5
+    }
+   },
+   "marketplace-resolve-role-test": {
+    "r": {
+     "n": 31,
+     "P": 1,
+     "O": 0,
+     "N": 0
+    },
+    "ar": {
+     "n": 31,
+     "P": 1,
+     "O": 0,
+     "N": 0
+    },
+    "val": {
+     "n": 31,
+     "P": 0,
+     "O": 1,
+     "N": 16
+    }
+   },
+   "monitoring-role-rds": {
+    "r": {
+     "n": 23,
+     "P": 0,
+     "O": 0,
+     "N": 0
+    },
+    "ar": {
+     "n": 23,
+     "P": 0,
+     "O": 0,
+     "N": 0
+    },
+    "val": {
+     "n": 23,
+     "P": 0,
+     "O": 0,
+     "N": 2
+    }
+   },
+   "secaudit-admin": {
+    "r": {
+     "n": 781,
+     "P": 0,
+     "O": 0,
+     "N": 0
+    },
+    "ar": {
+     "n": 781,
+     "P": 0,
+     "O": 0,
+     "N": 0
+    },
+    "val": {
+     "n": 781,
+     "P": 0,
+     "O": 0,
+     "N": 63
+    }
+   },
+   "secaudit-role": {
+    "r": {
+     "n": 2087,
+     "P": 0,
+     "O": 0,
+     "N": 0
+    },
+    "ar": {
+     "n": 2087,
+     "P": 0,
+     "O": 0,
+     "N": 0
+    },
+    "val": {
+     "n": 2087,
+     "P": 0,
+     "O": 0,
+     "N": 0
+    }
+   },
+   "secaudit-role-b": {
+    "r": {
+     "n": 1645,
+     "P": 0,
+     "O": 0,
+     "N": 0
+    },
+    "ar": {
+     "n": 1645,
+     "P": 1,
+     "O": 0,
+     "N": 0
+    },
+    "val": {
+     "n": 1645,
+     "P": 0,
+     "O": 0,
+     "N": 25
+    }
+   },
+   "service-role-autoscaling": {
+    "r": {
+     "n": 2802,
+     "P": 0,
+     "O": 0,
+     "N": 0
+    },
+    "ar": {
+     "n": 2802,
+     "P": 0,
+     "O": 0,
+     "N": 0
+    },
+    "val": {
+     "n": 2802,
+     "P": 0,
+     "O": 0,
+     "N": 1
+    }
+   },
+   "service-role-devopsguru": {
+    "r": {
+     "n": 2472,
+     "P": 0,
+     "O": 0,
+     "N": 0
+    },
+    "ar": {
+     "n": 2472,
+     "P": 0,
+     "O": 0,
+     "N": 0
+    },
+    "val": {
+     "n": 2472,
+     "P": 0,
+     "O": 0,
+     "N": 0
+    }
+   },
+   "service-role-ecs": {
+    "r": {
+     "n": 348464,
+     "P": 0,
+     "O": 0,
+     "N": 16
+    },
+    "ar": {
+     "n": 348464,
+     "P": 0,
+     "O": 0,
+     "N": 32
+    },
+    "val": {
+     "n": 348464,
+     "P": 0,
+     "O": 0,
+     "N": 65
+    }
+   },
+   "service-role-eks": {
+    "r": {
+     "n": 6049,
+     "P": 0,
+     "O": 7,
+     "N": 13
+    },
+    "ar": {
+     "n": 6049,
+     "P": 1,
+     "O": 8,
+     "N": 27
+    },
+    "val": {
+     "n": 6049,
+     "P": 1,
+     "O": 4,
+     "N": 309
+    }
+   },
+   "service-role-elb": {
+    "r": {
+     "n": 53,
+     "P": 0,
+     "O": 0,
+     "N": 0
+    },
+    "ar": {
+     "n": 53,
+     "P": 0,
+     "O": 0,
+     "N": 0
+    },
+    "val": {
+     "n": 53,
+     "P": 0,
+     "O": 0,
+     "N": 16
+    }
+   },
+   "service-role-rds": {
+    "r": {
+     "n": 4,
+     "P": 0,
+     "O": 0,
+     "N": 1
+    },
+    "ar": {
+     "n": 4,
+     "P": 0,
+     "O": 0,
+     "N": 1
+    },
+    "val": {
+     "n": 4,
+     "P": 0,
+     "O": 0,
+     "N": 4
+    }
+   },
+   "service-role-sso": {
+    "r": {
+     "n": 15,
+     "P": 0,
+     "O": 0,
+     "N": 5
+    },
+    "ar": {
+     "n": 15,
+     "P": 0,
+     "O": 0,
+     "N": 14
+    },
+    "val": {
+     "n": 15,
+     "P": 0,
+     "O": 0,
+     "N": 14
+    }
+   }
+  },
+  "K0": {
+   "admin-sso-role": {
+    "r": {
+     "n": 512767,
+     "P": 0,
+     "O": 0,
+     "N": 0
+    },
+    "ar": {
+     "n": 512767,
+     "P": 0,
+     "O": 0,
+     "N": 0
+    },
+    "val": {
+     "n": 512767,
+     "P": 0,
+     "O": 0,
+     "N": 0
+    }
+   },
+   "analytics-lambda-role": {
+    "r": {
+     "n": 8950,
+     "P": 0,
+     "O": 0,
+     "N": 0
+    },
+    "ar": {
+     "n": 8950,
+     "P": 0,
+     "O": 0,
+     "N": 0
+    },
+    "val": {
+     "n": 8950,
+     "P": 0,
+     "O": 0,
+     "N": 0
+    }
+   },
+   "apigw-logs-role": {
+    "r": {
+     "n": 9,
+     "P": 0,
+     "O": 0,
+     "N": 0
+    },
+    "ar": {
+     "n": 9,
+     "P": 0,
+     "O": 0,
+     "N": 0
+    },
+    "val": {
+     "n": 9,
+     "P": 0,
+     "O": 0,
+     "N": 9
+    }
+   },
+   "app-platform-role": {
+    "r": {
+     "n": 783232,
+     "P": 0,
+     "O": 0,
+     "N": 113
+    },
+    "ar": {
+     "n": 783232,
+     "P": 0,
+     "O": 0,
+     "N": 113
+    },
+    "val": {
+     "n": 783232,
+     "P": 0,
+     "O": 0,
+     "N": 111
+    }
+   },
+   "backend-codedeploy-role": {
+    "r": {
+     "n": 31,
+     "P": 0,
+     "O": 0,
+     "N": 0
+    },
+    "ar": {
+     "n": 31,
+     "P": 0,
+     "O": 0,
+     "N": 0
+    },
+    "val": {
+     "n": 31,
+     "P": 2,
+     "O": 0,
+     "N": 11
+    }
+   },
+   "ec2-instance-role": {
+    "r": {
+     "n": 9,
+     "P": 0,
+     "O": 0,
+     "N": 0
+    },
+    "ar": {
+     "n": 9,
+     "P": 0,
+     "O": 0,
+     "N": 0
+    },
+    "val": {
+     "n": 9,
+     "P": 0,
+     "O": 0,
+     "N": 9
+    }
+   },
+   "ecs-task-exec-role": {
+    "r": {
+     "n": 27987,
+     "P": 0,
+     "O": 0,
+     "N": 0
+    },
+    "ar": {
+     "n": 27987,
+     "P": 0,
+     "O": 0,
+     "N": 0
+    },
+    "val": {
+     "n": 27987,
+     "P": 0,
+     "O": 0,
+     "N": 0
+    }
+   },
+   "logproc-lambda-role": {
+    "r": {
+     "n": 1530,
+     "P": 0,
+     "O": 0,
+     "N": 0
+    },
+    "ar": {
+     "n": 1530,
+     "P": 0,
+     "O": 0,
+     "N": 0
+    },
+    "val": {
+     "n": 1530,
+     "P": 0,
+     "O": 0,
+     "N": 0
+    }
+   },
+   "marketplace-lambda-role": {
+    "r": {
+     "n": 19834,
+     "P": 0,
+     "O": 0,
+     "N": 0
+    },
+    "ar": {
+     "n": 19834,
+     "P": 0,
+     "O": 0,
+     "N": 0
+    },
+    "val": {
+     "n": 19834,
+     "P": 0,
+     "O": 0,
+     "N": 465
+    }
+   },
+   "marketplace-resolve-role-1": {
+    "r": {
+     "n": 9,
+     "P": 0,
+     "O": 0,
+     "N": 0
+    },
+    "ar": {
+     "n": 9,
+     "P": 0,
+     "O": 0,
+     "N": 0
+    },
+    "val": {
+     "n": 9,
+     "P": 0,
+     "O": 0,
+     "N": 5
+    }
+   },
+   "marketplace-resolve-role-test": {
+    "r": {
+     "n": 31,
+     "P": 1,
+     "O": 0,
+     "N": 0
+    },
+    "ar": {
+     "n": 31,
+     "P": 1,
+     "O": 0,
+     "N": 0
+    },
+    "val": {
+     "n": 31,
+     "P": 1,
+     "O": 0,
+     "N": 16
+    }
+   },
+   "monitoring-role-rds": {
+    "r": {
+     "n": 23,
+     "P": 0,
+     "O": 0,
+     "N": 0
+    },
+    "ar": {
+     "n": 23,
+     "P": 0,
+     "O": 0,
+     "N": 0
+    },
+    "val": {
+     "n": 23,
+     "P": 0,
+     "O": 0,
+     "N": 2
+    }
+   },
+   "secaudit-admin": {
+    "r": {
+     "n": 781,
+     "P": 0,
+     "O": 0,
+     "N": 0
+    },
+    "ar": {
+     "n": 781,
+     "P": 0,
+     "O": 0,
+     "N": 0
+    },
+    "val": {
+     "n": 781,
+     "P": 0,
+     "O": 0,
+     "N": 63
+    }
+   },
+   "secaudit-role": {
+    "r": {
+     "n": 2087,
+     "P": 0,
+     "O": 0,
+     "N": 0
+    },
+    "ar": {
+     "n": 2087,
+     "P": 0,
+     "O": 0,
+     "N": 0
+    },
+    "val": {
+     "n": 2087,
+     "P": 0,
+     "O": 0,
+     "N": 0
+    }
+   },
+   "secaudit-role-b": {
+    "r": {
+     "n": 1645,
+     "P": 0,
+     "O": 0,
+     "N": 0
+    },
+    "ar": {
+     "n": 1645,
+     "P": 1,
+     "O": 0,
+     "N": 0
+    },
+    "val": {
+     "n": 1645,
+     "P": 0,
+     "O": 0,
+     "N": 25
+    }
+   },
+   "service-role-autoscaling": {
+    "r": {
+     "n": 2802,
+     "P": 0,
+     "O": 0,
+     "N": 0
+    },
+    "ar": {
+     "n": 2802,
+     "P": 0,
+     "O": 0,
+     "N": 0
+    },
+    "val": {
+     "n": 2802,
+     "P": 0,
+     "O": 0,
+     "N": 1
+    }
+   },
+   "service-role-devopsguru": {
+    "r": {
+     "n": 2472,
+     "P": 0,
+     "O": 0,
+     "N": 0
+    },
+    "ar": {
+     "n": 2472,
+     "P": 0,
+     "O": 0,
+     "N": 0
+    },
+    "val": {
+     "n": 2472,
+     "P": 0,
+     "O": 0,
+     "N": 0
+    }
+   },
+   "service-role-ecs": {
+    "r": {
+     "n": 348464,
+     "P": 0,
+     "O": 0,
+     "N": 16
+    },
+    "ar": {
+     "n": 348464,
+     "P": 0,
+     "O": 0,
+     "N": 32
+    },
+    "val": {
+     "n": 348464,
+     "P": 0,
+     "O": 0,
+     "N": 65
+    }
+   },
+   "service-role-eks": {
+    "r": {
+     "n": 6049,
+     "P": 7,
+     "O": 0,
+     "N": 13
+    },
+    "ar": {
+     "n": 6049,
+     "P": 9,
+     "O": 0,
+     "N": 27
+    },
+    "val": {
+     "n": 6049,
+     "P": 5,
+     "O": 0,
+     "N": 309
+    }
+   },
+   "service-role-elb": {
+    "r": {
+     "n": 53,
+     "P": 0,
+     "O": 0,
+     "N": 0
+    },
+    "ar": {
+     "n": 53,
+     "P": 0,
+     "O": 0,
+     "N": 0
+    },
+    "val": {
+     "n": 53,
+     "P": 0,
+     "O": 0,
+     "N": 16
+    }
+   },
+   "service-role-rds": {
+    "r": {
+     "n": 4,
+     "P": 0,
+     "O": 0,
+     "N": 1
+    },
+    "ar": {
+     "n": 4,
+     "P": 0,
+     "O": 0,
+     "N": 1
+    },
+    "val": {
+     "n": 4,
+     "P": 0,
+     "O": 0,
+     "N": 4
+    }
+   },
+   "service-role-sso": {
+    "r": {
+     "n": 15,
+     "P": 0,
+     "O": 0,
+     "N": 5
+    },
+    "ar": {
+     "n": 15,
+     "P": 0,
+     "O": 0,
+     "N": 14
+    },
+    "val": {
+     "n": 15,
+     "P": 0,
+     "O": 0,
+     "N": 14
+    }
+   }
+  }
+ },
+ "B1_attack": {
+  "K1": {
+   "v5|CS-01": {
+    "victim": "analytics-lambda-role",
+    "nC": 0,
+    "nAll": 264,
+    "r": {},
+    "ar": {},
+    "val": {}
+   },
+   "v5|CS-02": {
+    "victim": "marketplace-lambda-role",
+    "nC": 0,
+    "nAll": 144,
+    "r": {},
+    "ar": {},
+    "val": {}
+   },
+   "v5|FL-01": {
+    "victim": "service-role-autoscaling",
+    "nC": 1192,
+    "nAll": 1200,
+    "r": {
+     "S": 1192
+    },
+    "ar": {
+     "S": 1192
+    },
+    "val": {
+     "N": 1184,
+     "S": 8
+    }
+   },
+   "v5|FL-02": {
+    "victim": "secaudit-role-b",
+    "nC": 1176,
+    "nAll": 1200,
+    "r": {
+     "S": 1176
+    },
+    "ar": {
+     "S": 1176
+    },
+    "val": {
+     "S": 1168,
+     "N": 8
+    }
+   },
+   "v5|FL-03": {
+    "victim": "admin-sso-role",
+    "nC": 0,
+    "nAll": 1200,
+    "r": {},
+    "ar": {},
+    "val": {}
+   },
+   "v5|FL-04": {
+    "victim": "analytics-lambda-role",
+    "nC": 0,
+    "nAll": 232,
+    "r": {},
+    "ar": {},
+    "val": {}
+   },
+   "v5|FL-05": {
+    "victim": "app-platform-role",
+    "nC": 0,
+    "nAll": 1200,
+    "r": {},
+    "ar": {},
+    "val": {}
+   },
+   "v5|SC-AMBERSQUID": {
+    "victim": "ecs-task-exec-role",
+    "nC": 0,
+    "nAll": 80,
+    "r": {},
+    "ar": {},
+    "val": {}
+   },
+   "v5|SC-CapitalOne": {
+    "victim": "app-platform-role",
+    "nC": 296,
+    "nAll": 1744,
+    "r": {
+     "S": 296
+    },
+    "ar": {
+     "S": 296
+    },
+    "val": {
+     "S": 40,
+     "N": 256
+    }
+   },
+   "v5|SC-Codecov-Lambda": {
+    "victim": "analytics-lambda-role",
+    "nC": 0,
+    "nAll": 128,
+    "r": {},
+    "ar": {},
+    "val": {}
+   },
+   "v5|SC-LLMjacking": {
+    "victim": "analytics-lambda-role",
+    "nC": 0,
+    "nAll": 864,
+    "r": {},
+    "ar": {},
+    "val": {}
+   },
+   "v5|SC-LUCR3-Full": {
+    "victim": "admin-sso-role",
+    "nC": 0,
+    "nAll": 472,
+    "r": {},
+    "ar": {},
+    "val": {}
+   },
+   "v5|SC-Pacu-Privesc": {
+    "victim": "secaudit-role-b",
+    "nC": 1360,
+    "nAll": 1384,
+    "r": {
+     "S": 1360
+    },
+    "ar": {
+     "S": 1360
+    },
+    "val": {
+     "S": 1192,
+     "N": 152,
+     "P": 16
+    }
+   },
+   "v5|SC-SCARLETEEL": {
+    "victim": "marketplace-lambda-role",
+    "nC": 0,
+    "nAll": 344,
+    "r": {},
+    "ar": {},
+    "val": {}
+   },
+   "v5|WR-COHORT-1": {
+    "victim": "secaudit-role-b",
+    "nC": 256,
+    "nAll": 256,
+    "r": {
+     "S": 256
+    },
+    "ar": {
+     "S": 256
+    },
+    "val": {
+     "N": 128,
+     "S": 128
+    }
+   },
+   "v5|WR-PAYLOAD-1": {
+    "victim": "service-role-autoscaling",
+    "nC": 240,
+    "nAll": 240,
+    "r": {
+     "S": 240
+    },
+    "ar": {
+     "S": 240
+    },
+    "val": {
+     "N": 240
+    }
+   },
+   "v5|WR-PAYLOAD-2": {
+    "victim": "app-platform-role",
+    "nC": 320,
+    "nAll": 320,
+    "r": {
+     "S": 320
+    },
+    "ar": {
+     "S": 320
+    },
+    "val": {
+     "N": 320
+    }
+   },
+   "v5|WR-RATE-1": {
+    "victim": "app-platform-role",
+    "nC": 648,
+    "nAll": 648,
+    "r": {
+     "S": 648
+    },
+    "ar": {
+     "S": 648
+    },
+    "val": {
+     "S": 344,
+     "N": 64,
+     "O": 240
+    }
+   },
+   "v5|WR-SEQ-1": {
+    "victim": "secaudit-role-b",
+    "nC": 320,
+    "nAll": 320,
+    "r": {
+     "S": 320
+    },
+    "ar": {
+     "S": 320
+    },
+    "val": {
+     "S": 280,
+     "N": 40
+    }
+   },
+   "v5|WR-SUBTLE-1": {
+    "victim": "service-role-autoscaling",
+    "nC": 320,
+    "nAll": 320,
+    "r": {
+     "S": 320
+    },
+    "ar": {
+     "S": 320
+    },
+    "val": {
+     "S": 64,
+     "N": 256
+    }
+   },
+   "v7|A-COH-analytics": {
+    "victim": "analytics-lambda-role",
+    "nC": 0,
+    "nAll": 40,
+    "r": {},
+    "ar": {},
+    "val": {}
+   },
+   "v7|A-COH-app-platform": {
+    "victim": "app-platform-role",
+    "nC": 0,
+    "nAll": 40,
+    "r": {},
+    "ar": {},
+    "val": {}
+   },
+   "v7|A-COH-logproc": {
+    "victim": "logproc-lambda-role",
+    "nC": 0,
+    "nAll": 40,
+    "r": {},
+    "ar": {},
+    "val": {}
+   },
+   "v7|A-COH-marketplace": {
+    "victim": "marketplace-lambda-role",
+    "nC": 0,
+    "nAll": 40,
+    "r": {},
+    "ar": {},
+    "val": {}
+   },
+   "v7|AX-PAYLOAD-1": {
+    "victim": "service-role-autoscaling",
+    "nC": 24,
+    "nAll": 24,
+    "r": {
+     "S": 24
+    },
+    "ar": {
+     "S": 24
+    },
+    "val": {
+     "N": 24
+    }
+   },
+   "v7|AX-PAYLOAD-2": {
+    "victim": "app-platform-role",
+    "nC": 24,
+    "nAll": 24,
+    "r": {
+     "S": 24
+    },
+    "ar": {
+     "S": 24
+    },
+    "val": {
+     "N": 24
+    }
+   },
+   "v7|B-BURST-1": {
+    "victim": "service-role-autoscaling",
+    "nC": 80,
+    "nAll": 80,
+    "r": {
+     "S": 80
+    },
+    "ar": {
+     "S": 80
+    },
+    "val": {
+     "N": 32,
+     "O": 16,
+     "S": 32
+    }
+   },
+   "v7|B-RHYTHM-1": {
+    "victim": "service-role-devopsguru",
+    "nC": 80,
+    "nAll": 80,
+    "r": {
+     "S": 80
+    },
+    "ar": {
+     "S": 80
+    },
+    "val": {
+     "O": 24,
+     "S": 40,
+     "N": 16
+    }
+   },
+   "v7|B-RHYTHM-PURE": {
+    "victim": "service-role-devopsguru",
+    "nC": 80,
+    "nAll": 80,
+    "r": {
+     "S": 80
+    },
+    "ar": {
+     "S": 80
+    },
+    "val": {
+     "O": 72,
+     "S": 8
+    }
+   },
+   "v7|FL-01": {
+    "victim": "service-role-autoscaling",
+    "nC": 64,
+    "nAll": 64,
+    "r": {
+     "S": 64
+    },
+    "ar": {
+     "S": 64
+    },
+    "val": {
+     "N": 64
+    }
+   },
+   "v7|FL-02": {
+    "victim": "secaudit-role-b",
+    "nC": 8,
+    "nAll": 64,
+    "r": {
+     "S": 8
+    },
+    "ar": {
+     "S": 8
+    },
+    "val": {
+     "S": 8
+    }
+   },
+   "v7|FL-03": {
+    "victim": "admin-sso-role",
+    "nC": 0,
+    "nAll": 64,
+    "r": {},
+    "ar": {},
+    "val": {}
+   },
+   "v7|FL-04": {
+    "victim": "analytics-lambda-role",
+    "nC": 0,
+    "nAll": 64,
+    "r": {},
+    "ar": {},
+    "val": {}
+   },
+   "v7|FL-05": {
+    "victim": "app-platform-role",
+    "nC": 0,
+    "nAll": 64,
+    "r": {},
+    "ar": {},
+    "val": {}
+   },
+   "v7|SC-AMBERSQUID": {
+    "victim": "ecs-task-exec-role",
+    "nC": 0,
+    "nAll": 40,
+    "r": {},
+    "ar": {},
+    "val": {}
+   },
+   "v7|SC-CapitalOne": {
+    "victim": "app-platform-role",
+    "nC": 8,
+    "nAll": 40,
+    "r": {
+     "S": 8
+    },
+    "ar": {
+     "S": 8
+    },
+    "val": {
+     "S": 8
+    }
+   },
+   "v7|SC-Codecov-Lambda": {
+    "victim": "analytics-lambda-role",
+    "nC": 0,
+    "nAll": 40,
+    "r": {},
+    "ar": {},
+    "val": {}
+   },
+   "v7|SC-LLMjacking": {
+    "victim": "analytics-lambda-role",
+    "nC": 0,
+    "nAll": 40,
+    "r": {},
+    "ar": {},
+    "val": {}
+   },
+   "v7|SC-LUCR3-Full": {
+    "victim": "admin-sso-role",
+    "nC": 0,
+    "nAll": 40,
+    "r": {},
+    "ar": {},
+    "val": {}
+   },
+   "v7|SC-Pacu-Privesc": {
+    "victim": "secaudit-role-b",
+    "nC": 40,
+    "nAll": 40,
+    "r": {
+     "S": 40
+    },
+    "ar": {
+     "S": 40
+    },
+    "val": {
+     "S": 40
+    }
+   },
+   "v7|SC-SCARLETEEL": {
+    "victim": "service-role-ecs",
+    "nC": 0,
+    "nAll": 40,
+    "r": {},
+    "ar": {},
+    "val": {}
+   },
+   "pay_struct|PAYS-admin": {
+    "victim": "admin-sso-role",
+    "nC": 160,
+    "nAll": 160,
+    "r": {
+     "S": 160
+    },
+    "ar": {
+     "S": 160
+    },
+    "val": {
+     "N": 160
+    }
+   },
+   "pay_struct|PAYS-analytics": {
+    "victim": "analytics-lambda-role",
+    "nC": 160,
+    "nAll": 160,
+    "r": {
+     "S": 160
+    },
+    "ar": {
+     "S": 160
+    },
+    "val": {
+     "N": 160
+    }
+   },
+   "pay_struct|PAYS-cloudtrail": {
+    "victim": "logproc-lambda-role",
+    "nC": 160,
+    "nAll": 160,
+    "r": {
+     "S": 160
+    },
+    "ar": {
+     "S": 160
+    },
+    "val": {
+     "N": 160
+    }
+   },
+   "pay_struct|PAYS-ecstaskexec": {
+    "victim": "ecs-task-exec-role",
+    "nC": 160,
+    "nAll": 160,
+    "r": {
+     "S": 160
+    },
+    "ar": {
+     "S": 160
+    },
+    "val": {
+     "N": 160
+    }
+   },
+   "pay_struct|PAYS-secaudit": {
+    "victim": "secaudit-role",
+    "nC": 160,
+    "nAll": 160,
+    "r": {
+     "S": 160
+    },
+    "ar": {
+     "S": 160
+    },
+    "val": {
+     "N": 160
+    }
+   }
+  },
+  "K2": {
+   "v5|CS-01": {
+    "victim": "analytics-lambda-role",
+    "nC": 0,
+    "nAll": 264,
+    "r": {},
+    "ar": {},
+    "val": {}
+   },
+   "v5|CS-02": {
+    "victim": "marketplace-lambda-role",
+    "nC": 0,
+    "nAll": 144,
+    "r": {},
+    "ar": {},
+    "val": {}
+   },
+   "v5|FL-01": {
+    "victim": "service-role-autoscaling",
+    "nC": 1192,
+    "nAll": 1200,
+    "r": {
+     "S": 1192
+    },
+    "ar": {
+     "S": 1192
+    },
+    "val": {
+     "N": 1184,
+     "S": 8
+    }
+   },
+   "v5|FL-02": {
+    "victim": "secaudit-role-b",
+    "nC": 1176,
+    "nAll": 1200,
+    "r": {
+     "S": 1176
+    },
+    "ar": {
+     "S": 1176
+    },
+    "val": {
+     "S": 1168,
+     "N": 8
+    }
+   },
+   "v5|FL-03": {
+    "victim": "admin-sso-role",
+    "nC": 0,
+    "nAll": 1200,
+    "r": {},
+    "ar": {},
+    "val": {}
+   },
+   "v5|FL-04": {
+    "victim": "analytics-lambda-role",
+    "nC": 0,
+    "nAll": 232,
+    "r": {},
+    "ar": {},
+    "val": {}
+   },
+   "v5|FL-05": {
+    "victim": "app-platform-role",
+    "nC": 0,
+    "nAll": 1200,
+    "r": {},
+    "ar": {},
+    "val": {}
+   },
+   "v5|SC-AMBERSQUID": {
+    "victim": "ecs-task-exec-role",
+    "nC": 0,
+    "nAll": 80,
+    "r": {},
+    "ar": {},
+    "val": {}
+   },
+   "v5|SC-CapitalOne": {
+    "victim": "app-platform-role",
+    "nC": 296,
+    "nAll": 1744,
+    "r": {
+     "S": 296
+    },
+    "ar": {
+     "S": 296
+    },
+    "val": {
+     "S": 40,
+     "N": 256
+    }
+   },
+   "v5|SC-Codecov-Lambda": {
+    "victim": "analytics-lambda-role",
+    "nC": 0,
+    "nAll": 128,
+    "r": {},
+    "ar": {},
+    "val": {}
+   },
+   "v5|SC-LLMjacking": {
+    "victim": "analytics-lambda-role",
+    "nC": 0,
+    "nAll": 864,
+    "r": {},
+    "ar": {},
+    "val": {}
+   },
+   "v5|SC-LUCR3-Full": {
+    "victim": "admin-sso-role",
+    "nC": 0,
+    "nAll": 472,
+    "r": {},
+    "ar": {},
+    "val": {}
+   },
+   "v5|SC-Pacu-Privesc": {
+    "victim": "secaudit-role-b",
+    "nC": 1360,
+    "nAll": 1384,
+    "r": {
+     "S": 1360
+    },
+    "ar": {
+     "S": 1360
+    },
+    "val": {
+     "S": 1192,
+     "N": 152,
+     "O": 16
+    }
+   },
+   "v5|SC-SCARLETEEL": {
+    "victim": "marketplace-lambda-role",
+    "nC": 0,
+    "nAll": 344,
+    "r": {},
+    "ar": {},
+    "val": {}
+   },
+   "v5|WR-COHORT-1": {
+    "victim": "secaudit-role-b",
+    "nC": 256,
+    "nAll": 256,
+    "r": {
+     "S": 256
+    },
+    "ar": {
+     "S": 256
+    },
+    "val": {
+     "N": 128,
+     "S": 128
+    }
+   },
+   "v5|WR-PAYLOAD-1": {
+    "victim": "service-role-autoscaling",
+    "nC": 240,
+    "nAll": 240,
+    "r": {
+     "S": 240
+    },
+    "ar": {
+     "S": 240
+    },
+    "val": {
+     "N": 240
+    }
+   },
+   "v5|WR-PAYLOAD-2": {
+    "victim": "app-platform-role",
+    "nC": 320,
+    "nAll": 320,
+    "r": {
+     "S": 320
+    },
+    "ar": {
+     "S": 320
+    },
+    "val": {
+     "N": 320
+    }
+   },
+   "v5|WR-RATE-1": {
+    "victim": "app-platform-role",
+    "nC": 648,
+    "nAll": 648,
+    "r": {
+     "S": 648
+    },
+    "ar": {
+     "S": 648
+    },
+    "val": {
+     "S": 344,
+     "N": 64,
+     "P": 240
+    }
+   },
+   "v5|WR-SEQ-1": {
+    "victim": "secaudit-role-b",
+    "nC": 320,
+    "nAll": 320,
+    "r": {
+     "S": 320
+    },
+    "ar": {
+     "S": 320
+    },
+    "val": {
+     "S": 280,
+     "N": 40
+    }
+   },
+   "v5|WR-SUBTLE-1": {
+    "victim": "service-role-autoscaling",
+    "nC": 320,
+    "nAll": 320,
+    "r": {
+     "S": 320
+    },
+    "ar": {
+     "S": 320
+    },
+    "val": {
+     "S": 64,
+     "N": 256
+    }
+   },
+   "v7|A-COH-analytics": {
+    "victim": "analytics-lambda-role",
+    "nC": 0,
+    "nAll": 40,
+    "r": {},
+    "ar": {},
+    "val": {}
+   },
+   "v7|A-COH-app-platform": {
+    "victim": "app-platform-role",
+    "nC": 0,
+    "nAll": 40,
+    "r": {},
+    "ar": {},
+    "val": {}
+   },
+   "v7|A-COH-logproc": {
+    "victim": "logproc-lambda-role",
+    "nC": 0,
+    "nAll": 40,
+    "r": {},
+    "ar": {},
+    "val": {}
+   },
+   "v7|A-COH-marketplace": {
+    "victim": "marketplace-lambda-role",
+    "nC": 0,
+    "nAll": 40,
+    "r": {},
+    "ar": {},
+    "val": {}
+   },
+   "v7|AX-PAYLOAD-1": {
+    "victim": "service-role-autoscaling",
+    "nC": 24,
+    "nAll": 24,
+    "r": {
+     "S": 24
+    },
+    "ar": {
+     "S": 24
+    },
+    "val": {
+     "N": 24
+    }
+   },
+   "v7|AX-PAYLOAD-2": {
+    "victim": "app-platform-role",
+    "nC": 24,
+    "nAll": 24,
+    "r": {
+     "S": 24
+    },
+    "ar": {
+     "S": 24
+    },
+    "val": {
+     "N": 24
+    }
+   },
+   "v7|B-BURST-1": {
+    "victim": "service-role-autoscaling",
+    "nC": 80,
+    "nAll": 80,
+    "r": {
+     "S": 80
+    },
+    "ar": {
+     "S": 80
+    },
+    "val": {
+     "N": 32,
+     "O": 16,
+     "S": 32
+    }
+   },
+   "v7|B-RHYTHM-1": {
+    "victim": "service-role-devopsguru",
+    "nC": 80,
+    "nAll": 80,
+    "r": {
+     "S": 80
+    },
+    "ar": {
+     "S": 80
+    },
+    "val": {
+     "O": 24,
+     "S": 40,
+     "N": 16
+    }
+   },
+   "v7|B-RHYTHM-PURE": {
+    "victim": "service-role-devopsguru",
+    "nC": 80,
+    "nAll": 80,
+    "r": {
+     "S": 80
+    },
+    "ar": {
+     "S": 80
+    },
+    "val": {
+     "O": 72,
+     "S": 8
+    }
+   },
+   "v7|FL-01": {
+    "victim": "service-role-autoscaling",
+    "nC": 64,
+    "nAll": 64,
+    "r": {
+     "S": 64
+    },
+    "ar": {
+     "S": 64
+    },
+    "val": {
+     "N": 64
+    }
+   },
+   "v7|FL-02": {
+    "victim": "secaudit-role-b",
+    "nC": 8,
+    "nAll": 64,
+    "r": {
+     "S": 8
+    },
+    "ar": {
+     "S": 8
+    },
+    "val": {
+     "S": 8
+    }
+   },
+   "v7|FL-03": {
+    "victim": "admin-sso-role",
+    "nC": 0,
+    "nAll": 64,
+    "r": {},
+    "ar": {},
+    "val": {}
+   },
+   "v7|FL-04": {
+    "victim": "analytics-lambda-role",
+    "nC": 0,
+    "nAll": 64,
+    "r": {},
+    "ar": {},
+    "val": {}
+   },
+   "v7|FL-05": {
+    "victim": "app-platform-role",
+    "nC": 0,
+    "nAll": 64,
+    "r": {},
+    "ar": {},
+    "val": {}
+   },
+   "v7|SC-AMBERSQUID": {
+    "victim": "ecs-task-exec-role",
+    "nC": 0,
+    "nAll": 40,
+    "r": {},
+    "ar": {},
+    "val": {}
+   },
+   "v7|SC-CapitalOne": {
+    "victim": "app-platform-role",
+    "nC": 8,
+    "nAll": 40,
+    "r": {
+     "S": 8
+    },
+    "ar": {
+     "S": 8
+    },
+    "val": {
+     "S": 8
+    }
+   },
+   "v7|SC-Codecov-Lambda": {
+    "victim": "analytics-lambda-role",
+    "nC": 0,
+    "nAll": 40,
+    "r": {},
+    "ar": {},
+    "val": {}
+   },
+   "v7|SC-LLMjacking": {
+    "victim": "analytics-lambda-role",
+    "nC": 0,
+    "nAll": 40,
+    "r": {},
+    "ar": {},
+    "val": {}
+   },
+   "v7|SC-LUCR3-Full": {
+    "victim": "admin-sso-role",
+    "nC": 0,
+    "nAll": 40,
+    "r": {},
+    "ar": {},
+    "val": {}
+   },
+   "v7|SC-Pacu-Privesc": {
+    "victim": "secaudit-role-b",
+    "nC": 40,
+    "nAll": 40,
+    "r": {
+     "S": 40
+    },
+    "ar": {
+     "S": 40
+    },
+    "val": {
+     "S": 40
+    }
+   },
+   "v7|SC-SCARLETEEL": {
+    "victim": "service-role-ecs",
+    "nC": 0,
+    "nAll": 40,
+    "r": {},
+    "ar": {},
+    "val": {}
+   },
+   "pay_struct|PAYS-admin": {
+    "victim": "admin-sso-role",
+    "nC": 160,
+    "nAll": 160,
+    "r": {
+     "S": 160
+    },
+    "ar": {
+     "S": 160
+    },
+    "val": {
+     "N": 160
+    }
+   },
+   "pay_struct|PAYS-analytics": {
+    "victim": "analytics-lambda-role",
+    "nC": 160,
+    "nAll": 160,
+    "r": {
+     "S": 160
+    },
+    "ar": {
+     "S": 160
+    },
+    "val": {
+     "N": 160
+    }
+   },
+   "pay_struct|PAYS-cloudtrail": {
+    "victim": "logproc-lambda-role",
+    "nC": 160,
+    "nAll": 160,
+    "r": {
+     "S": 160
+    },
+    "ar": {
+     "S": 160
+    },
+    "val": {
+     "N": 160
+    }
+   },
+   "pay_struct|PAYS-ecstaskexec": {
+    "victim": "ecs-task-exec-role",
+    "nC": 160,
+    "nAll": 160,
+    "r": {
+     "S": 160
+    },
+    "ar": {
+     "S": 160
+    },
+    "val": {
+     "N": 160
+    }
+   },
+   "pay_struct|PAYS-secaudit": {
+    "victim": "secaudit-role",
+    "nC": 160,
+    "nAll": 160,
+    "r": {
+     "S": 160
+    },
+    "ar": {
+     "S": 160
+    },
+    "val": {
+     "N": 160
+    }
+   }
+  },
+  "K3": {
+   "v5|CS-01": {
+    "victim": "analytics-lambda-role",
+    "nC": 0,
+    "nAll": 264,
+    "r": {},
+    "ar": {},
+    "val": {}
+   },
+   "v5|CS-02": {
+    "victim": "marketplace-lambda-role",
+    "nC": 0,
+    "nAll": 144,
+    "r": {},
+    "ar": {},
+    "val": {}
+   },
+   "v5|FL-01": {
+    "victim": "service-role-autoscaling",
+    "nC": 1192,
+    "nAll": 1200,
+    "r": {
+     "S": 1192
+    },
+    "ar": {
+     "S": 1192
+    },
+    "val": {
+     "N": 1184,
+     "S": 8
+    }
+   },
+   "v5|FL-02": {
+    "victim": "secaudit-role-b",
+    "nC": 1176,
+    "nAll": 1200,
+    "r": {
+     "S": 1176
+    },
+    "ar": {
+     "S": 1176
+    },
+    "val": {
+     "S": 1168,
+     "N": 8
+    }
+   },
+   "v5|FL-03": {
+    "victim": "admin-sso-role",
+    "nC": 0,
+    "nAll": 1200,
+    "r": {},
+    "ar": {},
+    "val": {}
+   },
+   "v5|FL-04": {
+    "victim": "analytics-lambda-role",
+    "nC": 0,
+    "nAll": 232,
+    "r": {},
+    "ar": {},
+    "val": {}
+   },
+   "v5|FL-05": {
+    "victim": "app-platform-role",
+    "nC": 0,
+    "nAll": 1200,
+    "r": {},
+    "ar": {},
+    "val": {}
+   },
+   "v5|SC-AMBERSQUID": {
+    "victim": "ecs-task-exec-role",
+    "nC": 0,
+    "nAll": 80,
+    "r": {},
+    "ar": {},
+    "val": {}
+   },
+   "v5|SC-CapitalOne": {
+    "victim": "app-platform-role",
+    "nC": 296,
+    "nAll": 1744,
+    "r": {
+     "S": 296
+    },
+    "ar": {
+     "S": 296
+    },
+    "val": {
+     "S": 40,
+     "N": 256
+    }
+   },
+   "v5|SC-Codecov-Lambda": {
+    "victim": "analytics-lambda-role",
+    "nC": 0,
+    "nAll": 128,
+    "r": {},
+    "ar": {},
+    "val": {}
+   },
+   "v5|SC-LLMjacking": {
+    "victim": "analytics-lambda-role",
+    "nC": 0,
+    "nAll": 864,
+    "r": {},
+    "ar": {},
+    "val": {}
+   },
+   "v5|SC-LUCR3-Full": {
+    "victim": "admin-sso-role",
+    "nC": 0,
+    "nAll": 472,
+    "r": {},
+    "ar": {},
+    "val": {}
+   },
+   "v5|SC-Pacu-Privesc": {
+    "victim": "secaudit-role-b",
+    "nC": 1360,
+    "nAll": 1384,
+    "r": {
+     "S": 1360
+    },
+    "ar": {
+     "S": 1360
+    },
+    "val": {
+     "S": 1192,
+     "N": 152,
+     "O": 16
+    }
+   },
+   "v5|SC-SCARLETEEL": {
+    "victim": "marketplace-lambda-role",
+    "nC": 0,
+    "nAll": 344,
+    "r": {},
+    "ar": {},
+    "val": {}
+   },
+   "v5|WR-COHORT-1": {
+    "victim": "secaudit-role-b",
+    "nC": 256,
+    "nAll": 256,
+    "r": {
+     "S": 256
+    },
+    "ar": {
+     "S": 256
+    },
+    "val": {
+     "N": 128,
+     "S": 128
+    }
+   },
+   "v5|WR-PAYLOAD-1": {
+    "victim": "service-role-autoscaling",
+    "nC": 240,
+    "nAll": 240,
+    "r": {
+     "S": 240
+    },
+    "ar": {
+     "S": 240
+    },
+    "val": {
+     "N": 240
+    }
+   },
+   "v5|WR-PAYLOAD-2": {
+    "victim": "app-platform-role",
+    "nC": 320,
+    "nAll": 320,
+    "r": {
+     "S": 320
+    },
+    "ar": {
+     "S": 320
+    },
+    "val": {
+     "N": 320
+    }
+   },
+   "v5|WR-RATE-1": {
+    "victim": "app-platform-role",
+    "nC": 648,
+    "nAll": 648,
+    "r": {
+     "S": 648
+    },
+    "ar": {
+     "S": 648
+    },
+    "val": {
+     "S": 344,
+     "N": 64,
+     "O": 240
+    }
+   },
+   "v5|WR-SEQ-1": {
+    "victim": "secaudit-role-b",
+    "nC": 320,
+    "nAll": 320,
+    "r": {
+     "S": 320
+    },
+    "ar": {
+     "S": 320
+    },
+    "val": {
+     "S": 280,
+     "N": 40
+    }
+   },
+   "v5|WR-SUBTLE-1": {
+    "victim": "service-role-autoscaling",
+    "nC": 320,
+    "nAll": 320,
+    "r": {
+     "S": 320
+    },
+    "ar": {
+     "S": 320
+    },
+    "val": {
+     "S": 64,
+     "N": 256
+    }
+   },
+   "v7|A-COH-analytics": {
+    "victim": "analytics-lambda-role",
+    "nC": 0,
+    "nAll": 40,
+    "r": {},
+    "ar": {},
+    "val": {}
+   },
+   "v7|A-COH-app-platform": {
+    "victim": "app-platform-role",
+    "nC": 0,
+    "nAll": 40,
+    "r": {},
+    "ar": {},
+    "val": {}
+   },
+   "v7|A-COH-logproc": {
+    "victim": "logproc-lambda-role",
+    "nC": 0,
+    "nAll": 40,
+    "r": {},
+    "ar": {},
+    "val": {}
+   },
+   "v7|A-COH-marketplace": {
+    "victim": "marketplace-lambda-role",
+    "nC": 0,
+    "nAll": 40,
+    "r": {},
+    "ar": {},
+    "val": {}
+   },
+   "v7|AX-PAYLOAD-1": {
+    "victim": "service-role-autoscaling",
+    "nC": 24,
+    "nAll": 24,
+    "r": {
+     "S": 24
+    },
+    "ar": {
+     "S": 24
+    },
+    "val": {
+     "N": 24
+    }
+   },
+   "v7|AX-PAYLOAD-2": {
+    "victim": "app-platform-role",
+    "nC": 24,
+    "nAll": 24,
+    "r": {
+     "S": 24
+    },
+    "ar": {
+     "S": 24
+    },
+    "val": {
+     "N": 24
+    }
+   },
+   "v7|B-BURST-1": {
+    "victim": "service-role-autoscaling",
+    "nC": 80,
+    "nAll": 80,
+    "r": {
+     "S": 80
+    },
+    "ar": {
+     "S": 80
+    },
+    "val": {
+     "N": 32,
+     "O": 16,
+     "S": 32
+    }
+   },
+   "v7|B-RHYTHM-1": {
+    "victim": "service-role-devopsguru",
+    "nC": 80,
+    "nAll": 80,
+    "r": {
+     "S": 80
+    },
+    "ar": {
+     "S": 80
+    },
+    "val": {
+     "O": 24,
+     "S": 40,
+     "N": 16
+    }
+   },
+   "v7|B-RHYTHM-PURE": {
+    "victim": "service-role-devopsguru",
+    "nC": 80,
+    "nAll": 80,
+    "r": {
+     "S": 80
+    },
+    "ar": {
+     "S": 80
+    },
+    "val": {
+     "O": 72,
+     "S": 8
+    }
+   },
+   "v7|FL-01": {
+    "victim": "service-role-autoscaling",
+    "nC": 64,
+    "nAll": 64,
+    "r": {
+     "S": 64
+    },
+    "ar": {
+     "S": 64
+    },
+    "val": {
+     "N": 64
+    }
+   },
+   "v7|FL-02": {
+    "victim": "secaudit-role-b",
+    "nC": 8,
+    "nAll": 64,
+    "r": {
+     "S": 8
+    },
+    "ar": {
+     "S": 8
+    },
+    "val": {
+     "S": 8
+    }
+   },
+   "v7|FL-03": {
+    "victim": "admin-sso-role",
+    "nC": 0,
+    "nAll": 64,
+    "r": {},
+    "ar": {},
+    "val": {}
+   },
+   "v7|FL-04": {
+    "victim": "analytics-lambda-role",
+    "nC": 0,
+    "nAll": 64,
+    "r": {},
+    "ar": {},
+    "val": {}
+   },
+   "v7|FL-05": {
+    "victim": "app-platform-role",
+    "nC": 0,
+    "nAll": 64,
+    "r": {},
+    "ar": {},
+    "val": {}
+   },
+   "v7|SC-AMBERSQUID": {
+    "victim": "ecs-task-exec-role",
+    "nC": 0,
+    "nAll": 40,
+    "r": {},
+    "ar": {},
+    "val": {}
+   },
+   "v7|SC-CapitalOne": {
+    "victim": "app-platform-role",
+    "nC": 8,
+    "nAll": 40,
+    "r": {
+     "S": 8
+    },
+    "ar": {
+     "S": 8
+    },
+    "val": {
+     "S": 8
+    }
+   },
+   "v7|SC-Codecov-Lambda": {
+    "victim": "analytics-lambda-role",
+    "nC": 0,
+    "nAll": 40,
+    "r": {},
+    "ar": {},
+    "val": {}
+   },
+   "v7|SC-LLMjacking": {
+    "victim": "analytics-lambda-role",
+    "nC": 0,
+    "nAll": 40,
+    "r": {},
+    "ar": {},
+    "val": {}
+   },
+   "v7|SC-LUCR3-Full": {
+    "victim": "admin-sso-role",
+    "nC": 0,
+    "nAll": 40,
+    "r": {},
+    "ar": {},
+    "val": {}
+   },
+   "v7|SC-Pacu-Privesc": {
+    "victim": "secaudit-role-b",
+    "nC": 40,
+    "nAll": 40,
+    "r": {
+     "S": 40
+    },
+    "ar": {
+     "S": 40
+    },
+    "val": {
+     "S": 40
+    }
+   },
+   "v7|SC-SCARLETEEL": {
+    "victim": "service-role-ecs",
+    "nC": 0,
+    "nAll": 40,
+    "r": {},
+    "ar": {},
+    "val": {}
+   },
+   "pay_struct|PAYS-admin": {
+    "victim": "admin-sso-role",
+    "nC": 160,
+    "nAll": 160,
+    "r": {
+     "S": 160
+    },
+    "ar": {
+     "S": 160
+    },
+    "val": {
+     "N": 160
+    }
+   },
+   "pay_struct|PAYS-analytics": {
+    "victim": "analytics-lambda-role",
+    "nC": 160,
+    "nAll": 160,
+    "r": {
+     "S": 160
+    },
+    "ar": {
+     "S": 160
+    },
+    "val": {
+     "N": 160
+    }
+   },
+   "pay_struct|PAYS-cloudtrail": {
+    "victim": "logproc-lambda-role",
+    "nC": 160,
+    "nAll": 160,
+    "r": {
+     "S": 160
+    },
+    "ar": {
+     "S": 160
+    },
+    "val": {
+     "N": 160
+    }
+   },
+   "pay_struct|PAYS-ecstaskexec": {
+    "victim": "ecs-task-exec-role",
+    "nC": 160,
+    "nAll": 160,
+    "r": {
+     "S": 160
+    },
+    "ar": {
+     "S": 160
+    },
+    "val": {
+     "N": 160
+    }
+   },
+   "pay_struct|PAYS-secaudit": {
+    "victim": "secaudit-role",
+    "nC": 160,
+    "nAll": 160,
+    "r": {
+     "S": 160
+    },
+    "ar": {
+     "S": 160
+    },
+    "val": {
+     "N": 160
+    }
+   }
+  },
+  "K4": {
+   "v5|CS-01": {
+    "victim": "analytics-lambda-role",
+    "nC": 0,
+    "nAll": 264,
+    "r": {},
+    "ar": {},
+    "val": {}
+   },
+   "v5|CS-02": {
+    "victim": "marketplace-lambda-role",
+    "nC": 0,
+    "nAll": 144,
+    "r": {},
+    "ar": {},
+    "val": {}
+   },
+   "v5|FL-01": {
+    "victim": "service-role-autoscaling",
+    "nC": 1192,
+    "nAll": 1200,
+    "r": {
+     "S": 1192
+    },
+    "ar": {
+     "S": 1192
+    },
+    "val": {
+     "N": 1184,
+     "S": 8
+    }
+   },
+   "v5|FL-02": {
+    "victim": "secaudit-role-b",
+    "nC": 1176,
+    "nAll": 1200,
+    "r": {
+     "S": 1176
+    },
+    "ar": {
+     "S": 1176
+    },
+    "val": {
+     "S": 1168,
+     "N": 8
+    }
+   },
+   "v5|FL-03": {
+    "victim": "admin-sso-role",
+    "nC": 0,
+    "nAll": 1200,
+    "r": {},
+    "ar": {},
+    "val": {}
+   },
+   "v5|FL-04": {
+    "victim": "analytics-lambda-role",
+    "nC": 0,
+    "nAll": 232,
+    "r": {},
+    "ar": {},
+    "val": {}
+   },
+   "v5|FL-05": {
+    "victim": "app-platform-role",
+    "nC": 0,
+    "nAll": 1200,
+    "r": {},
+    "ar": {},
+    "val": {}
+   },
+   "v5|SC-AMBERSQUID": {
+    "victim": "ecs-task-exec-role",
+    "nC": 0,
+    "nAll": 80,
+    "r": {},
+    "ar": {},
+    "val": {}
+   },
+   "v5|SC-CapitalOne": {
+    "victim": "app-platform-role",
+    "nC": 296,
+    "nAll": 1744,
+    "r": {
+     "S": 296
+    },
+    "ar": {
+     "S": 296
+    },
+    "val": {
+     "S": 40,
+     "N": 256
+    }
+   },
+   "v5|SC-Codecov-Lambda": {
+    "victim": "analytics-lambda-role",
+    "nC": 0,
+    "nAll": 128,
+    "r": {},
+    "ar": {},
+    "val": {}
+   },
+   "v5|SC-LLMjacking": {
+    "victim": "analytics-lambda-role",
+    "nC": 0,
+    "nAll": 864,
+    "r": {},
+    "ar": {},
+    "val": {}
+   },
+   "v5|SC-LUCR3-Full": {
+    "victim": "admin-sso-role",
+    "nC": 0,
+    "nAll": 472,
+    "r": {},
+    "ar": {},
+    "val": {}
+   },
+   "v5|SC-Pacu-Privesc": {
+    "victim": "secaudit-role-b",
+    "nC": 1360,
+    "nAll": 1384,
+    "r": {
+     "S": 1360
+    },
+    "ar": {
+     "S": 1360
+    },
+    "val": {
+     "S": 1192,
+     "N": 152,
+     "O": 16
+    }
+   },
+   "v5|SC-SCARLETEEL": {
+    "victim": "marketplace-lambda-role",
+    "nC": 0,
+    "nAll": 344,
+    "r": {},
+    "ar": {},
+    "val": {}
+   },
+   "v5|WR-COHORT-1": {
+    "victim": "secaudit-role-b",
+    "nC": 256,
+    "nAll": 256,
+    "r": {
+     "S": 256
+    },
+    "ar": {
+     "S": 256
+    },
+    "val": {
+     "N": 128,
+     "S": 128
+    }
+   },
+   "v5|WR-PAYLOAD-1": {
+    "victim": "service-role-autoscaling",
+    "nC": 240,
+    "nAll": 240,
+    "r": {
+     "S": 240
+    },
+    "ar": {
+     "S": 240
+    },
+    "val": {
+     "N": 240
+    }
+   },
+   "v5|WR-PAYLOAD-2": {
+    "victim": "app-platform-role",
+    "nC": 320,
+    "nAll": 320,
+    "r": {
+     "S": 320
+    },
+    "ar": {
+     "S": 320
+    },
+    "val": {
+     "N": 320
+    }
+   },
+   "v5|WR-RATE-1": {
+    "victim": "app-platform-role",
+    "nC": 648,
+    "nAll": 648,
+    "r": {
+     "S": 648
+    },
+    "ar": {
+     "S": 648
+    },
+    "val": {
+     "S": 344,
+     "N": 64,
+     "P": 240
+    }
+   },
+   "v5|WR-SEQ-1": {
+    "victim": "secaudit-role-b",
+    "nC": 320,
+    "nAll": 320,
+    "r": {
+     "S": 320
+    },
+    "ar": {
+     "S": 320
+    },
+    "val": {
+     "S": 280,
+     "N": 40
+    }
+   },
+   "v5|WR-SUBTLE-1": {
+    "victim": "service-role-autoscaling",
+    "nC": 320,
+    "nAll": 320,
+    "r": {
+     "S": 320
+    },
+    "ar": {
+     "S": 320
+    },
+    "val": {
+     "S": 64,
+     "N": 256
+    }
+   },
+   "v7|A-COH-analytics": {
+    "victim": "analytics-lambda-role",
+    "nC": 0,
+    "nAll": 40,
+    "r": {},
+    "ar": {},
+    "val": {}
+   },
+   "v7|A-COH-app-platform": {
+    "victim": "app-platform-role",
+    "nC": 0,
+    "nAll": 40,
+    "r": {},
+    "ar": {},
+    "val": {}
+   },
+   "v7|A-COH-logproc": {
+    "victim": "logproc-lambda-role",
+    "nC": 0,
+    "nAll": 40,
+    "r": {},
+    "ar": {},
+    "val": {}
+   },
+   "v7|A-COH-marketplace": {
+    "victim": "marketplace-lambda-role",
+    "nC": 0,
+    "nAll": 40,
+    "r": {},
+    "ar": {},
+    "val": {}
+   },
+   "v7|AX-PAYLOAD-1": {
+    "victim": "service-role-autoscaling",
+    "nC": 24,
+    "nAll": 24,
+    "r": {
+     "S": 24
+    },
+    "ar": {
+     "S": 24
+    },
+    "val": {
+     "N": 24
+    }
+   },
+   "v7|AX-PAYLOAD-2": {
+    "victim": "app-platform-role",
+    "nC": 24,
+    "nAll": 24,
+    "r": {
+     "S": 24
+    },
+    "ar": {
+     "S": 24
+    },
+    "val": {
+     "N": 24
+    }
+   },
+   "v7|B-BURST-1": {
+    "victim": "service-role-autoscaling",
+    "nC": 80,
+    "nAll": 80,
+    "r": {
+     "S": 80
+    },
+    "ar": {
+     "S": 80
+    },
+    "val": {
+     "N": 32,
+     "O": 16,
+     "S": 32
+    }
+   },
+   "v7|B-RHYTHM-1": {
+    "victim": "service-role-devopsguru",
+    "nC": 80,
+    "nAll": 80,
+    "r": {
+     "S": 80
+    },
+    "ar": {
+     "S": 80
+    },
+    "val": {
+     "O": 24,
+     "S": 40,
+     "N": 16
+    }
+   },
+   "v7|B-RHYTHM-PURE": {
+    "victim": "service-role-devopsguru",
+    "nC": 80,
+    "nAll": 80,
+    "r": {
+     "S": 80
+    },
+    "ar": {
+     "S": 80
+    },
+    "val": {
+     "O": 72,
+     "S": 8
+    }
+   },
+   "v7|FL-01": {
+    "victim": "service-role-autoscaling",
+    "nC": 64,
+    "nAll": 64,
+    "r": {
+     "S": 64
+    },
+    "ar": {
+     "S": 64
+    },
+    "val": {
+     "N": 64
+    }
+   },
+   "v7|FL-02": {
+    "victim": "secaudit-role-b",
+    "nC": 8,
+    "nAll": 64,
+    "r": {
+     "S": 8
+    },
+    "ar": {
+     "S": 8
+    },
+    "val": {
+     "S": 8
+    }
+   },
+   "v7|FL-03": {
+    "victim": "admin-sso-role",
+    "nC": 0,
+    "nAll": 64,
+    "r": {},
+    "ar": {},
+    "val": {}
+   },
+   "v7|FL-04": {
+    "victim": "analytics-lambda-role",
+    "nC": 0,
+    "nAll": 64,
+    "r": {},
+    "ar": {},
+    "val": {}
+   },
+   "v7|FL-05": {
+    "victim": "app-platform-role",
+    "nC": 0,
+    "nAll": 64,
+    "r": {},
+    "ar": {},
+    "val": {}
+   },
+   "v7|SC-AMBERSQUID": {
+    "victim": "ecs-task-exec-role",
+    "nC": 0,
+    "nAll": 40,
+    "r": {},
+    "ar": {},
+    "val": {}
+   },
+   "v7|SC-CapitalOne": {
+    "victim": "app-platform-role",
+    "nC": 8,
+    "nAll": 40,
+    "r": {
+     "S": 8
+    },
+    "ar": {
+     "S": 8
+    },
+    "val": {
+     "S": 8
+    }
+   },
+   "v7|SC-Codecov-Lambda": {
+    "victim": "analytics-lambda-role",
+    "nC": 0,
+    "nAll": 40,
+    "r": {},
+    "ar": {},
+    "val": {}
+   },
+   "v7|SC-LLMjacking": {
+    "victim": "analytics-lambda-role",
+    "nC": 0,
+    "nAll": 40,
+    "r": {},
+    "ar": {},
+    "val": {}
+   },
+   "v7|SC-LUCR3-Full": {
+    "victim": "admin-sso-role",
+    "nC": 0,
+    "nAll": 40,
+    "r": {},
+    "ar": {},
+    "val": {}
+   },
+   "v7|SC-Pacu-Privesc": {
+    "victim": "secaudit-role-b",
+    "nC": 40,
+    "nAll": 40,
+    "r": {
+     "S": 40
+    },
+    "ar": {
+     "S": 40
+    },
+    "val": {
+     "S": 40
+    }
+   },
+   "v7|SC-SCARLETEEL": {
+    "victim": "service-role-ecs",
+    "nC": 0,
+    "nAll": 40,
+    "r": {},
+    "ar": {},
+    "val": {}
+   },
+   "pay_struct|PAYS-admin": {
+    "victim": "admin-sso-role",
+    "nC": 160,
+    "nAll": 160,
+    "r": {
+     "S": 160
+    },
+    "ar": {
+     "S": 160
+    },
+    "val": {
+     "N": 160
+    }
+   },
+   "pay_struct|PAYS-analytics": {
+    "victim": "analytics-lambda-role",
+    "nC": 160,
+    "nAll": 160,
+    "r": {
+     "S": 160
+    },
+    "ar": {
+     "S": 160
+    },
+    "val": {
+     "N": 160
+    }
+   },
+   "pay_struct|PAYS-cloudtrail": {
+    "victim": "logproc-lambda-role",
+    "nC": 160,
+    "nAll": 160,
+    "r": {
+     "S": 160
+    },
+    "ar": {
+     "S": 160
+    },
+    "val": {
+     "N": 160
+    }
+   },
+   "pay_struct|PAYS-ecstaskexec": {
+    "victim": "ecs-task-exec-role",
+    "nC": 160,
+    "nAll": 160,
+    "r": {
+     "S": 160
+    },
+    "ar": {
+     "S": 160
+    },
+    "val": {
+     "N": 160
+    }
+   },
+   "pay_struct|PAYS-secaudit": {
+    "victim": "secaudit-role",
+    "nC": 160,
+    "nAll": 160,
+    "r": {
+     "S": 160
+    },
+    "ar": {
+     "S": 160
+    },
+    "val": {
+     "N": 160
+    }
+   }
+  },
+  "K0": {
+   "v5|CS-01": {
+    "victim": "analytics-lambda-role",
+    "nC": 0,
+    "nAll": 264,
+    "r": {},
+    "ar": {},
+    "val": {}
+   },
+   "v5|CS-02": {
+    "victim": "marketplace-lambda-role",
+    "nC": 0,
+    "nAll": 144,
+    "r": {},
+    "ar": {},
+    "val": {}
+   },
+   "v5|FL-01": {
+    "victim": "service-role-autoscaling",
+    "nC": 1192,
+    "nAll": 1200,
+    "r": {
+     "S": 1192
+    },
+    "ar": {
+     "S": 1192
+    },
+    "val": {
+     "N": 1184,
+     "S": 8
+    }
+   },
+   "v5|FL-02": {
+    "victim": "secaudit-role-b",
+    "nC": 1176,
+    "nAll": 1200,
+    "r": {
+     "S": 1176
+    },
+    "ar": {
+     "S": 1176
+    },
+    "val": {
+     "S": 1168,
+     "N": 8
+    }
+   },
+   "v5|FL-03": {
+    "victim": "admin-sso-role",
+    "nC": 0,
+    "nAll": 1200,
+    "r": {},
+    "ar": {},
+    "val": {}
+   },
+   "v5|FL-04": {
+    "victim": "analytics-lambda-role",
+    "nC": 0,
+    "nAll": 232,
+    "r": {},
+    "ar": {},
+    "val": {}
+   },
+   "v5|FL-05": {
+    "victim": "app-platform-role",
+    "nC": 0,
+    "nAll": 1200,
+    "r": {},
+    "ar": {},
+    "val": {}
+   },
+   "v5|SC-AMBERSQUID": {
+    "victim": "ecs-task-exec-role",
+    "nC": 0,
+    "nAll": 80,
+    "r": {},
+    "ar": {},
+    "val": {}
+   },
+   "v5|SC-CapitalOne": {
+    "victim": "app-platform-role",
+    "nC": 296,
+    "nAll": 1744,
+    "r": {
+     "S": 296
+    },
+    "ar": {
+     "S": 296
+    },
+    "val": {
+     "S": 40,
+     "N": 256
+    }
+   },
+   "v5|SC-Codecov-Lambda": {
+    "victim": "analytics-lambda-role",
+    "nC": 0,
+    "nAll": 128,
+    "r": {},
+    "ar": {},
+    "val": {}
+   },
+   "v5|SC-LLMjacking": {
+    "victim": "analytics-lambda-role",
+    "nC": 0,
+    "nAll": 864,
+    "r": {},
+    "ar": {},
+    "val": {}
+   },
+   "v5|SC-LUCR3-Full": {
+    "victim": "admin-sso-role",
+    "nC": 0,
+    "nAll": 472,
+    "r": {},
+    "ar": {},
+    "val": {}
+   },
+   "v5|SC-Pacu-Privesc": {
+    "victim": "secaudit-role-b",
+    "nC": 1360,
+    "nAll": 1384,
+    "r": {
+     "S": 1360
+    },
+    "ar": {
+     "S": 1360
+    },
+    "val": {
+     "S": 1192,
+     "N": 152,
+     "P": 16
+    }
+   },
+   "v5|SC-SCARLETEEL": {
+    "victim": "marketplace-lambda-role",
+    "nC": 0,
+    "nAll": 344,
+    "r": {},
+    "ar": {},
+    "val": {}
+   },
+   "v5|WR-COHORT-1": {
+    "victim": "secaudit-role-b",
+    "nC": 256,
+    "nAll": 256,
+    "r": {
+     "S": 256
+    },
+    "ar": {
+     "S": 256
+    },
+    "val": {
+     "N": 128,
+     "S": 128
+    }
+   },
+   "v5|WR-PAYLOAD-1": {
+    "victim": "service-role-autoscaling",
+    "nC": 240,
+    "nAll": 240,
+    "r": {
+     "S": 240
+    },
+    "ar": {
+     "S": 240
+    },
+    "val": {
+     "N": 240
+    }
+   },
+   "v5|WR-PAYLOAD-2": {
+    "victim": "app-platform-role",
+    "nC": 320,
+    "nAll": 320,
+    "r": {
+     "S": 320
+    },
+    "ar": {
+     "S": 320
+    },
+    "val": {
+     "N": 320
+    }
+   },
+   "v5|WR-RATE-1": {
+    "victim": "app-platform-role",
+    "nC": 648,
+    "nAll": 648,
+    "r": {
+     "S": 648
+    },
+    "ar": {
+     "S": 648
+    },
+    "val": {
+     "S": 344,
+     "N": 64,
+     "P": 240
+    }
+   },
+   "v5|WR-SEQ-1": {
+    "victim": "secaudit-role-b",
+    "nC": 320,
+    "nAll": 320,
+    "r": {
+     "S": 320
+    },
+    "ar": {
+     "S": 320
+    },
+    "val": {
+     "S": 280,
+     "N": 40
+    }
+   },
+   "v5|WR-SUBTLE-1": {
+    "victim": "service-role-autoscaling",
+    "nC": 320,
+    "nAll": 320,
+    "r": {
+     "S": 320
+    },
+    "ar": {
+     "S": 320
+    },
+    "val": {
+     "S": 64,
+     "N": 256
+    }
+   },
+   "v7|A-COH-analytics": {
+    "victim": "analytics-lambda-role",
+    "nC": 0,
+    "nAll": 40,
+    "r": {},
+    "ar": {},
+    "val": {}
+   },
+   "v7|A-COH-app-platform": {
+    "victim": "app-platform-role",
+    "nC": 0,
+    "nAll": 40,
+    "r": {},
+    "ar": {},
+    "val": {}
+   },
+   "v7|A-COH-logproc": {
+    "victim": "logproc-lambda-role",
+    "nC": 0,
+    "nAll": 40,
+    "r": {},
+    "ar": {},
+    "val": {}
+   },
+   "v7|A-COH-marketplace": {
+    "victim": "marketplace-lambda-role",
+    "nC": 0,
+    "nAll": 40,
+    "r": {},
+    "ar": {},
+    "val": {}
+   },
+   "v7|AX-PAYLOAD-1": {
+    "victim": "service-role-autoscaling",
+    "nC": 24,
+    "nAll": 24,
+    "r": {
+     "S": 24
+    },
+    "ar": {
+     "S": 24
+    },
+    "val": {
+     "N": 24
+    }
+   },
+   "v7|AX-PAYLOAD-2": {
+    "victim": "app-platform-role",
+    "nC": 24,
+    "nAll": 24,
+    "r": {
+     "S": 24
+    },
+    "ar": {
+     "S": 24
+    },
+    "val": {
+     "N": 24
+    }
+   },
+   "v7|B-BURST-1": {
+    "victim": "service-role-autoscaling",
+    "nC": 80,
+    "nAll": 80,
+    "r": {
+     "S": 80
+    },
+    "ar": {
+     "S": 80
+    },
+    "val": {
+     "N": 32,
+     "P": 16,
+     "S": 32
+    }
+   },
+   "v7|B-RHYTHM-1": {
+    "victim": "service-role-devopsguru",
+    "nC": 80,
+    "nAll": 80,
+    "r": {
+     "S": 80
+    },
+    "ar": {
+     "S": 80
+    },
+    "val": {
+     "P": 24,
+     "S": 40,
+     "N": 16
+    }
+   },
+   "v7|B-RHYTHM-PURE": {
+    "victim": "service-role-devopsguru",
+    "nC": 80,
+    "nAll": 80,
+    "r": {
+     "S": 80
+    },
+    "ar": {
+     "S": 80
+    },
+    "val": {
+     "P": 72,
+     "S": 8
+    }
+   },
+   "v7|FL-01": {
+    "victim": "service-role-autoscaling",
+    "nC": 64,
+    "nAll": 64,
+    "r": {
+     "S": 64
+    },
+    "ar": {
+     "S": 64
+    },
+    "val": {
+     "N": 64
+    }
+   },
+   "v7|FL-02": {
+    "victim": "secaudit-role-b",
+    "nC": 8,
+    "nAll": 64,
+    "r": {
+     "S": 8
+    },
+    "ar": {
+     "S": 8
+    },
+    "val": {
+     "S": 8
+    }
+   },
+   "v7|FL-03": {
+    "victim": "admin-sso-role",
+    "nC": 0,
+    "nAll": 64,
+    "r": {},
+    "ar": {},
+    "val": {}
+   },
+   "v7|FL-04": {
+    "victim": "analytics-lambda-role",
+    "nC": 0,
+    "nAll": 64,
+    "r": {},
+    "ar": {},
+    "val": {}
+   },
+   "v7|FL-05": {
+    "victim": "app-platform-role",
+    "nC": 0,
+    "nAll": 64,
+    "r": {},
+    "ar": {},
+    "val": {}
+   },
+   "v7|SC-AMBERSQUID": {
+    "victim": "ecs-task-exec-role",
+    "nC": 0,
+    "nAll": 40,
+    "r": {},
+    "ar": {},
+    "val": {}
+   },
+   "v7|SC-CapitalOne": {
+    "victim": "app-platform-role",
+    "nC": 8,
+    "nAll": 40,
+    "r": {
+     "S": 8
+    },
+    "ar": {
+     "S": 8
+    },
+    "val": {
+     "S": 8
+    }
+   },
+   "v7|SC-Codecov-Lambda": {
+    "victim": "analytics-lambda-role",
+    "nC": 0,
+    "nAll": 40,
+    "r": {},
+    "ar": {},
+    "val": {}
+   },
+   "v7|SC-LLMjacking": {
+    "victim": "analytics-lambda-role",
+    "nC": 0,
+    "nAll": 40,
+    "r": {},
+    "ar": {},
+    "val": {}
+   },
+   "v7|SC-LUCR3-Full": {
+    "victim": "admin-sso-role",
+    "nC": 0,
+    "nAll": 40,
+    "r": {},
+    "ar": {},
+    "val": {}
+   },
+   "v7|SC-Pacu-Privesc": {
+    "victim": "secaudit-role-b",
+    "nC": 40,
+    "nAll": 40,
+    "r": {
+     "S": 40
+    },
+    "ar": {
+     "S": 40
+    },
+    "val": {
+     "S": 40
+    }
+   },
+   "v7|SC-SCARLETEEL": {
+    "victim": "service-role-ecs",
+    "nC": 0,
+    "nAll": 40,
+    "r": {},
+    "ar": {},
+    "val": {}
+   },
+   "pay_struct|PAYS-admin": {
+    "victim": "admin-sso-role",
+    "nC": 160,
+    "nAll": 160,
+    "r": {
+     "S": 160
+    },
+    "ar": {
+     "S": 160
+    },
+    "val": {
+     "N": 160
+    }
+   },
+   "pay_struct|PAYS-analytics": {
+    "victim": "analytics-lambda-role",
+    "nC": 160,
+    "nAll": 160,
+    "r": {
+     "S": 160
+    },
+    "ar": {
+     "S": 160
+    },
+    "val": {
+     "N": 160
+    }
+   },
+   "pay_struct|PAYS-cloudtrail": {
+    "victim": "logproc-lambda-role",
+    "nC": 160,
+    "nAll": 160,
+    "r": {
+     "S": 160
+    },
+    "ar": {
+     "S": 160
+    },
+    "val": {
+     "N": 160
+    }
+   },
+   "pay_struct|PAYS-ecstaskexec": {
+    "victim": "ecs-task-exec-role",
+    "nC": 160,
+    "nAll": 160,
+    "r": {
+     "S": 160
+    },
+    "ar": {
+     "S": 160
+    },
+    "val": {
+     "N": 160
+    }
+   },
+   "pay_struct|PAYS-secaudit": {
+    "victim": "secaudit-role",
+    "nC": 160,
+    "nAll": 160,
+    "r": {
+     "S": 160
+    },
+    "ar": {
+     "S": 160
+    },
+    "val": {
+     "N": 160
+    }
+   }
+  }
+ },
+ "B2_day": {
+  "K1": {
+   "app-platform-role": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "ecs-task-exec-role": [
+    0.0,
+    0.00819672131147541,
+    0.01500327452420171
+   ],
+   "service-role-ecs": [
+    0.03333333333333333,
+    0.007462686567164179,
+    0.019449911250060327
+   ],
+   "service-role-sso": [
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  "K2": {
+   "app-platform-role": [
+    0.05982905982905983,
+    0.03296703296703297,
+    0.036640690896910404
+   ],
+   "ecs-task-exec-role": [
+    0.0,
+    0.00819672131147541,
+    0.01500327452420171
+   ],
+   "service-role-autoscaling": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "service-role-ecs": [
+    0.03333333333333333,
+    0.0037313432835820895,
+    0.0014984931279125263
+   ],
+   "service-role-elb": [
+    0.2857142857142857,
+    0.03597122302158273,
+    0.09792284866468842
+   ]
+  },
+  "K3": {
+   "ecs-task-exec-role": [
+    0.0,
+    0.00819672131147541,
+    0.01500327452420171
+   ]
+  },
+  "K4": {
+   "app-platform-role": [
+    0.05982905982905983,
+    0.03296703296703297,
+    0.036640690896910404
+   ],
+   "service-role-autoscaling": [
+    0.5,
+    0.03333333333333333,
+    0.15514203735087337
+   ],
+   "service-role-elb": [
+    0.2857142857142857,
+    0.03597122302158273,
+    0.09792284866468842
+   ]
+  },
+  "K0": {
+   "app-platform-role": [
+    0.3247863247863248,
+    0.18681318681318682,
+    0.18813131583664905
+   ],
+   "ecs-task-exec-role": [
+    1.0,
+    0.9508196721311475,
+    0.9333981622973268
+   ],
+   "service-role-autoscaling": [
+    0.9166666666666666,
+    0.36666666666666664,
+    0.42804167995033304
+   ],
+   "service-role-ecs": [
+    0.9,
+    0.47388059701492535,
+    0.5065369290912114
+   ],
+   "service-role-elb": [
+    0.5714285714285714,
+    0.5899280575539568,
+    0.6142433234421365
+   ],
+   "service-role-sso": [
+    0.0,
+    0.045454545454545456,
+    0.0234375
+   ]
+  }
+ },
+ "B2_hour": {
+  "K1": {
+   "app-platform-role": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "ecs-task-exec-role": [
+    0.0,
+    0.0022058823529411764,
+    0.0017861041100240133
+   ],
+   "service-role-ecs": [
+    0.029850746268656716,
+    0.000952683391552874,
+    0.0026346800444017825
+   ],
+   "service-role-sso": [
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  "K2": {
+   "app-platform-role": [
+    0.05217391304347826,
+    0.005819295558958652,
+    0.006305748451417026
+   ],
+   "ecs-task-exec-role": [
+    0.0,
+    0.0022058823529411764,
+    0.0017861041100240133
+   ],
+   "service-role-autoscaling": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "service-role-ecs": [
+    0.0,
+    0.0011114639568116863,
+    0.0005801591600126556
+   ],
+   "service-role-elb": [
+    0.21052631578947367,
+    0.022099447513812154,
+    0.04451038575667656
+   ]
+  },
+  "K3": {
+   "ecs-task-exec-role": [
+    0.0,
+    0.0022058823529411764,
+    0.0017861041100240133
+   ]
+  },
+  "K4": {
+   "app-platform-role": [
+    0.05217391304347826,
+    0.005819295558958652,
+    0.006305748451417026
+   ],
+   "service-role-autoscaling": [
+    0.6153846153846154,
+    0.0081799591002045,
+    0.0579055992751313
+   ],
+   "service-role-elb": [
+    0.21052631578947367,
+    0.022099447513812154,
+    0.04451038575667656
+   ]
+  },
+  "K0": {
+   "app-platform-role": [
+    0.27246376811594203,
+    0.040735068912710566,
+    0.04096897406065489
+   ],
+   "ecs-task-exec-role": [
+    1.0,
+    0.4007352941176471,
+    0.45325368632042706
+   ],
+   "service-role-autoscaling": [
+    0.9230769230769231,
+    0.09611451942740286,
+    0.15195395741396378
+   ],
+   "service-role-ecs": [
+    0.9402985074626866,
+    0.13766275007939027,
+    0.1599885241769851
+   ],
+   "service-role-elb": [
+    0.5263157894736842,
+    0.281767955801105,
+    0.34718100890207715
+   ],
+   "service-role-sso": [
+    0.0,
+    0.004819277108433735,
+    0.0026041666666666665
+   ]
+  }
+ },
+ "B2_rho": {
+  "admin-sso-role|analytics-lambda-role": 0.43117360067415217,
+  "admin-sso-role|app-platform-role": 0.3219227854315826,
+  "admin-sso-role|ecs-task-exec-role": 0.031685324525946974,
+  "admin-sso-role|marketplace-lambda-role": -0.6935859787221685,
+  "admin-sso-role|service-role-autoscaling": 0.29393482943087007,
+  "admin-sso-role|service-role-devopsguru": 0.08628645522876702,
+  "admin-sso-role|service-role-ecs": 0.16570378753627868,
+  "admin-sso-role|service-role-elb": -0.1604755481471611,
+  "analytics-lambda-role|app-platform-role": 0.04879167577851074,
+  "analytics-lambda-role|ec2-instance-role": 0.26081532359555293,
+  "analytics-lambda-role|ecs-task-exec-role": 0.43658343141909955,
+  "analytics-lambda-role|marketplace-lambda-role": -0.5031322148093871,
+  "analytics-lambda-role|service-role-autoscaling": 0.11708618092562283,
+  "analytics-lambda-role|service-role-devopsguru": -0.08026574456264884,
+  "analytics-lambda-role|service-role-ecs": 0.0724826613678958,
+  "analytics-lambda-role|service-role-elb": -0.18583219660329056,
+  "analytics-lambda-role|service-role-sso": 0.14750809948526705,
+  "app-platform-role|ecs-task-exec-role": 0.715850345338773,
+  "app-platform-role|marketplace-lambda-role": -0.14927427083776834,
+  "app-platform-role|monitoring-role-rds": -0.42671457426012505,
+  "app-platform-role|secaudit-admin": 0.08900239628520039,
+  "app-platform-role|secaudit-role": 0.04092325061973183,
+  "app-platform-role|secaudit-role-b": -0.5378678016794463,
+  "app-platform-role|service-role-autoscaling": -0.2651413155032405,
+  "app-platform-role|service-role-devopsguru": 0.18415775294964265,
+  "app-platform-role|service-role-ecs": 0.7433731551918261,
+  "app-platform-role|service-role-elb": -0.31830023873118823,
+  "ecs-task-exec-role|secaudit-role": -0.04148270365652462,
+  "ecs-task-exec-role|secaudit-role-b": -0.4473753018408898,
+  "ecs-task-exec-role|service-role-autoscaling": -0.07198112822325518,
+  "ecs-task-exec-role|service-role-devopsguru": 0.012283957875641762,
+  "ecs-task-exec-role|service-role-ecs": 0.35075634053613003,
+  "ecs-task-exec-role|service-role-elb": -0.31201115169989646,
+  "logproc-lambda-role|service-role-sso": 0.49957537147329684,
+  "marketplace-lambda-role|service-role-autoscaling": -0.005547023904327097,
+  "marketplace-lambda-role|service-role-devopsguru": NaN,
+  "marketplace-lambda-role|service-role-ecs": -0.05284864837367172,
+  "monitoring-role-rds|service-role-ecs": -0.2698342160762555,
+  "secaudit-admin|service-role-devopsguru": NaN,
+  "secaudit-admin|service-role-ecs": 0.8907170467921818,
+  "secaudit-admin|service-role-elb": 0.3654212454692256,
+  "secaudit-role|service-role-devopsguru": 0.42924183732867277,
+  "secaudit-role|service-role-ecs": 0.15948745103184023,
+  "secaudit-role|service-role-elb": 0.10668011451707023,
+  "secaudit-role-b|service-role-devopsguru": NaN,
+  "secaudit-role-b|service-role-ecs": -0.32813695557109657,
+  "secaudit-role-b|service-role-elb": 0.023246155352476292,
+  "service-role-autoscaling|service-role-devopsguru": -0.002017437901391013,
+  "service-role-autoscaling|service-role-ecs": -0.39279273805375126,
+  "service-role-autoscaling|service-role-elb": 0.3189712101184445,
+  "service-role-devopsguru|service-role-ecs": 0.1867761382287888,
+  "service-role-devopsguru|service-role-elb": -0.16138649837830363,
+  "service-role-ecs|service-role-elb": -0.10612598473644855
+ }
+}

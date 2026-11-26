@@ -1,0 +1,1853 @@
+{
+ "app-platform-role": {
+  "n": 5600604,
+  "res": {
+   "full|0.14285714285714285": {
+    "days": 251.01641203703704,
+    "incidents": 29,
+    "explained": 12,
+    "det_scen": 0.76,
+    "det_t1": 0.6495000000000001
+   },
+   "full|1.0": {
+    "days": 269.016412037037,
+    "incidents": 159,
+    "explained": 53,
+    "det_scen": 0.8227947672443086,
+    "det_t1": 0.7550000000000001
+   },
+   "act_only|0.14285714285714285": {
+    "days": 265.0103472222222,
+    "incidents": 11,
+    "explained": 0,
+    "det_scen": 0.49196674311926614,
+    "det_t1": 0.008500000000000002
+   },
+   "act_only|1.0": {
+    "days": 272.0590046296296,
+    "incidents": 17,
+    "explained": 4,
+    "det_scen": 0.5498451834862386,
+    "det_t1": 0.009500000000000003
+   },
+   "verbatim|0.14285714285714285": {
+    "days": 251.01641203703704,
+    "incidents": 248,
+    "explained": 100,
+    "det_scen": 0.8434059633027524,
+    "det_t1": 0.0915
+   },
+   "verbatim|1.0": {
+    "days": 269.016412037037,
+    "incidents": 380,
+    "explained": 123,
+    "det_scen": 0.8434059633027524,
+    "det_t1": 0.285
+   },
+   "freq|0.14285714285714285": {
+    "days": 251.01641203703704,
+    "incidents": 231,
+    "explained": 5,
+    "det_scen": 0.766563668025824,
+    "det_t1": 0.6050000000000001
+   },
+   "freq|1.0": {
+    "days": 269.016412037037,
+    "incidents": 800,
+    "explained": 27,
+    "det_scen": 0.9074419526560199,
+    "det_t1": 0.745
+   },
+   "merged|0.14285714285714285": {
+    "days": 265.0103472222222,
+    "incidents": 82,
+    "explained": 20,
+    "det_scen": 0.7599426605504588,
+    "det_t1": 0.5930000000000002
+   },
+   "merged|1.0": {
+    "days": 272.0590046296296,
+    "incidents": 324,
+    "explained": 66,
+    "det_scen": 0.8366549864084268,
+    "det_t1": 0.7710000000000001
+   },
+   "uniform|None": {
+    "days": 271.98936342592594,
+    "incidents": 1023,
+    "explained": 108,
+    "det_scen": 0.8883367312266395,
+    "det_t1": 0.9649999999999999
+   },
+   "excl|0.14285714285714285": {
+    "days": 251.01641203703704,
+    "incidents": 197,
+    "explained": 34,
+    "det_scen": 0.8608785677879716,
+    "det_t1": 0.8244999999999999
+   },
+   "excl|1.0": {
+    "days": 269.016412037037,
+    "incidents": 1159,
+    "explained": 117,
+    "det_scen": 0.9057750028315779,
+    "det_t1": 1.0
+   }
+  }
+ },
+ "service-role-ecs": {
+  "n": 2983664,
+  "res": {
+   "full|0.14285714285714285": {
+    "days": 265.0002083333333,
+    "incidents": 29,
+    "explained": 15,
+    "det_scen": 0.95,
+    "det_t1": 0.9885000000000002
+   },
+   "full|1.0": {
+    "days": 265.0002083333333,
+    "incidents": 208,
+    "explained": 17,
+    "det_scen": 1.0,
+    "det_t1": 1.0
+   },
+   "act_only|0.14285714285714285": {
+    "days": 265.0002083333333,
+    "incidents": 11,
+    "explained": 5,
+    "det_scen": 1.0,
+    "det_t1": 0.10500000000000001
+   },
+   "act_only|1.0": {
+    "days": 265.0002083333333,
+    "incidents": 11,
+    "explained": 5,
+    "det_scen": 1.0,
+    "det_t1": 0.10500000000000001
+   },
+   "verbatim|0.14285714285714285": {
+    "days": 265.0002083333333,
+    "incidents": 645,
+    "explained": 14,
+    "det_scen": 1.0,
+    "det_t1": 0.9885000000000002
+   },
+   "verbatim|1.0": {
+    "days": 265.0002083333333,
+    "incidents": 987,
+    "explained": 10,
+    "det_scen": 1.0,
+    "det_t1": 0.9984999999999999
+   },
+   "freq|0.14285714285714285": {
+    "days": 265.0002083333333,
+    "incidents": 49,
+    "explained": 15,
+    "det_scen": 0.9,
+    "det_t1": 0.27199999999999996
+   },
+   "freq|1.0": {
+    "days": 265.0002083333333,
+    "incidents": 151,
+    "explained": 17,
+    "det_scen": 1.0,
+    "det_t1": 0.9559999999999998
+   },
+   "merged|0.14285714285714285": {
+    "days": 265.0002083333333,
+    "incidents": 84,
+    "explained": 15,
+    "det_scen": 1.0,
+    "det_t1": 0.9604999999999999
+   },
+   "merged|1.0": {
+    "days": 265.0002083333333,
+    "incidents": 580,
+    "explained": 16,
+    "det_scen": 1.0,
+    "det_t1": 1.0
+   },
+   "uniform|None": {
+    "days": 260.7853935185185,
+    "incidents": 832,
+    "explained": 15,
+    "det_scen": 1.0,
+    "det_t1": 1.0
+   },
+   "excl|0.14285714285714285": {
+    "days": 265.0002083333333,
+    "incidents": 590,
+    "explained": 10,
+    "det_scen": 1.0,
+    "det_t1": 1.0
+   },
+   "excl|1.0": {
+    "days": 265.0002083333333,
+    "incidents": 760,
+    "explained": 11,
+    "det_scen": 1.0,
+    "det_t1": 1.0
+   }
+  }
+ },
+ "admin-sso-role": {
+  "n": 668240,
+  "res": {
+   "full|0.14285714285714285": {
+    "days": 205.66792824074074,
+    "incidents": 3,
+    "explained": 0,
+    "det_scen": 1.0,
+    "det_t1": 1.0
+   },
+   "full|1.0": {
+    "days": 223.57135416666668,
+    "incidents": 12,
+    "explained": 3,
+    "det_scen": 1.0,
+    "det_t1": 1.0
+   },
+   "act_only|0.14285714285714285": {
+    "days": 219.6214699074074,
+    "incidents": 4,
+    "explained": 3,
+    "det_scen": 0.8,
+    "det_t1": 0.10500000000000001
+   },
+   "act_only|1.0": {
+    "days": 226.4879050925926,
+    "incidents": 7,
+    "explained": 4,
+    "det_scen": 0.8,
+    "det_t1": 0.10500000000000001
+   },
+   "verbatim|0.14285714285714285": {
+    "days": 205.66792824074074,
+    "incidents": 8,
+    "explained": 0,
+    "det_scen": 1.0,
+    "det_t1": 1.0
+   },
+   "verbatim|1.0": {
+    "days": 223.57135416666668,
+    "incidents": 18,
+    "explained": 2,
+    "det_scen": 1.0,
+    "det_t1": 1.0
+   },
+   "freq|0.14285714285714285": {
+    "days": 205.66792824074074,
+    "incidents": 6,
+    "explained": 1,
+    "det_scen": 0.977,
+    "det_t1": 1.0
+   },
+   "freq|1.0": {
+    "days": 223.57135416666668,
+    "incidents": 15,
+    "explained": 2,
+    "det_scen": 1.0,
+    "det_t1": 1.0
+   },
+   "merged|0.14285714285714285": {
+    "days": 219.6214699074074,
+    "incidents": 7,
+    "explained": 1,
+    "det_scen": 1.0,
+    "det_t1": 1.0
+   },
+   "merged|1.0": {
+    "days": 226.4879050925926,
+    "incidents": 14,
+    "explained": 3,
+    "det_scen": 1.0,
+    "det_t1": 1.0
+   },
+   "uniform|None": {
+    "days": 220.45480324074074,
+    "incidents": 12,
+    "explained": 3,
+    "det_scen": 1.0,
+    "det_t1": 1.0
+   },
+   "excl|0.14285714285714285": {
+    "days": 205.66792824074074,
+    "incidents": 3,
+    "explained": 0,
+    "det_scen": 1.0,
+    "det_t1": 1.0
+   },
+   "excl|1.0": {
+    "days": 223.57135416666668,
+    "incidents": 20,
+    "explained": 3,
+    "det_scen": 1.0,
+    "det_t1": 1.0
+   }
+  }
+ },
+ "secaudit-role-b": {
+  "n": 187360,
+  "res": {
+   "full|0.14285714285714285": {
+    "days": 51.63763888888889,
+    "incidents": 1,
+    "explained": 0,
+    "det_scen": 0.15753307642903017,
+    "det_t1": 0.0455
+   },
+   "full|1.0": {
+    "days": 69.56421296296297,
+    "incidents": 12,
+    "explained": 3,
+    "det_scen": 0.25911143224149,
+    "det_t1": 0.41949999999999993
+   },
+   "act_only|0.14285714285714285": {
+    "days": 64.83266203703704,
+    "incidents": 1,
+    "explained": 0,
+    "det_scen": 0.10652617212588311,
+    "det_t1": 0.0045
+   },
+   "act_only|1.0": {
+    "days": 72.72481481481482,
+    "incidents": 10,
+    "explained": 3,
+    "det_scen": 0.22591040462427747,
+    "det_t1": 0.009000000000000003
+   },
+   "verbatim|0.14285714285714285": {
+    "days": 51.63763888888889,
+    "incidents": 9,
+    "explained": 4,
+    "det_scen": 0.1520568400770713,
+    "det_t1": 0.0
+   },
+   "verbatim|1.0": {
+    "days": 69.56421296296297,
+    "incidents": 38,
+    "explained": 10,
+    "det_scen": 0.20787612395632626,
+    "det_t1": 0.09475
+   },
+   "freq|0.14285714285714285": {
+    "days": 51.63763888888889,
+    "incidents": 15,
+    "explained": 1,
+    "det_scen": 0.6273925818882466,
+    "det_t1": 0.532
+   },
+   "freq|1.0": {
+    "days": 69.56421296296297,
+    "incidents": 42,
+    "explained": 9,
+    "det_scen": 0.6054301541425818,
+    "det_t1": 0.5734999999999999
+   },
+   "merged|0.14285714285714285": {
+    "days": 64.83266203703704,
+    "incidents": 3,
+    "explained": 2,
+    "det_scen": 0.01922631663455363,
+    "det_t1": 0.028499999999999998
+   },
+   "merged|1.0": {
+    "days": 72.72481481481482,
+    "incidents": 25,
+    "explained": 8,
+    "det_scen": 0.2090804431599229,
+    "det_t1": 0.4285
+   },
+   "uniform|None": {
+    "days": 70.65284722222222,
+    "incidents": 34,
+    "explained": 9,
+    "det_scen": 0.345921082209377,
+    "det_t1": 0.74825
+   },
+   "excl|0.14285714285714285": {
+    "days": 51.63763888888889,
+    "incidents": 1,
+    "explained": 0,
+    "det_scen": 0.15753307642903017,
+    "det_t1": 0.0455
+   },
+   "excl|1.0": {
+    "days": 69.56421296296297,
+    "incidents": 37,
+    "explained": 9,
+    "det_scen": 0.34556719653179185,
+    "det_t1": 0.998
+   }
+  }
+ },
+ "service-role-autoscaling": {
+  "n": 59597,
+  "res": {
+   "full|0.14285714285714285": {
+    "days": 205.08943287037036,
+    "incidents": 3,
+    "explained": 1,
+    "det_scen": 0.8388888888888889,
+    "det_t1": 0.5405
+   },
+   "full|1.0": {
+    "days": 242.97140046296298,
+    "incidents": 17,
+    "explained": 13,
+    "det_scen": 0.8855555555555555,
+    "det_t1": 0.9995
+   },
+   "act_only|0.14285714285714285": {
+    "days": 234.14871527777777,
+    "incidents": 2,
+    "explained": 1,
+    "det_scen": 0.32555555555555554,
+    "det_t1": 0.0
+   },
+   "act_only|1.0": {
+    "days": 245.95824074074073,
+    "incidents": 7,
+    "explained": 6,
+    "det_scen": 0.32555555555555554,
+    "det_t1": 0.0
+   },
+   "verbatim|0.14285714285714285": {
+    "days": 205.08943287037036,
+    "incidents": 15,
+    "explained": 9,
+    "det_scen": 0.5203333333333334,
+    "det_t1": 0.44175
+   },
+   "verbatim|1.0": {
+    "days": 242.97140046296298,
+    "incidents": 24,
+    "explained": 16,
+    "det_scen": 0.8575555555555555,
+    "det_t1": 0.96
+   },
+   "freq|0.14285714285714285": {
+    "days": 205.08943287037036,
+    "incidents": 15,
+    "explained": 1,
+    "det_scen": 0.8536805555555556,
+    "det_t1": 0.7259999999999999
+   },
+   "freq|1.0": {
+    "days": 242.97140046296298,
+    "incidents": 42,
+    "explained": 12,
+    "det_scen": 0.9101944444444444,
+    "det_t1": 0.999
+   },
+   "merged|0.14285714285714285": {
+    "days": 234.14871527777777,
+    "incidents": 7,
+    "explained": 4,
+    "det_scen": 0.8655555555555555,
+    "det_t1": 0.5874999999999999
+   },
+   "merged|1.0": {
+    "days": 245.95824074074073,
+    "incidents": 18,
+    "explained": 14,
+    "det_scen": 0.8922222222222222,
+    "det_t1": 0.9295
+   },
+   "uniform|None": {
+    "days": 243.16403935185184,
+    "incidents": 11,
+    "explained": 8,
+    "det_scen": 0.8655555555555555,
+    "det_t1": 0.9630000000000001
+   },
+   "excl|0.14285714285714285": {
+    "days": 205.08943287037036,
+    "incidents": 3,
+    "explained": 1,
+    "det_scen": 0.8388888888888889,
+    "det_t1": 0.5405
+   },
+   "excl|1.0": {
+    "days": 242.97140046296298,
+    "incidents": 27,
+    "explained": 21,
+    "det_scen": 0.898888888888889,
+    "det_t1": 1.0
+   }
+  }
+ },
+ "analytics-lambda-role": {
+  "n": 48766,
+  "res": {
+   "full|0.14285714285714285": {
+    "days": 272.5635648148148,
+    "incidents": 2,
+    "explained": 0,
+    "det_scen": 1.0,
+    "det_t1": 1.0
+   },
+   "full|1.0": {
+    "days": 297.9208912037037,
+    "incidents": 2,
+    "explained": 0,
+    "det_scen": 1.0,
+    "det_t1": 1.0
+   },
+   "act_only|0.14285714285714285": {
+    "days": 297.9208912037037,
+    "incidents": 0,
+    "explained": 0,
+    "det_scen": 0.8888888888888888,
+    "det_t1": 0.05500000000000001
+   },
+   "act_only|1.0": {
+    "days": 303.6065162037037,
+    "incidents": 0,
+    "explained": 0,
+    "det_scen": 0.8888888888888888,
+    "det_t1": 0.05500000000000001
+   },
+   "verbatim|0.14285714285714285": {
+    "days": 272.5635648148148,
+    "incidents": 589,
+    "explained": 2,
+    "det_scen": 0.8888888888888888,
+    "det_t1": 1.0
+   },
+   "verbatim|1.0": {
+    "days": 297.9208912037037,
+    "incidents": 683,
+    "explained": 2,
+    "det_scen": 0.8888888888888888,
+    "det_t1": 1.0
+   },
+   "freq|0.14285714285714285": {
+    "days": 272.5635648148148,
+    "incidents": 25,
+    "explained": 1,
+    "det_scen": 1.0,
+    "det_t1": 1.0
+   },
+   "freq|1.0": {
+    "days": 297.9208912037037,
+    "incidents": 114,
+    "explained": 1,
+    "det_scen": 1.0,
+    "det_t1": 1.0
+   },
+   "merged|0.14285714285714285": {
+    "days": 297.9208912037037,
+    "incidents": 2,
+    "explained": 0,
+    "det_scen": 1.0,
+    "det_t1": 1.0
+   },
+   "merged|1.0": {
+    "days": 303.6065162037037,
+    "incidents": 2,
+    "explained": 0,
+    "det_scen": 1.0,
+    "det_t1": 1.0
+   },
+   "uniform|None": {
+    "days": 202.97737268518517,
+    "incidents": 2,
+    "explained": 0,
+    "det_scen": 1.0,
+    "det_t1": 1.0
+   },
+   "excl|0.14285714285714285": {
+    "days": 272.5635648148148,
+    "incidents": 134,
+    "explained": 0,
+    "det_scen": 1.0,
+    "det_t1": 1.0
+   },
+   "excl|1.0": {
+    "days": 297.9208912037037,
+    "incidents": 134,
+    "explained": 0,
+    "det_scen": 1.0,
+    "det_t1": 1.0
+   }
+  }
+ },
+ "secaudit-role": {
+  "n": 24091,
+  "res": {
+   "full|0.14285714285714285": {
+    "days": 28.93927083333333,
+    "incidents": 0,
+    "explained": 0,
+    "det_scen": 1.0,
+    "det_t1": 1.0
+   },
+   "full|1.0": {
+    "days": 47.03130787037037,
+    "incidents": 2,
+    "explained": 2,
+    "det_scen": 1.0,
+    "det_t1": 1.0
+   },
+   "act_only|0.14285714285714285": {
+    "days": 43.07644675925926,
+    "incidents": 0,
+    "explained": 0,
+    "det_scen": 0.0,
+    "det_t1": 0.0
+   },
+   "act_only|1.0": {
+    "days": 49.93636574074074,
+    "incidents": 0,
+    "explained": 0,
+    "det_scen": 0.0,
+    "det_t1": 0.0
+   },
+   "verbatim|0.14285714285714285": {
+    "days": 28.93927083333333,
+    "incidents": 0,
+    "explained": 0,
+    "det_scen": 1.0,
+    "det_t1": 1.0
+   },
+   "verbatim|1.0": {
+    "days": 47.03130787037037,
+    "incidents": 5,
+    "explained": 5,
+    "det_scen": 1.0,
+    "det_t1": 1.0
+   },
+   "freq|0.14285714285714285": {
+    "days": 28.93927083333333,
+    "incidents": 0,
+    "explained": 0,
+    "det_scen": 1.0,
+    "det_t1": 1.0
+   },
+   "freq|1.0": {
+    "days": 47.03130787037037,
+    "incidents": 5,
+    "explained": 5,
+    "det_scen": 1.0,
+    "det_t1": 1.0
+   },
+   "merged|0.14285714285714285": {
+    "days": 43.07644675925926,
+    "incidents": 0,
+    "explained": 0,
+    "det_scen": 1.0,
+    "det_t1": 1.0
+   },
+   "merged|1.0": {
+    "days": 49.93636574074074,
+    "incidents": 5,
+    "explained": 5,
+    "det_scen": 1.0,
+    "det_t1": 1.0
+   },
+   "uniform|None": {
+    "days": 43.90978009259259,
+    "incidents": 2,
+    "explained": 2,
+    "det_scen": 1.0,
+    "det_t1": 1.0
+   },
+   "excl|0.14285714285714285": {
+    "days": 28.93927083333333,
+    "incidents": 0,
+    "explained": 0,
+    "det_scen": 1.0,
+    "det_t1": 1.0
+   },
+   "excl|1.0": {
+    "days": 47.03130787037037,
+    "incidents": 2,
+    "explained": 2,
+    "det_scen": 1.0,
+    "det_t1": 1.0
+   }
+  }
+ },
+ "ecs-task-exec-role": {
+  "n": 50389,
+  "res": {
+   "full|0.14285714285714285": {
+    "days": 240.06417824074074,
+    "incidents": 4,
+    "explained": 4,
+    "det_scen": 1.0,
+    "det_t1": 1.0
+   },
+   "full|1.0": {
+    "days": 258.7684375,
+    "incidents": 17,
+    "explained": 16,
+    "det_scen": 1.0,
+    "det_t1": 1.0
+   },
+   "act_only|0.14285714285714285": {
+    "days": 255.58695601851852,
+    "incidents": 0,
+    "explained": 0,
+    "det_scen": 0.6666666666666666,
+    "det_t1": 0.05000000000000001
+   },
+   "act_only|1.0": {
+    "days": 262.0402314814815,
+    "incidents": 1,
+    "explained": 1,
+    "det_scen": 0.6666666666666666,
+    "det_t1": 0.05000000000000001
+   },
+   "verbatim|0.14285714285714285": {
+    "days": 240.06417824074074,
+    "incidents": 84,
+    "explained": 82,
+    "det_scen": 1.0,
+    "det_t1": 1.0
+   },
+   "verbatim|1.0": {
+    "days": 258.7684375,
+    "incidents": 97,
+    "explained": 94,
+    "det_scen": 1.0,
+    "det_t1": 1.0
+   },
+   "freq|0.14285714285714285": {
+    "days": 240.06417824074074,
+    "incidents": 53,
+    "explained": 6,
+    "det_scen": 1.0,
+    "det_t1": 1.0
+   },
+   "freq|1.0": {
+    "days": 258.7684375,
+    "incidents": 63,
+    "explained": 41,
+    "det_scen": 1.0,
+    "det_t1": 1.0
+   },
+   "merged|0.14285714285714285": {
+    "days": 255.58695601851852,
+    "incidents": 8,
+    "explained": 8,
+    "det_scen": 1.0,
+    "det_t1": 1.0
+   },
+   "merged|1.0": {
+    "days": 262.0402314814815,
+    "incidents": 32,
+    "explained": 31,
+    "det_scen": 1.0,
+    "det_t1": 1.0
+   },
+   "uniform|None": {
+    "days": 222.73086805555556,
+    "incidents": 2,
+    "explained": 2,
+    "det_scen": 1.0,
+    "det_t1": 0.99475
+   },
+   "excl|0.14285714285714285": {
+    "days": 240.06417824074074,
+    "incidents": 9,
+    "explained": 9,
+    "det_scen": 1.0,
+    "det_t1": 1.0
+   },
+   "excl|1.0": {
+    "days": 258.7684375,
+    "incidents": 79,
+    "explained": 78,
+    "det_scen": 1.0,
+    "det_t1": 1.0
+   }
+  }
+ },
+ "service-role-devopsguru": {
+  "n": 18751,
+  "res": {
+   "full|0.14285714285714285": {
+    "days": 239.5834027777778,
+    "incidents": 0,
+    "explained": 0,
+    "det_scen": 0.6974999999999999,
+    "det_t1": 1.0
+   },
+   "full|1.0": {
+    "days": 257.70841435185184,
+    "incidents": 0,
+    "explained": 0,
+    "det_scen": 0.7,
+    "det_t1": 1.0
+   },
+   "act_only|0.14285714285714285": {
+    "days": 253.4583912037037,
+    "incidents": 0,
+    "explained": 0,
+    "det_scen": 0.10000000000000002,
+    "det_t1": 0.0
+   },
+   "act_only|1.0": {
+    "days": 259.33341435185184,
+    "incidents": 0,
+    "explained": 0,
+    "det_scen": 0.10000000000000002,
+    "det_t1": 0.0
+   },
+   "verbatim|0.14285714285714285": {
+    "days": 239.5834027777778,
+    "incidents": 0,
+    "explained": 0,
+    "det_scen": 0.7,
+    "det_t1": 1.0
+   },
+   "verbatim|1.0": {
+    "days": 257.70841435185184,
+    "incidents": 0,
+    "explained": 0,
+    "det_scen": 0.7,
+    "det_t1": 1.0
+   },
+   "freq|0.14285714285714285": {
+    "days": 239.5834027777778,
+    "incidents": 1741,
+    "explained": 1,
+    "det_scen": 0.8224999999999998,
+    "det_t1": 1.0
+   },
+   "freq|1.0": {
+    "days": 257.70841435185184,
+    "incidents": 2260,
+    "explained": 2,
+    "det_scen": 0.8224999999999998,
+    "det_t1": 1.0
+   },
+   "merged|0.14285714285714285": {
+    "days": 253.4583912037037,
+    "incidents": 0,
+    "explained": 0,
+    "det_scen": 0.7,
+    "det_t1": 1.0
+   },
+   "merged|1.0": {
+    "days": 259.33341435185184,
+    "incidents": 0,
+    "explained": 0,
+    "det_scen": 0.7,
+    "det_t1": 1.0
+   },
+   "uniform|None": {
+    "days": 218.75008101851853,
+    "incidents": 0,
+    "explained": 0,
+    "det_scen": 0.69,
+    "det_t1": 1.0
+   },
+   "excl|0.14285714285714285": {
+    "days": 239.5834027777778,
+    "incidents": 0,
+    "explained": 0,
+    "det_scen": 0.6974999999999999,
+    "det_t1": 1.0
+   },
+   "excl|1.0": {
+    "days": 257.70841435185184,
+    "incidents": 0,
+    "explained": 0,
+    "det_scen": 0.7,
+    "det_t1": 1.0
+   }
+  }
+ },
+ "secaudit-admin": {
+  "n": 5708,
+  "res": {
+   "full|0.14285714285714285": {
+    "days": 25.017256944444444,
+    "incidents": 0,
+    "explained": 0,
+    "det_scen": null,
+    "det_t1": 0.84
+   },
+   "full|1.0": {
+    "days": 46.074502314814815,
+    "incidents": 4,
+    "explained": 0,
+    "det_scen": null,
+    "det_t1": 0.9028571428571429
+   },
+   "act_only|0.14285714285714285": {
+    "days": 41.351539351851855,
+    "incidents": 1,
+    "explained": 0,
+    "det_scen": null,
+    "det_t1": 0.0007142857142857143
+   },
+   "act_only|1.0": {
+    "days": 51.85491898148148,
+    "incidents": 5,
+    "explained": 0,
+    "det_scen": null,
+    "det_t1": 0.1035
+   },
+   "verbatim|0.14285714285714285": {
+    "days": 25.017256944444444,
+    "incidents": 3,
+    "explained": 3,
+    "det_scen": null,
+    "det_t1": 0.095
+   },
+   "verbatim|1.0": {
+    "days": 46.074502314814815,
+    "incidents": 15,
+    "explained": 13,
+    "det_scen": null,
+    "det_t1": 0.45285714285714285
+   },
+   "freq|0.14285714285714285": {
+    "days": 25.017256944444444,
+    "incidents": 0,
+    "explained": 0,
+    "det_scen": null,
+    "det_t1": 0.84
+   },
+   "freq|1.0": {
+    "days": 46.074502314814815,
+    "incidents": 4,
+    "explained": 0,
+    "det_scen": null,
+    "det_t1": 0.85
+   },
+   "merged|0.14285714285714285": {
+    "days": 41.351539351851855,
+    "incidents": 1,
+    "explained": 0,
+    "det_scen": null,
+    "det_t1": 0.7407142857142858
+   },
+   "merged|1.0": {
+    "days": 51.85491898148148,
+    "incidents": 9,
+    "explained": 7,
+    "det_scen": null,
+    "det_t1": 0.8237499999999999
+   },
+   "uniform|None": {
+    "days": 50.907233796296296,
+    "incidents": 3,
+    "explained": 2,
+    "det_scen": null,
+    "det_t1": 0.872
+   },
+   "excl|0.14285714285714285": {
+    "days": 25.017256944444444,
+    "incidents": 0,
+    "explained": 0,
+    "det_scen": null,
+    "det_t1": 0.84
+   },
+   "excl|1.0": {
+    "days": 46.074502314814815,
+    "incidents": 5,
+    "explained": 0,
+    "det_scen": null,
+    "det_t1": 0.9264285714285715
+   }
+  }
+ },
+ "logproc-lambda-role": {
+  "n": 3341,
+  "res": {
+   "full|0.14285714285714285": {
+    "days": 6.662731481481481,
+    "incidents": 0,
+    "explained": 0,
+    "det_scen": 1.0,
+    "det_t1": 0.9450000000000001
+   },
+   "full|1.0": {
+    "days": 20.379502314814815,
+    "incidents": 0,
+    "explained": 0,
+    "det_scen": 1.0,
+    "det_t1": 1.0
+   },
+   "act_only|0.14285714285714285": {
+    "days": 20.379502314814815,
+    "incidents": 0,
+    "explained": 0,
+    "det_scen": 0.5,
+    "det_t1": 0.06925
+   },
+   "act_only|1.0": {
+    "days": 20.379502314814815,
+    "incidents": 0,
+    "explained": 0,
+    "det_scen": 0.5,
+    "det_t1": 0.10500000000000001
+   },
+   "verbatim|0.14285714285714285": {
+    "days": 6.662731481481481,
+    "incidents": 11,
+    "explained": 0,
+    "det_scen": 0.6428571428571428,
+    "det_t1": 1.0
+   },
+   "verbatim|1.0": {
+    "days": 20.379502314814815,
+    "incidents": 15,
+    "explained": 0,
+    "det_scen": 0.8,
+    "det_t1": 1.0
+   },
+   "freq|0.14285714285714285": {
+    "days": 6.662731481481481,
+    "incidents": 0,
+    "explained": 0,
+    "det_scen": 1.0,
+    "det_t1": 1.0
+   },
+   "freq|1.0": {
+    "days": 20.379502314814815,
+    "incidents": 4,
+    "explained": 0,
+    "det_scen": 1.0,
+    "det_t1": 1.0
+   },
+   "merged|0.14285714285714285": {
+    "days": 20.379502314814815,
+    "incidents": 0,
+    "explained": 0,
+    "det_scen": 1.0,
+    "det_t1": 0.96425
+   },
+   "merged|1.0": {
+    "days": 20.379502314814815,
+    "incidents": 1,
+    "explained": 0,
+    "det_scen": 1.0,
+    "det_t1": 1.0
+   },
+   "uniform|None": {
+    "days": 2.162488425925926,
+    "incidents": 0,
+    "explained": 0,
+    "det_scen": 1.0,
+    "det_t1": 0.945
+   },
+   "excl|0.14285714285714285": {
+    "days": 6.662731481481481,
+    "incidents": 0,
+    "explained": 0,
+    "det_scen": 1.0,
+    "det_t1": 0.9450000000000001
+   },
+   "excl|1.0": {
+    "days": 20.379502314814815,
+    "incidents": 0,
+    "explained": 0,
+    "det_scen": 1.0,
+    "det_t1": 1.0
+   }
+  }
+ },
+ "backend-codedeploy-role": {
+  "n": 1403,
+  "res": {
+   "full|0.14285714285714285": {
+    "days": 0.0002546296296296296,
+    "incidents": 0,
+    "explained": 0,
+    "det_scen": null,
+    "det_t1": null
+   },
+   "full|1.0": {
+    "days": 17.76417824074074,
+    "incidents": 3,
+    "explained": 0,
+    "det_scen": null,
+    "det_t1": 1.0
+   },
+   "act_only|0.14285714285714285": {
+    "days": 0.0002546296296296296,
+    "incidents": 0,
+    "explained": 0,
+    "det_scen": null,
+    "det_t1": null
+   },
+   "act_only|1.0": {
+    "days": 19.891041666666666,
+    "incidents": 0,
+    "explained": 0,
+    "det_scen": null,
+    "det_t1": 0.0
+   },
+   "verbatim|0.14285714285714285": {
+    "days": 0.0002546296296296296,
+    "incidents": 1,
+    "explained": 0,
+    "det_scen": null,
+    "det_t1": null
+   },
+   "verbatim|1.0": {
+    "days": 17.76417824074074,
+    "incidents": 3,
+    "explained": 0,
+    "det_scen": null,
+    "det_t1": 1.0
+   },
+   "freq|0.14285714285714285": {
+    "days": 0.0002546296296296296,
+    "incidents": 0,
+    "explained": 0,
+    "det_scen": null,
+    "det_t1": null
+   },
+   "freq|1.0": {
+    "days": 17.76417824074074,
+    "incidents": 3,
+    "explained": 0,
+    "det_scen": null,
+    "det_t1": 1.0
+   },
+   "merged|0.14285714285714285": {
+    "days": 0.0002546296296296296,
+    "incidents": 1,
+    "explained": 0,
+    "det_scen": null,
+    "det_t1": null
+   },
+   "merged|1.0": {
+    "days": 19.891041666666666,
+    "incidents": 5,
+    "explained": 0,
+    "det_scen": null,
+    "det_t1": 0.825
+   },
+   "excl|0.14285714285714285": {
+    "days": 0.0002546296296296296,
+    "incidents": 0,
+    "explained": 0,
+    "det_scen": null,
+    "det_t1": null
+   },
+   "excl|1.0": {
+    "days": 17.76417824074074,
+    "incidents": 3,
+    "explained": 0,
+    "det_scen": null,
+    "det_t1": 1.0
+   }
+  }
+ },
+ "service-role-sso": {
+  "n": 768,
+  "res": {
+   "full|0.14285714285714285": {
+    "days": 100.99326388888889,
+    "incidents": 1,
+    "explained": 1,
+    "det_scen": null,
+    "det_t1": 0.0
+   },
+   "full|1.0": {
+    "days": 100.99326388888889,
+    "incidents": 3,
+    "explained": 2,
+    "det_scen": null,
+    "det_t1": 0.25
+   },
+   "act_only|0.14285714285714285": {
+    "days": 100.99326388888889,
+    "incidents": 1,
+    "explained": 1,
+    "det_scen": null,
+    "det_t1": 0.0
+   },
+   "act_only|1.0": {
+    "days": 100.99326388888889,
+    "incidents": 1,
+    "explained": 1,
+    "det_scen": null,
+    "det_t1": 0.0
+   },
+   "verbatim|0.14285714285714285": {
+    "days": 100.99326388888889,
+    "incidents": 19,
+    "explained": 3,
+    "det_scen": null,
+    "det_t1": 1.0
+   },
+   "verbatim|1.0": {
+    "days": 100.99326388888889,
+    "incidents": 19,
+    "explained": 2,
+    "det_scen": null,
+    "det_t1": 1.0
+   },
+   "freq|0.14285714285714285": {
+    "days": 100.99326388888889,
+    "incidents": 1,
+    "explained": 1,
+    "det_scen": null,
+    "det_t1": 0.15
+   },
+   "freq|1.0": {
+    "days": 100.99326388888889,
+    "incidents": 3,
+    "explained": 2,
+    "det_scen": null,
+    "det_t1": 0.35
+   },
+   "merged|0.14285714285714285": {
+    "days": 100.99326388888889,
+    "incidents": 1,
+    "explained": 1,
+    "det_scen": null,
+    "det_t1": 0.0
+   },
+   "merged|1.0": {
+    "days": 100.99326388888889,
+    "incidents": 3,
+    "explained": 2,
+    "det_scen": null,
+    "det_t1": 0.25
+   },
+   "excl|0.14285714285714285": {
+    "days": 100.99326388888889,
+    "incidents": 1,
+    "explained": 1,
+    "det_scen": null,
+    "det_t1": 0.0
+   },
+   "excl|1.0": {
+    "days": 100.99326388888889,
+    "incidents": 15,
+    "explained": 2,
+    "det_scen": null,
+    "det_t1": 0.8
+   }
+  }
+ },
+ "service-role-elb": {
+  "n": 337,
+  "res": {
+   "full|0.14285714285714285": {
+    "days": 257.98515046296296,
+    "incidents": 16,
+    "explained": 1,
+    "det_scen": null,
+    "det_t1": 1.0
+   },
+   "full|1.0": {
+    "days": 257.98515046296296,
+    "incidents": 18,
+    "explained": 1,
+    "det_scen": null,
+    "det_t1": 1.0
+   },
+   "act_only|0.14285714285714285": {
+    "days": 257.98515046296296,
+    "incidents": 3,
+    "explained": 0,
+    "det_scen": null,
+    "det_t1": 0.48000000000000004
+   },
+   "act_only|1.0": {
+    "days": 257.98515046296296,
+    "incidents": 3,
+    "explained": 0,
+    "det_scen": null,
+    "det_t1": 0.48000000000000004
+   },
+   "verbatim|0.14285714285714285": {
+    "days": 257.98515046296296,
+    "incidents": 38,
+    "explained": 1,
+    "det_scen": null,
+    "det_t1": 1.0
+   },
+   "verbatim|1.0": {
+    "days": 257.98515046296296,
+    "incidents": 38,
+    "explained": 1,
+    "det_scen": null,
+    "det_t1": 1.0
+   },
+   "freq|0.14285714285714285": {
+    "days": 257.98515046296296,
+    "incidents": 80,
+    "explained": 1,
+    "det_scen": null,
+    "det_t1": 1.0
+   },
+   "freq|1.0": {
+    "days": 257.98515046296296,
+    "incidents": 97,
+    "explained": 1,
+    "det_scen": null,
+    "det_t1": 1.0
+   },
+   "merged|0.14285714285714285": {
+    "days": 257.98515046296296,
+    "incidents": 19,
+    "explained": 1,
+    "det_scen": null,
+    "det_t1": 1.0
+   },
+   "merged|1.0": {
+    "days": 257.98515046296296,
+    "incidents": 38,
+    "explained": 1,
+    "det_scen": null,
+    "det_t1": 1.0
+   },
+   "excl|0.14285714285714285": {
+    "days": 257.98515046296296,
+    "incidents": 17,
+    "explained": 1,
+    "det_scen": null,
+    "det_t1": 1.0
+   },
+   "excl|1.0": {
+    "days": 257.98515046296296,
+    "incidents": 18,
+    "explained": 1,
+    "det_scen": null,
+    "det_t1": 1.0
+   }
+  }
+ },
+ "service-role-eks": {
+  "n": 6236,
+  "res": {
+   "full|0.14285714285714285": {
+    "days": 0.4250925925925926,
+    "incidents": 2,
+    "explained": 2,
+    "det_scen": null,
+    "det_t1": 0.8299999999999998
+   },
+   "full|1.0": {
+    "days": 0.4250925925925926,
+    "incidents": 4,
+    "explained": 2,
+    "det_scen": null,
+    "det_t1": 1.0
+   },
+   "act_only|0.14285714285714285": {
+    "days": 0.4250925925925926,
+    "incidents": 2,
+    "explained": 2,
+    "det_scen": null,
+    "det_t1": 0.19499999999999998
+   },
+   "act_only|1.0": {
+    "days": 64.00731481481482,
+    "incidents": 2,
+    "explained": 2,
+    "det_scen": null,
+    "det_t1": 0.19499999999999998
+   },
+   "verbatim|0.14285714285714285": {
+    "days": 0.4250925925925926,
+    "incidents": 1,
+    "explained": 1,
+    "det_scen": null,
+    "det_t1": 0.8299999999999998
+   },
+   "verbatim|1.0": {
+    "days": 0.4250925925925926,
+    "incidents": 1,
+    "explained": 1,
+    "det_scen": null,
+    "det_t1": 1.0
+   },
+   "freq|0.14285714285714285": {
+    "days": 0.4250925925925926,
+    "incidents": 1,
+    "explained": 1,
+    "det_scen": null,
+    "det_t1": 0.97
+   },
+   "freq|1.0": {
+    "days": 0.4250925925925926,
+    "incidents": 1,
+    "explained": 1,
+    "det_scen": null,
+    "det_t1": 1.0
+   },
+   "merged|0.14285714285714285": {
+    "days": 0.4250925925925926,
+    "incidents": 3,
+    "explained": 2,
+    "det_scen": null,
+    "det_t1": 1.0
+   },
+   "merged|1.0": {
+    "days": 64.00731481481482,
+    "incidents": 1,
+    "explained": 1,
+    "det_scen": null,
+    "det_t1": 1.0
+   },
+   "uniform|None": {
+    "days": 0.23853009259259259,
+    "incidents": 1,
+    "explained": 1,
+    "det_scen": null,
+    "det_t1": 0.83
+   },
+   "excl|0.14285714285714285": {
+    "days": 0.4250925925925926,
+    "incidents": 3,
+    "explained": 2,
+    "det_scen": null,
+    "det_t1": 0.8299999999999998
+   },
+   "excl|1.0": {
+    "days": 0.4250925925925926,
+    "incidents": 1,
+    "explained": 1,
+    "det_scen": null,
+    "det_t1": 1.0
+   }
+  }
+ },
+ "marketplace-resolve-role-1": {
+  "n": 195,
+  "res": {
+   "full|1.0": {
+    "days": 102.54555555555555,
+    "incidents": 5,
+    "explained": 0,
+    "det_scen": null,
+    "det_t1": 1.0
+   },
+   "act_only|0.14285714285714285": {
+    "days": 102.54555555555555,
+    "incidents": 1,
+    "explained": 0,
+    "det_scen": null,
+    "det_t1": 0.055000000000000014
+   },
+   "act_only|1.0": {
+    "days": 102.54555555555555,
+    "incidents": 1,
+    "explained": 0,
+    "det_scen": null,
+    "det_t1": 0.055000000000000014
+   },
+   "verbatim|1.0": {
+    "days": 102.54555555555555,
+    "incidents": 11,
+    "explained": 0,
+    "det_scen": null,
+    "det_t1": 1.0
+   },
+   "freq|1.0": {
+    "days": 102.54555555555555,
+    "incidents": 10,
+    "explained": 0,
+    "det_scen": null,
+    "det_t1": 1.0
+   },
+   "merged|0.14285714285714285": {
+    "days": 102.54555555555555,
+    "incidents": 5,
+    "explained": 0,
+    "det_scen": null,
+    "det_t1": 1.0
+   },
+   "merged|1.0": {
+    "days": 102.54555555555555,
+    "incidents": 8,
+    "explained": 0,
+    "det_scen": null,
+    "det_t1": 1.0
+   },
+   "excl|1.0": {
+    "days": 102.54555555555555,
+    "incidents": 5,
+    "explained": 0,
+    "det_scen": null,
+    "det_t1": 1.0
+   }
+  }
+ },
+ "marketplace-lambda-role": {
+  "n": 19980,
+  "res": {
+   "full|0.14285714285714285": {
+    "days": 61.68099537037037,
+    "incidents": 3,
+    "explained": 0,
+    "det_scen": 1.0,
+    "det_t1": 1.0
+   },
+   "full|1.0": {
+    "days": 61.68099537037037,
+    "incidents": 15,
+    "explained": 0,
+    "det_scen": 1.0,
+    "det_t1": 1.0
+   },
+   "act_only|0.14285714285714285": {
+    "days": 61.68099537037037,
+    "incidents": 1,
+    "explained": 0,
+    "det_scen": 1.0,
+    "det_t1": 0.10500000000000001
+   },
+   "act_only|1.0": {
+    "days": 61.68099537037037,
+    "incidents": 1,
+    "explained": 0,
+    "det_scen": 1.0,
+    "det_t1": 0.10500000000000001
+   },
+   "verbatim|0.14285714285714285": {
+    "days": 61.68099537037037,
+    "incidents": 103,
+    "explained": 0,
+    "det_scen": 1.0,
+    "det_t1": 1.0
+   },
+   "verbatim|1.0": {
+    "days": 61.68099537037037,
+    "incidents": 104,
+    "explained": 0,
+    "det_scen": 1.0,
+    "det_t1": 1.0
+   },
+   "freq|0.14285714285714285": {
+    "days": 61.68099537037037,
+    "incidents": 80,
+    "explained": 0,
+    "det_scen": 1.0,
+    "det_t1": 1.0
+   },
+   "freq|1.0": {
+    "days": 61.68099537037037,
+    "incidents": 81,
+    "explained": 0,
+    "det_scen": 1.0,
+    "det_t1": 1.0
+   },
+   "merged|0.14285714285714285": {
+    "days": 61.68099537037037,
+    "incidents": 10,
+    "explained": 0,
+    "det_scen": 1.0,
+    "det_t1": 1.0
+   },
+   "merged|1.0": {
+    "days": 61.68099537037037,
+    "incidents": 28,
+    "explained": 0,
+    "det_scen": 1.0,
+    "det_t1": 1.0
+   },
+   "uniform|None": {
+    "days": 12.07744212962963,
+    "incidents": 0,
+    "explained": 0,
+    "det_scen": 1.0,
+    "det_t1": 0.9807499999999999
+   },
+   "excl|0.14285714285714285": {
+    "days": 61.68099537037037,
+    "incidents": 3,
+    "explained": 0,
+    "det_scen": 1.0,
+    "det_t1": 1.0
+   },
+   "excl|1.0": {
+    "days": 61.68099537037037,
+    "incidents": 104,
+    "explained": 0,
+    "det_scen": 1.0,
+    "det_t1": 1.0
+   }
+  }
+ },
+ "monitoring-role-rds": {
+  "n": 152,
+  "res": {
+   "full|0.14285714285714285": {
+    "days": 218.85399305555555,
+    "incidents": 2,
+    "explained": 0,
+    "det_scen": null,
+    "det_t1": 1.0
+   },
+   "full|1.0": {
+    "days": 218.85399305555555,
+    "incidents": 2,
+    "explained": 0,
+    "det_scen": null,
+    "det_t1": 1.0
+   },
+   "act_only|0.14285714285714285": {
+    "days": 218.85399305555555,
+    "incidents": 0,
+    "explained": 0,
+    "det_scen": null,
+    "det_t1": 0.004999999999999999
+   },
+   "act_only|1.0": {
+    "days": 218.85399305555555,
+    "incidents": 0,
+    "explained": 0,
+    "det_scen": null,
+    "det_t1": 0.004999999999999999
+   },
+   "verbatim|0.14285714285714285": {
+    "days": 218.85399305555555,
+    "incidents": 2,
+    "explained": 0,
+    "det_scen": null,
+    "det_t1": 1.0
+   },
+   "verbatim|1.0": {
+    "days": 218.85399305555555,
+    "incidents": 2,
+    "explained": 0,
+    "det_scen": null,
+    "det_t1": 1.0
+   },
+   "freq|0.14285714285714285": {
+    "days": 218.85399305555555,
+    "incidents": 11,
+    "explained": 0,
+    "det_scen": null,
+    "det_t1": 1.0
+   },
+   "freq|1.0": {
+    "days": 218.85399305555555,
+    "incidents": 13,
+    "explained": 0,
+    "det_scen": null,
+    "det_t1": 1.0
+   },
+   "merged|0.14285714285714285": {
+    "days": 218.85399305555555,
+    "incidents": 2,
+    "explained": 0,
+    "det_scen": null,
+    "det_t1": 1.0
+   },
+   "merged|1.0": {
+    "days": 218.85399305555555,
+    "incidents": 2,
+    "explained": 0,
+    "det_scen": null,
+    "det_t1": 1.0
+   },
+   "excl|0.14285714285714285": {
+    "days": 218.85399305555555,
+    "incidents": 2,
+    "explained": 0,
+    "det_scen": null,
+    "det_t1": 1.0
+   },
+   "excl|1.0": {
+    "days": 218.85399305555555,
+    "incidents": 2,
+    "explained": 0,
+    "det_scen": null,
+    "det_t1": 1.0
+   }
+  }
+ },
+ "service-role-rds": {
+  "n": 105,
+  "res": {
+   "full|0.14285714285714285": {
+    "days": 26.175162037037037,
+    "incidents": 2,
+    "explained": 2,
+    "det_scen": null,
+    "det_t1": 1.0
+   },
+   "full|1.0": {
+    "days": 26.175162037037037,
+    "incidents": 2,
+    "explained": 2,
+    "det_scen": null,
+    "det_t1": 1.0
+   },
+   "act_only|0.14285714285714285": {
+    "days": 26.175162037037037,
+    "incidents": 0,
+    "explained": 0,
+    "det_scen": null,
+    "det_t1": 0.0
+   },
+   "act_only|1.0": {
+    "days": 26.175162037037037,
+    "incidents": 0,
+    "explained": 0,
+    "det_scen": null,
+    "det_t1": 0.0
+   },
+   "verbatim|0.14285714285714285": {
+    "days": 26.175162037037037,
+    "incidents": 1,
+    "explained": 1,
+    "det_scen": null,
+    "det_t1": 1.0
+   },
+   "verbatim|1.0": {
+    "days": 26.175162037037037,
+    "incidents": 2,
+    "explained": 2,
+    "det_scen": null,
+    "det_t1": 1.0
+   },
+   "freq|0.14285714285714285": {
+    "days": 26.175162037037037,
+    "incidents": 1,
+    "explained": 1,
+    "det_scen": null,
+    "det_t1": 1.0
+   },
+   "freq|1.0": {
+    "days": 26.175162037037037,
+    "incidents": 2,
+    "explained": 2,
+    "det_scen": null,
+    "det_t1": 1.0
+   },
+   "merged|0.14285714285714285": {
+    "days": 26.175162037037037,
+    "incidents": 1,
+    "explained": 1,
+    "det_scen": null,
+    "det_t1": 1.0
+   },
+   "merged|1.0": {
+    "days": 26.175162037037037,
+    "incidents": 2,
+    "explained": 2,
+    "det_scen": null,
+    "det_t1": 1.0
+   },
+   "excl|0.14285714285714285": {
+    "days": 26.175162037037037,
+    "incidents": 2,
+    "explained": 2,
+    "det_scen": null,
+    "det_t1": 1.0
+   },
+   "excl|1.0": {
+    "days": 26.175162037037037,
+    "incidents": 2,
+    "explained": 2,
+    "det_scen": null,
+    "det_t1": 1.0
+   }
+  }
+ },
+ "marketplace-resolve-role-test": {
+  "n": 124,
+  "res": {
+   "full|0.14285714285714285": {
+    "days": 11.96255787037037,
+    "incidents": 2,
+    "explained": 0,
+    "det_scen": null,
+    "det_t1": 1.0
+   },
+   "full|1.0": {
+    "days": 11.96255787037037,
+    "incidents": 2,
+    "explained": 0,
+    "det_scen": null,
+    "det_t1": 1.0
+   },
+   "act_only|0.14285714285714285": {
+    "days": 11.96255787037037,
+    "incidents": 1,
+    "explained": 0,
+    "det_scen": null,
+    "det_t1": 0.055
+   },
+   "act_only|1.0": {
+    "days": 11.96255787037037,
+    "incidents": 1,
+    "explained": 0,
+    "det_scen": null,
+    "det_t1": 0.055
+   },
+   "verbatim|0.14285714285714285": {
+    "days": 11.96255787037037,
+    "incidents": 7,
+    "explained": 0,
+    "det_scen": null,
+    "det_t1": 1.0
+   },
+   "verbatim|1.0": {
+    "days": 11.96255787037037,
+    "incidents": 7,
+    "explained": 0,
+    "det_scen": null,
+    "det_t1": 1.0
+   },
+   "freq|0.14285714285714285": {
+    "days": 11.96255787037037,
+    "incidents": 2,
+    "explained": 0,
+    "det_scen": null,
+    "det_t1": 1.0
+   },
+   "freq|1.0": {
+    "days": 11.96255787037037,
+    "incidents": 2,
+    "explained": 0,
+    "det_scen": null,
+    "det_t1": 1.0
+   },
+   "merged|0.14285714285714285": {
+    "days": 11.96255787037037,
+    "incidents": 2,
+    "explained": 0,
+    "det_scen": null,
+    "det_t1": 1.0
+   },
+   "merged|1.0": {
+    "days": 11.96255787037037,
+    "incidents": 2,
+    "explained": 0,
+    "det_scen": null,
+    "det_t1": 1.0
+   },
+   "excl|0.14285714285714285": {
+    "days": 11.96255787037037,
+    "incidents": 2,
+    "explained": 0,
+    "det_scen": null,
+    "det_t1": 1.0
+   },
+   "excl|1.0": {
+    "days": 11.96255787037037,
+    "incidents": 2,
+    "explained": 0,
+    "det_scen": null,
+    "det_t1": 1.0
+   }
+  }
+ },
+ "ec2-instance-role": {
+  "n": 97,
+  "res": {}
+ },
+ "apigw-logs-role": {
+  "n": 67,
+  "res": {}
+ }
+}

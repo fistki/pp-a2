@@ -1,0 +1,117 @@
+{
+ "incidents": 419,
+ "any_service": 0.6109785202863962,
+ "same_service": 0.44630071599045346,
+ "per_identity": {
+  "admin-sso-role": {
+   "incidents": 12,
+   "any": 11,
+   "same": 1
+  },
+  "analytics-lambda-role": {
+   "incidents": 0,
+   "any": 0,
+   "same": 0
+  },
+  "apigw-logs-role": {
+   "incidents": 0,
+   "any": 0,
+   "same": 0
+  },
+  "app-platform-role": {
+   "incidents": 264,
+   "any": 127,
+   "same": 122
+  },
+  "backend-codedeploy-role": {
+   "incidents": 0,
+   "any": 0,
+   "same": 0
+  },
+  "ec2-instance-role": {
+   "incidents": 0,
+   "any": 0,
+   "same": 0
+  },
+  "ecs-task-exec-role": {
+   "incidents": 12,
+   "any": 12,
+   "same": 11
+  },
+  "logproc-lambda-role": {
+   "incidents": 0,
+   "any": 0,
+   "same": 0
+  },
+  "marketplace-lambda-role": {
+   "incidents": 1,
+   "any": 1,
+   "same": 0
+  },
+  "marketplace-resolve-role-1": {
+   "incidents": 0,
+   "any": 0,
+   "same": 0
+  },
+  "marketplace-resolve-role-test": {
+   "incidents": 1,
+   "any": 1,
+   "same": 0
+  },
+  "monitoring-role-rds": {
+   "incidents": 0,
+   "any": 0,
+   "same": 0
+  },
+  "secaudit-admin": {
+   "incidents": 1,
+   "any": 0,
+   "same": 0
+  },
+  "secaudit-role": {
+   "incidents": 0,
+   "any": 0,
+   "same": 0
+  },
+  "secaudit-role-b": {
+   "incidents": 12,
+   "any": 7,
+   "same": 5
+  },
+  "service-role-autoscaling": {
+   "incidents": 17,
+   "any": 17,
+   "same": 12
+  },
+  "service-role-devopsguru": {
+   "incidents": 0,
+   "any": 0,
+   "same": 0
+  },
+  "service-role-ecs": {
+   "incidents": 54,
+   "any": 37,
+   "same": 16
+  },
+  "service-role-eks": {
+   "incidents": 2,
+   "any": 2,
+   "same": 2
+  },
+  "service-role-elb": {
+   "incidents": 15,
+   "any": 13,
+   "same": 11
+  },
+  "service-role-rds": {
+   "incidents": 8,
+   "any": 8,
+   "same": 5
+  },
+  "service-role-sso": {
+   "incidents": 20,
+   "any": 20,
+   "same": 2
+  }
+ }
+}

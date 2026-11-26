@@ -1,0 +1,5 @@
+# Ambit needs no GPU and fits no model.
+# The numbers of the paper were computed with Python 3.10.12 and numpy 1.26.4.
+numpy>=1.26
+scipy>=1.11        # cohort_explore.py (rank correlation)
+matplotlib>=3.8    # figures/

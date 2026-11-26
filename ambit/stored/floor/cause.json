@@ -1,0 +1,140 @@
+{
+ "ecs-task-exec-role": {
+  "action": "GetDownloadUrlForLayer",
+  "level": 22.0,
+  "n_events": 115,
+  "events_first": 77,
+  "events_second": 38,
+  "causes": [
+   {
+    "principal": "service-role-ecs",
+    "event": "elasticloadbalancing:RegisterTargets",
+    "hit": 0.95,
+    "base": 0.066
+   },
+   {
+    "principal": "service-role-ecs",
+    "event": "elasticloadbalancing:DeregisterTargets",
+    "hit": 0.94,
+    "base": 0.0664
+   },
+   {
+    "principal": "service-role-ecs",
+    "event": "ec2:CreateTags",
+    "hit": 0.97,
+    "base": 0.0698
+   },
+   {
+    "principal": "root",
+    "event": "ecs:UpdateService",
+    "hit": 0.77,
+    "base": 0.0558
+   },
+   {
+    "principal": "root",
+    "event": "ecs:RegisterTaskDefinition",
+    "hit": 0.78,
+    "base": 0.0585
+   },
+   {
+    "principal": "service-role-ecs",
+    "event": "ec2:CreateNetworkInterface",
+    "hit": 1.0,
+    "base": 0.0756
+   },
+   {
+    "principal": "root",
+    "event": "ecr:UploadLayerPart",
+    "hit": 0.79,
+    "base": 0.063
+   },
+   {
+    "principal": "root",
+    "event": "ecr:PutImage",
+    "hit": 0.79,
+    "base": 0.063
+   },
+   {
+    "principal": "root",
+    "event": "ecr:InitiateLayerUpload",
+    "hit": 0.79,
+    "base": 0.063
+   },
+   {
+    "principal": "root",
+    "event": "ecr:CompleteLayerUpload",
+    "hit": 0.79,
+    "base": 0.063
+   },
+   {
+    "principal": "service-role-ecs",
+    "event": "ec2:DeleteNetworkInterface",
+    "hit": 0.9,
+    "base": 0.0779
+   },
+   {
+    "principal": "Unknown",
+    "event": "cognito-idp:login_continue_POST",
+    "hit": 0.45,
+    "base": 0.0623
+   }
+  ],
+  "n_causes": 16,
+  "explained_share": 1.0,
+  "exposure_share": 0.5015311330384484,
+  "k_before": 33.0,
+  "k_after": NaN,
+  "masked_share": 1.0
+ },
+ "analytics-lambda-role": {
+  "action": "CreateLogStream",
+  "level": 4.0,
+  "n_events": 41,
+  "events_first": 29,
+  "events_second": 12,
+  "causes": [
+   {
+    "principal": "root",
+    "event": "iam:ListOrganizationsFeatures",
+    "hit": 0.31,
+    "base": 0.0478
+   }
+  ],
+  "n_causes": 1,
+  "explained_share": 0.25,
+  "exposure_share": 0.016036655211912942,
+  "k_before": 17.0,
+  "k_after": 13.0,
+  "masked_share": 0.022517321016166325
+ },
+ "service-role-ecs": {
+  "action": "DescribeTargetHealth",
+  "level": 315.0,
+  "n_events": 75,
+  "events_first": 65,
+  "events_second": 10,
+  "causes": [],
+  "n_causes": 0,
+  "k_before": 204.0
+ },
+ "service-role-autoscaling": {
+  "action": "DescribeInstanceStatus",
+  "level": 30.0,
+  "n_events": 3,
+  "events_first": 2,
+  "events_second": 1,
+  "causes": [],
+  "n_causes": 0,
+  "k_before": 39.0
+ },
+ "admin-sso-role": {
+  "action": "UpdateInstanceInformation",
+  "level": 14.0,
+  "n_events": 14,
+  "events_first": 1,
+  "events_second": 13,
+  "causes": [],
+  "n_causes": 0,
+  "k_before": 1148.0
+ }
+}

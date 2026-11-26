@@ -1,0 +1,508 @@
+{
+ "A": {
+  "flaws": {
+   "events": 17208,
+   "aws_service_origin_events": 464,
+   "external_events": 16744,
+   "sessions": 783,
+   "origins": 649,
+   "origins_per_session_median": 1.0,
+   "events_per_session_q": [
+    1.0,
+    7.0,
+    699.7199999999998,
+    3315.0
+   ],
+   "allowed_actions": 6,
+   "distinct_actions_all": 778,
+   "error_share": 0.9587314859053989,
+   "sessions_ge5": 121,
+   "distinct_actions_per_session_median_ge5": 4.0,
+   "error_share_per_session_median_ge5": 0.9957865168539326,
+   "early_out_share": 0.9669421487603306,
+   "first_out_index_median": 0.0,
+   "stay_share": 0.0,
+   "stay_events_q": null,
+   "stay_actions": [],
+   "stay_duration_h_median": null,
+   "first_action": [
+    [
+     "s3:ListBuckets",
+     439
+    ],
+    [
+     "sts:GetCallerIdentity",
+     127
+    ],
+    [
+     "iam:GetUser",
+     49
+    ],
+    [
+     "ec2:DescribeInstances",
+     23
+    ],
+    [
+     "glue:GetDatabases",
+     16
+    ],
+    [
+     "glue:GetResourcePolicy",
+     16
+    ]
+   ],
+   "top_errors": [
+    [
+     "AccessDenied",
+     13049
+    ],
+    [
+     "Client.UnauthorizedOperation",
+     2537
+    ],
+    [
+     "ValidationException",
+     201
+    ],
+    [
+     "ForbiddenException",
+     80
+    ]
+   ],
+   "top_allowed_actions": [
+    [
+     "sts:GetCallerIdentity",
+     665
+    ],
+    [
+     "dynamodb:DescribeEndpoints",
+     16
+    ],
+    [
+     "signin:ConsoleLogin",
+     5
+    ],
+    [
+     "s3:GetBucketPolicy",
+     3
+    ],
+    [
+     "s3:GetBucketLocation",
+     1
+    ],
+    [
+     "s3:GetBucketVersioning",
+     1
+    ]
+   ],
+   "sessions_all_events_stay": 0.070242656449553,
+   "years": {
+    "2017": 308,
+    "2018": 990,
+    "2019": 1407,
+    "2020": 14039
+   }
+  },
+  "aws:ec2-instance": {
+   "events": 2611,
+   "aws_service_origin_events": 74,
+   "external_events": 2537,
+   "sessions": 118,
+   "origins": 109,
+   "origins_per_session_median": 1.0,
+   "events_per_session_q": [
+    3.0,
+    9.299999999999997,
+    621.1199999999992,
+    1070.0
+   ],
+   "allowed_actions": 4,
+   "distinct_actions_all": 684,
+   "error_share": 0.9306267244777296,
+   "sessions_ge5": 38,
+   "distinct_actions_per_session_median_ge5": 4.0,
+   "error_share_per_session_median_ge5": 0.75,
+   "early_out_share": 1.0,
+   "first_out_index_median": 0.0,
+   "stay_share": 0.0,
+   "stay_events_q": null,
+   "stay_actions": [],
+   "stay_duration_h_median": null,
+   "first_action": [
+    [
+     "s3:ListBuckets",
+     65
+    ],
+    [
+     "sts:GetCallerIdentity",
+     31
+    ],
+    [
+     "iam:GetUser",
+     4
+    ],
+    [
+     "ec2:DescribeInstances",
+     3
+    ],
+    [
+     "iam:GetAccountAuthorizationDetails",
+     2
+    ],
+    [
+     "glue:GetCatalogImportStatus",
+     2
+    ]
+   ],
+   "top_errors": [
+    [
+     "AccessDenied",
+     1944
+    ],
+    [
+     "Client.UnauthorizedOperation",
+     354
+    ],
+    [
+     "ValidationException",
+     30
+    ],
+    [
+     "ForbiddenException",
+     15
+    ]
+   ],
+   "top_allowed_actions": [
+    [
+     "sts:GetCallerIdentity",
+     169
+    ],
+    [
+     "dynamodb:DescribeEndpoints",
+     3
+    ],
+    [
+     "elasticbeanstalk:ListAvailableSolutionStacks",
+     2
+    ],
+    [
+     "route53:GetCheckerIpRanges",
+     2
+    ]
+   ],
+   "sessions_all_events_stay": 0.06779661016949153,
+   "years": {
+    "2019": 228,
+    "2020": 2309
+   }
+  }
+ },
+ "B": [
+  {
+   "name": "AWSAccount_",
+   "n": 1125,
+   "active_days": 47,
+   "span_days": 53.22549768518518,
+   "n_test": 225,
+   "new_action_share": 0.0,
+   "new_pair_share": 0.0,
+   "actions": 20,
+   "freq_action": "GetBucketLocation",
+   "freq_share": 0.0811111111111111,
+   "type": "unknown"
+  },
+  {
+   "name": "AWSAccount_372138444324",
+   "n": 371,
+   "active_days": 2,
+   "span_days": 13.37429398148148,
+   "n_test": 75,
+   "new_action_share": 0.0,
+   "new_pair_share": 0.0,
+   "actions": 7,
+   "freq_action": "GetBucketPolicy",
+   "freq_share": 0.14527027027027026,
+   "type": "no baseline"
+  },
+  {
+   "name": "AWSAccount_AIDAS6VXHZ3PBMIBVP1P2",
+   "n": 241,
+   "active_days": 11,
+   "span_days": 9.954537037037037,
+   "n_test": 49,
+   "new_action_share": 0.0,
+   "new_pair_share": 0.0,
+   "actions": 1,
+   "freq_action": "AssumeRole",
+   "freq_share": 1.0,
+   "type": "no baseline"
+  },
+  {
+   "name": "AWSAccount_null",
+   "n": 603,
+   "active_days": 136,
+   "span_days": 180.1960648148148,
+   "n_test": 121,
+   "new_action_share": 0.0,
+   "new_pair_share": 0.0,
+   "actions": 2,
+   "freq_action": "SharedSnapshotVolumeCreated",
+   "freq_share": 0.91701244813278,
+   "level": 1.0,
+   "k_30d": 11.0,
+   "type": "event-driven"
+  },
+  {
+   "name": "AWSServiceRoleForSupport",
+   "n": 114,
+   "active_days": 3,
+   "span_days": 40.05491898148148,
+   "n_test": 23,
+   "new_action_share": 0.0,
+   "new_pair_share": 0.0,
+   "actions": 5,
+   "freq_action": "DescribeInstances",
+   "freq_share": 0.8241758241758241,
+   "type": "no baseline"
+  },
+  {
+   "name": "Cloudsploit",
+   "n": 568,
+   "active_days": 1,
+   "span_days": 0.002534722222222222,
+   "n_test": 114,
+   "new_action_share": 0.0,
+   "new_pair_share": 0.0,
+   "actions": 34,
+   "freq_action": "DescribeConfigurationRecorderStatus",
+   "freq_share": 0.05726872246696035,
+   "type": "no baseline"
+  },
+  {
+   "name": "Level6__2",
+   "n": 4190,
+   "active_days": 1143,
+   "span_days": 1318.6023958333333,
+   "n_test": 838,
+   "new_action_share": 0.0,
+   "new_pair_share": 0.0,
+   "actions": 2,
+   "freq_action": "CreateLogStream",
+   "freq_share": 0.9997016706443914,
+   "level": 1.0,
+   "k_30d": 6.0,
+   "type": "periodic"
+  },
+  {
+   "name": "SecurityMokey",
+   "n": 4522,
+   "active_days": 2,
+   "span_days": 0.7014583333333333,
+   "n_test": 905,
+   "new_action_share": 0.0,
+   "new_pair_share": 0.0,
+   "actions": 1,
+   "freq_action": "AssumeRole",
+   "freq_share": 1.0,
+   "type": "no baseline"
+  },
+  {
+   "name": "SecurityMonkey",
+   "n": 16347,
+   "active_days": 2,
+   "span_days": 0.7004282407407407,
+   "n_test": 3270,
+   "new_action_share": 0.0,
+   "new_pair_share": 0.0,
+   "actions": 74,
+   "freq_action": "ListEntitiesForPolicy",
+   "freq_share": 0.1752695572378986,
+   "type": "no baseline"
+  },
+  {
+   "name": "SummitRouteAudit",
+   "n": 839,
+   "active_days": 5,
+   "span_days": 460.10475694444443,
+   "n_test": 168,
+   "new_action_share": 0.8452380952380952,
+   "new_pair_share": 0.8452380952380952,
+   "actions": 78,
+   "freq_action": "DescribeLoadBalancers",
+   "freq_share": 0.044709388971684055,
+   "type": "no baseline"
+  },
+  {
+   "name": "arn_aws_iam__811596193553_root",
+   "n": 10997,
+   "active_days": 70,
+   "span_days": 1332.9413425925925,
+   "n_test": 2200,
+   "new_action_share": 0.1690909090909091,
+   "new_pair_share": 0.26181818181818184,
+   "actions": 266,
+   "freq_action": "GetStages",
+   "freq_share": 0.0551324315107423,
+   "type": "unknown"
+  },
+  {
+   "name": "aws_ec2-instance",
+   "n": 2611,
+   "active_days": 88,
+   "span_days": 590.1854050925926,
+   "n_test": 523,
+   "new_action_share": 0.06118546845124283,
+   "new_pair_share": 0.07839388145315487,
+   "actions": 633,
+   "freq_action": "ListBuckets",
+   "freq_share": 0.09195402298850575,
+   "level": 2.0,
+   "k_30d": 3.0,
+   "type": "periodic"
+  },
+  {
+   "name": "backup",
+   "n": 915834,
+   "active_days": 1220,
+   "span_days": 1332.991875,
+   "n_test": 183167,
+   "new_action_share": 0.04429291302472607,
+   "new_pair_share": 0.20397233126054365,
+   "actions": 1041,
+   "freq_action": "RunInstances",
+   "freq_share": 0.7784505102590945,
+   "level": 360.0,
+   "k_30d": 2.0,
+   "type": "periodic"
+  },
+  {
+   "name": "config-role-us-west-2",
+   "n": 360,
+   "active_days": 3,
+   "span_days": 773.9331597222222,
+   "n_test": 72,
+   "new_action_share": 0.1111111111111111,
+   "new_pair_share": 0.1111111111111111,
+   "actions": 48,
+   "freq_action": "GetBucketLocation",
+   "freq_share": 0.0798611111111111,
+   "type": "no baseline"
+  },
+  {
+   "name": "flaws",
+   "n": 17208,
+   "active_days": 471,
+   "span_days": 1315.5734837962964,
+   "n_test": 3442,
+   "new_action_share": 0.028181289947704823,
+   "new_pair_share": 0.031958163858221963,
+   "actions": 726,
+   "freq_action": "ListBuckets",
+   "freq_share": 0.0667586808077873,
+   "level": 1.0,
+   "k_30d": 4.0,
+   "type": "periodic"
+  },
+  {
+   "name": "level6",
+   "n": 905082,
+   "active_days": 897,
+   "span_days": 1318.6521527777777,
+   "n_test": 181017,
+   "new_action_share": 0.00707668340542601,
+   "new_pair_share": 0.021622278570521,
+   "actions": 910,
+   "freq_action": "RunInstances",
+   "freq_share": 0.7869528288206169,
+   "level": 9016.0,
+   "k_30d": 1.0,
+   "type": "periodic"
+  },
+  {
+   "name": "piper",
+   "n": 143,
+   "active_days": 7,
+   "span_days": 505.46774305555556,
+   "n_test": 29,
+   "new_action_share": 0.41379310344827586,
+   "new_pair_share": 0.6206896551724138,
+   "actions": 38,
+   "freq_action": "ListAccessKeys",
+   "freq_share": 0.11403508771929824,
+   "type": "no baseline"
+  },
+  {
+   "name": "service_config-multiaccountsetup.amazonaws.c",
+   "n": 210,
+   "active_days": 205,
+   "span_days": 452.73645833333336,
+   "n_test": 42,
+   "new_action_share": 0.0,
+   "new_pair_share": 0.0,
+   "actions": 1,
+   "freq_action": "AssumeRole",
+   "freq_share": 1.0,
+   "level": 1.0,
+   "k_30d": 2.0,
+   "type": "periodic"
+  },
+  {
+   "name": "service_config.amazonaws.com",
+   "n": 7599,
+   "active_days": 1198,
+   "span_days": 1227.1543055555555,
+   "n_test": 1520,
+   "new_action_share": 0.0,
+   "new_pair_share": 0.0,
+   "actions": 1,
+   "freq_action": "AssumeRole",
+   "freq_share": 1.0,
+   "level": 1.0,
+   "k_30d": 6.0,
+   "type": "periodic"
+  },
+  {
+   "name": "service_ec2.amazonaws.com",
+   "n": 44315,
+   "active_days": 1302,
+   "span_days": 1322.6588657407408,
+   "n_test": 8863,
+   "new_action_share": 0.0,
+   "new_pair_share": 0.0,
+   "actions": 1,
+   "freq_action": "AssumeRole",
+   "freq_share": 1.0,
+   "level": 1.0,
+   "k_30d": 3.0,
+   "type": "periodic"
+  },
+  {
+   "name": "service_lambda.amazonaws.com",
+   "n": 5338,
+   "active_days": 1127,
+   "span_days": 1322.4466319444443,
+   "n_test": 1068,
+   "new_action_share": 0.0,
+   "new_pair_share": 0.0,
+   "actions": 1,
+   "freq_action": "AssumeRole",
+   "freq_share": 1.0,
+   "level": 2.0,
+   "k_30d": 6.0,
+   "type": "periodic"
+  },
+  {
+   "name": "service_support.amazonaws.com",
+   "n": 120,
+   "active_days": 3,
+   "span_days": 40.05491898148148,
+   "n_test": 24,
+   "new_action_share": 0.0,
+   "new_pair_share": 0.0,
+   "actions": 1,
+   "freq_action": "AssumeRole",
+   "freq_share": 1.0,
+   "type": "no baseline"
+  }
+ ]
+}

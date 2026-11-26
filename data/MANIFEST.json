@@ -1,0 +1,1278 @@
+{
+ "dataset": "NHI CloudTrail anomaly-detection dataset (de-identified)",
+ "deidentification": {
+  "method": "deterministic pseudonymisation; opaque salted tokens for free resource/payload string values; ARNs parsed (account+region mapped, resource tokenised); fixed-offset time shift (whole weeks) preserving IET / weekday / time-of-day; region -> region-N.",
+  "nhi_count": 29,
+  "note": "The re-identification map is NOT included and is held privately. Public AWS API/service/error names and generic request-parameter keys are retained verbatim."
+ },
+ "files": [
+  {
+   "path": "LICENSE",
+   "bytes": 685,
+   "sha256": "48d28ba770ba6480589d34af1752088ebc08b4d2c948c80d753a4202b673b048"
+  },
+  {
+   "path": "README.md",
+   "bytes": 9171,
+   "sha256": "54d4dd1bddb78b862eccc7618a8fad0c53c6f362b59a015edf7f3db44f1354e1"
+  },
+  {
+   "path": "attacks/synthesized_attacks_brate_proto.json",
+   "bytes": 301492,
+   "sha256": "8f4874549684714a3a5eb9a5860376469033bba2ce0eab8a3933ed38650a0ea6"
+  },
+  {
+   "path": "attacks/synthesized_attacks_pay_struct.json",
+   "bytes": 353158,
+   "sha256": "77fccaa8da031c0f3ca8c8972fc4a15c4e01407fba94c79b439581ef3ee7703f"
+  },
+  {
+   "path": "attacks/synthesized_attacks_sparse.json",
+   "bytes": 99115,
+   "sha256": "a7783ebad2b1b71848be0a7a3bc38ca1a6e4a8b2301693dbd04dcbc9d66f2437"
+  },
+  {
+   "path": "attacks/synthesized_attacks_v5.json",
+   "bytes": 1533427,
+   "sha256": "0e04704dfea75384f6ac2dd31ade75c6d704c3f5186c97ecc62891599db9b6cd"
+  },
+  {
+   "path": "attacks/synthesized_attacks_v7.json",
+   "bytes": 992961,
+   "sha256": "b7a33c09f1cda7b61419a3513b0097f3a897f88deba8594f7a763b28d06d71c8"
+  },
+  {
+   "path": "attacks/synthesized_attacks_v7_familiar.json",
+   "bytes": 994119,
+   "sha256": "8ed847a2851aec6d59969c94796bd715f7e6b3eb47bc3d5f4e3734cd88d68b70"
+  },
+  {
+   "path": "attacks/synthesized_attacks_v7_familiar.report.json",
+   "bytes": 2132,
+   "sha256": "8f6594cc4414ada0c3fa81faf660bc08a53357a2edd6f3eed3e63757353d49a9"
+  },
+  {
+   "path": "attacks/synthesized_cohort_sweep.json",
+   "bytes": 1035864,
+   "sha256": "88c81c77f5cdd91d49af65251e71f0c323fc830ed6144a4984e77509257314cf"
+  },
+  {
+   "path": "baseline_scores/cont/airtag_seed42_cont.json",
+   "bytes": 11343180,
+   "sha256": "a5a601e5027969a8c631c9fde4c8c4fe2906fe3336f7b6e9616033ece3bebf66"
+  },
+  {
+   "path": "baseline_scores/cont/airtag_seed43_cont.json",
+   "bytes": 11295977,
+   "sha256": "c448d87347a5d583b33ab1d4ae82c61d3b64b0bee690cb4db3d71f9831f352e5"
+  },
+  {
+   "path": "baseline_scores/cont/airtag_seed44_cont.json",
+   "bytes": 11442311,
+   "sha256": "13ffc35496c64e67ba5d779bd6a4e355a1b688c0d3cfbb1efbdd463adcf5fac3"
+  },
+  {
+   "path": "baseline_scores/cont/airtag_seed45_cont.json",
+   "bytes": 11204656,
+   "sha256": "c8b9c03ec41b1802f91a1b2374d89da7002d8937fc51b566f708377ccb65fa2c"
+  },
+  {
+   "path": "baseline_scores/cont/airtag_seed46_cont.json",
+   "bytes": 11443644,
+   "sha256": "e7f902c634becb6d245dcc35fe00e3f6edd3589c3a31911a402dec1b3f28eaa0"
+  },
+  {
+   "path": "baseline_scores/cont/deepcase_seed42_cont.json",
+   "bytes": 10659374,
+   "sha256": "23bf2bf6242bec768c75c502e74c0faa981f6c461876d946bfacb9f47608612d"
+  },
+  {
+   "path": "baseline_scores/cont/deepcase_seed43_cont.json",
+   "bytes": 10662066,
+   "sha256": "bb42a47727d46ecf064b1312d7b641fde7a38ae85161bbbef1a70bf4bf75b6f1"
+  },
+  {
+   "path": "baseline_scores/cont/deepcase_seed44_cont.json",
+   "bytes": 10652484,
+   "sha256": "b2fbe8c0be3f513657e7e5d3a5466876b80129679ff1c47f01a3359d4949f3a7"
+  },
+  {
+   "path": "baseline_scores/cont/deepcase_seed45_cont.json",
+   "bytes": 10656720,
+   "sha256": "7960ee42326ec3b4e5c537c34a256f9449328fd4da80405a1d5d929f0f693744"
+  },
+  {
+   "path": "baseline_scores/cont/deepcase_seed46_cont.json",
+   "bytes": 10529589,
+   "sha256": "8c7320d7eb57c136cdeeb0ba311efe45588d4a85823db5fbf82fea7aa6cf1141"
+  },
+  {
+   "path": "baseline_scores/cont/manifest.json",
+   "bytes": 2112,
+   "sha256": "aa66211c234508bb27be63c779406f7b5c9b27714442c240d3849b133ed91b43"
+  },
+  {
+   "path": "baseline_scores/cont/tpp3s_seed42_cont.json",
+   "bytes": 10970069,
+   "sha256": "7480f4f2ec169a29b04e0d682244e5131ad847e0ac97c624b00e0c25955a9ae7"
+  },
+  {
+   "path": "baseline_scores/cont/tpp3s_seed43_cont.json",
+   "bytes": 10925283,
+   "sha256": "06259e2feb9bf0982863836cad018030f43ead32fabd795847fef2c91eb1faf9"
+  },
+  {
+   "path": "baseline_scores/cont/tpp3s_seed44_cont.json",
+   "bytes": 10976433,
+   "sha256": "fe65afc7e990fae69a8506341ea2195b40ca3fdb31d959763d49effcd77df666"
+  },
+  {
+   "path": "baseline_scores/cont/tpp3s_seed45_cont.json",
+   "bytes": 10940379,
+   "sha256": "2fcc55a197ac3a4392bf65eb0b7541e0aa49000feb44a88aa5836c61b33416fe"
+  },
+  {
+   "path": "baseline_scores/cont/tpp3s_seed46_cont.json",
+   "bytes": 10905346,
+   "sha256": "881abbfa29dd1ccf65357700fffb52d47f09a8dcdc38364d039582c4f4c1681d"
+  },
+  {
+   "path": "baseline_scores/wr_table/base/airtag_seed42_pay_struct.json",
+   "bytes": 1044841,
+   "sha256": "0f3f4ec9429a516223abd91767e5949d82c6843436024e37b6ca610918eceb29"
+  },
+  {
+   "path": "baseline_scores/wr_table/base/airtag_seed42_v5.json",
+   "bytes": 4483711,
+   "sha256": "f7b4e6b98ac380d40b0a8ab81e815c3dce720fe9613ce41a359830f612e1ed92"
+  },
+  {
+   "path": "baseline_scores/wr_table/base/airtag_seed42_v7.json",
+   "bytes": 4440122,
+   "sha256": "dab267cae334e6d36e093ff4b55baafbefbe50625d8af76dab42b0df2345679f"
+  },
+  {
+   "path": "baseline_scores/wr_table/base/airtag_seed43_pay_struct.json",
+   "bytes": 1045007,
+   "sha256": "e65ee028bd884cfbbbd2f99e8c07ba6f254cfdf9378d0575b2a6efcbd2249b07"
+  },
+  {
+   "path": "baseline_scores/wr_table/base/airtag_seed43_v5.json",
+   "bytes": 4486794,
+   "sha256": "23607dc4757fb476b864cd50f617750800ac8ea3ca6ef6d0c17a3ff5a691c083"
+  },
+  {
+   "path": "baseline_scores/wr_table/base/airtag_seed43_v7.json",
+   "bytes": 4435434,
+   "sha256": "55416dd66267ce65a83229c6d593033573091d4ebb4f697ba78a9eabc381e077"
+  },
+  {
+   "path": "baseline_scores/wr_table/base/airtag_seed44_pay_struct.json",
+   "bytes": 1053315,
+   "sha256": "656f7e49de0b2bee0913c5d46e5d3ebbae2584fb641bfc45c99a84104c654db7"
+  },
+  {
+   "path": "baseline_scores/wr_table/base/airtag_seed44_v5.json",
+   "bytes": 4486268,
+   "sha256": "2d95561f5f4c5bf40c4c7b49a1e19c667e4bab90a3ea145263c01ec31c641a99"
+  },
+  {
+   "path": "baseline_scores/wr_table/base/airtag_seed44_v7.json",
+   "bytes": 4439129,
+   "sha256": "746acf0a873498aecf9341a49634876dd3667891ef55655f96f1430cc816d65b"
+  },
+  {
+   "path": "baseline_scores/wr_table/base/airtag_seed45_pay_struct.json",
+   "bytes": 1036474,
+   "sha256": "53c7b8619f6e2b9a118375fd018d709c77b7792e96c37700a32c60a82d589596"
+  },
+  {
+   "path": "baseline_scores/wr_table/base/airtag_seed45_v5.json",
+   "bytes": 4452288,
+   "sha256": "eb7ab94e1cba46e45007c37d2ed24697127ea8edea26bb70e32dd21f4a39440a"
+  },
+  {
+   "path": "baseline_scores/wr_table/base/airtag_seed45_v7.json",
+   "bytes": 4401667,
+   "sha256": "668b5debd05ee40b6d1251e150bea1d3c2981386ed7b1725c8aa7751e2eb469a"
+  },
+  {
+   "path": "baseline_scores/wr_table/base/airtag_seed46_pay_struct.json",
+   "bytes": 1056577,
+   "sha256": "425b093c3943b2d8b9bd8a32fc5af23d32fca294f8bc7593ac8c1e8e607d06e2"
+  },
+  {
+   "path": "baseline_scores/wr_table/base/airtag_seed46_v5.json",
+   "bytes": 4502172,
+   "sha256": "a5e17a62eba5f49268825d57319f0ec0d59bdc408860e53d846a4d0b1836f7c5"
+  },
+  {
+   "path": "baseline_scores/wr_table/base/airtag_seed46_v7.json",
+   "bytes": 4452679,
+   "sha256": "96f4da34a9411fe3a267c6871978d5f3269f3899b18aabad755df471472f9754"
+  },
+  {
+   "path": "baseline_scores/wr_table/base/deepcase_seed42_pay_struct.json",
+   "bytes": 957986,
+   "sha256": "5ed1d80c2ee3825a75fc515f11edaeda444a555a964ec64f1a9f162ec3a06816"
+  },
+  {
+   "path": "baseline_scores/wr_table/base/deepcase_seed42_v5.json",
+   "bytes": 4299401,
+   "sha256": "b0fa20f125419c4d8d92602e78de4ebde1fcc43151340a4dfe6aee0d65b9d01e"
+  },
+  {
+   "path": "baseline_scores/wr_table/base/deepcase_seed42_v7.json",
+   "bytes": 4249761,
+   "sha256": "84d6337fd73804cdda8ca106314fa3d43dca3027633f1c63b6c900109edf85c1"
+  },
+  {
+   "path": "baseline_scores/wr_table/base/deepcase_seed43_pay_struct.json",
+   "bytes": 958427,
+   "sha256": "45d29d672eea2b05019d5b73b1d028e592b03dd3e4db8110f88d9e9b73c6c5c6"
+  },
+  {
+   "path": "baseline_scores/wr_table/base/deepcase_seed43_v5.json",
+   "bytes": 4303988,
+   "sha256": "17a2d541f23a87ab0de09a3c2b5a6de5f73ef6918b4d74e93ba262888a5ce55e"
+  },
+  {
+   "path": "baseline_scores/wr_table/base/deepcase_seed43_v7.json",
+   "bytes": 4258584,
+   "sha256": "ee94eb5138ec604b9fe403f97bd9adf75e993272c660c8032abfbf07e7c11938"
+  },
+  {
+   "path": "baseline_scores/wr_table/base/deepcase_seed44_pay_struct.json",
+   "bytes": 953866,
+   "sha256": "49b76557296a1c05d0a57275f626b0eed5f2911c8682ba379128a9acbf32fb81"
+  },
+  {
+   "path": "baseline_scores/wr_table/base/deepcase_seed44_v5.json",
+   "bytes": 4283262,
+   "sha256": "fd5e6fd4bae08be1e537276dca27cc2319e5a6008589e70b139b7a656b242fa5"
+  },
+  {
+   "path": "baseline_scores/wr_table/base/deepcase_seed44_v7.json",
+   "bytes": 4240824,
+   "sha256": "8036ec90f2b7436e5e0670403d36b6943dec4418a7eac8683243b483ce741a50"
+  },
+  {
+   "path": "baseline_scores/wr_table/base/deepcase_seed45_pay_struct.json",
+   "bytes": 954417,
+   "sha256": "afe4608dffb4029ad2908f77449ab407787e5cad54e3020ce740723bb2154968"
+  },
+  {
+   "path": "baseline_scores/wr_table/base/deepcase_seed45_v5.json",
+   "bytes": 4288785,
+   "sha256": "b87bf67008cb5d3c8691bcc83fa81ef3f51b89a137ff06269b27fe99bd09d492"
+  },
+  {
+   "path": "baseline_scores/wr_table/base/deepcase_seed45_v7.json",
+   "bytes": 4237725,
+   "sha256": "a5edfb8446d6bcccc0a2782ba645b8298c49c4d92ce9edd552148fabda4c3490"
+  },
+  {
+   "path": "baseline_scores/wr_table/base/deepcase_seed46_pay_struct.json",
+   "bytes": 947383,
+   "sha256": "4f49f6cf7c4a86b9c47f441709af3c668c788f0daa75a3017b82b1ca5499f70c"
+  },
+  {
+   "path": "baseline_scores/wr_table/base/deepcase_seed46_v5.json",
+   "bytes": 4287401,
+   "sha256": "d0d6b8816b0322736c5671b3f9f31a7df6e0fde3b9fd7d42dbd2901b7ffe979a"
+  },
+  {
+   "path": "baseline_scores/wr_table/base/deepcase_seed46_v7.json",
+   "bytes": 4238087,
+   "sha256": "e160b2184ec231bbd6ed80856b36e69a8986d28e71470e9a60023eddf2950f31"
+  },
+  {
+   "path": "baseline_scores/wr_table/base/tpp3s_seed42_pay_struct.json",
+   "bytes": 987716,
+   "sha256": "455bea5a5b3aae47cb61e6fd3e70ff97c49a05bf9a6f34fb85aa86021fd75d9f"
+  },
+  {
+   "path": "baseline_scores/wr_table/base/tpp3s_seed42_v5_with_raw.json",
+   "bytes": 4422928,
+   "sha256": "8e1ce1faea9f60c83510ce83c7872d582a39a812c46d7ef4a93cdb8d1795e034"
+  },
+  {
+   "path": "baseline_scores/wr_table/base/tpp3s_seed42_v7.json",
+   "bytes": 4350511,
+   "sha256": "5bdc5ac556b1e58606607002e670c301b432970a239ed7016280e3603cde1b66"
+  },
+  {
+   "path": "baseline_scores/wr_table/base/tpp3s_seed43_pay_struct.json",
+   "bytes": 987438,
+   "sha256": "7366f5ed354d5493d25c682a82a9e928e7c1c55442a0138feac10836a280a44c"
+  },
+  {
+   "path": "baseline_scores/wr_table/base/tpp3s_seed43_v5_with_raw.json",
+   "bytes": 4418026,
+   "sha256": "d1ce77dfe2f7bed1502b7201f471e2db095b8e0777d4df9e217b3c9c83e6c10a"
+  },
+  {
+   "path": "baseline_scores/wr_table/base/tpp3s_seed43_v7.json",
+   "bytes": 4351512,
+   "sha256": "3315044a10aca06eaa3866824d3c2d398c4463f0454a61498ec2504312cbb2f5"
+  },
+  {
+   "path": "baseline_scores/wr_table/base/tpp3s_seed44_pay_struct.json",
+   "bytes": 991187,
+   "sha256": "d311ebed2b944e3e8af2fd820f880ef469902dfe34b32926be86cd745fa1e640"
+  },
+  {
+   "path": "baseline_scores/wr_table/base/tpp3s_seed44_v5_with_raw.json",
+   "bytes": 4423796,
+   "sha256": "8ab674f330d0f0c8c6b3401f3db19302ec54cb6b1ef4c372c05e7fe750162fc9"
+  },
+  {
+   "path": "baseline_scores/wr_table/base/tpp3s_seed44_v7.json",
+   "bytes": 4363093,
+   "sha256": "950b7684954a8bdc7053cd597deb399335b85fa565d180ca922e237b3b2fcd20"
+  },
+  {
+   "path": "baseline_scores/wr_table/base/tpp3s_seed45_pay_struct.json",
+   "bytes": 980502,
+   "sha256": "866ed4f6e36da12bf5ee0900e8bb09cfe110be14cc5eb3e11706e2c189ead772"
+  },
+  {
+   "path": "baseline_scores/wr_table/base/tpp3s_seed45_v5_with_raw.json",
+   "bytes": 4414402,
+   "sha256": "ef5002654f6c6cead3703e0d6d21b0afc767a8e2226dec3ec841170d966c6511"
+  },
+  {
+   "path": "baseline_scores/wr_table/base/tpp3s_seed45_v7.json",
+   "bytes": 4348633,
+   "sha256": "2e2e4c732a83daedb6aa52aee61fc6550ac2355e8301bb6eff8250e56bfe7ef6"
+  },
+  {
+   "path": "baseline_scores/wr_table/base/tpp3s_seed46_pay_struct.json",
+   "bytes": 986126,
+   "sha256": "071e04e05313e7e776d8386904f7a8c82e4fc2e02cdf9b1f076f1e1e7d05b839"
+  },
+  {
+   "path": "baseline_scores/wr_table/base/tpp3s_seed46_v5_with_raw.json",
+   "bytes": 4419572,
+   "sha256": "75c55a4b0d2e8e1da6528bd58ea25b7e13f1f624957ccae89ff82d59ec8135b2"
+  },
+  {
+   "path": "baseline_scores/wr_table/base/tpp3s_seed46_v7.json",
+   "bytes": 4350173,
+   "sha256": "e6a0f19fde56da8986054c17852db0e7ed14b4b918cb7e5ff815355d80edb0f9"
+  },
+  {
+   "path": "baseline_scores/wr_table/ours_lite.json",
+   "bytes": 4383,
+   "sha256": "5284333ccca330a6a9413f09a744b074ff7198e2eca7f19e96625f266abaa1b7"
+  },
+  {
+   "path": "events/events_all_coldstart-lambda-role.jsonl",
+   "bytes": 610207,
+   "sha256": "37ed186a9fe6af4ddd875bbe6ddff2df29dcf3e6276c948f21eddd0773c4f99b",
+   "records": 2557
+  },
+  {
+   "path": "events/events_all_eks-auto-cluster-role.jsonl",
+   "bytes": 1253746,
+   "sha256": "f2864bc525be2f19d5e4fc83229391d3bf50dc386be86bc16efdac892dab58ec",
+   "records": 1807
+  },
+  {
+   "path": "events/events_all_eks-auto-node-role.jsonl",
+   "bytes": 66676,
+   "sha256": "336fa2cea723bd2c1ecf5915a1b371a9a40649076c76cd05b0c63b344cb13976",
+   "records": 562
+  },
+  {
+   "path": "events/events_all_eks-cluster-role-dev.jsonl",
+   "bytes": 44247,
+   "sha256": "f78bb7d3600535188620ee4b3ad4c5fba8bb555216e33e2b2ddf2429fbc2360e",
+   "records": 212
+  },
+  {
+   "path": "events/events_all_eks-node-role-dev.jsonl",
+   "bytes": 24594,
+   "sha256": "cdb4f76826cc85dd5c5c5c2b036860305d81314c3544cf9fe45e1fffb487f331",
+   "records": 101
+  },
+  {
+   "path": "events/events_all_marketplace-ami-role.jsonl",
+   "bytes": 12740,
+   "sha256": "071e5bad600f9ecec491a6ea4f3bb88da6b0f5f02b53ca75a9108a1d70d99584",
+   "records": 56
+  },
+  {
+   "path": "events/events_all_service-role-eksNodegroup.jsonl",
+   "bytes": 33823,
+   "sha256": "cae21e8668080bca36d3c9a7a8a30e06ad651787315c6ff8ae96ff405b255782",
+   "records": 145
+  },
+  {
+   "path": "events/events_test_admin-sso-role.jsonl",
+   "bytes": 139890837,
+   "sha256": "67fc3e6400cf787830e6d79562ae75dd2a57eeb145a6ae027ba31a15f113638a",
+   "records": 512767
+  },
+  {
+   "path": "events/events_test_analytics-lambda-role.jsonl",
+   "bytes": 2140940,
+   "sha256": "844d5182a3dcb1ef197b318c0003510cea7f21c00996f07ada55d4d1d4b0f44b",
+   "records": 8950
+  },
+  {
+   "path": "events/events_test_apigw-logs-role.jsonl",
+   "bytes": 1818,
+   "sha256": "c2f3bce94e6c0d7fdc9467472b39c49bbb71c6028416e113923247d11ce8c3ef",
+   "records": 9
+  },
+  {
+   "path": "events/events_test_app-platform-role.jsonl",
+   "bytes": 133644874,
+   "sha256": "2c7aafd0fdfeb0fab9f3bb9483f12bd1f2236b21fe6a57b2213477a4f25b86fc",
+   "records": 783232
+  },
+  {
+   "path": "events/events_test_backend-codedeploy-role.jsonl",
+   "bytes": 7912,
+   "sha256": "362e42bc90a225ec522826e7651336569833d0c4412362a3ff2afc8d1e1dc9b6",
+   "records": 31
+  },
+  {
+   "path": "events/events_test_ec2-instance-role.jsonl",
+   "bytes": 1944,
+   "sha256": "d70dc9a247da1cbfdfecb5d327c36684bf5cdb1b3caeb6bda6ccfa64b71f6956",
+   "records": 9
+  },
+  {
+   "path": "events/events_test_ecs-task-exec-role.jsonl",
+   "bytes": 8110338,
+   "sha256": "f1daca0e106b902d3db3c829535aa089ef521efc8233f4bd6bc46b25e0b92d70",
+   "records": 27987
+  },
+  {
+   "path": "events/events_test_logproc-lambda-role.jsonl",
+   "bytes": 365965,
+   "sha256": "f4cec21f34a250dceb808d19453dc82223ddca30a67b4eee916c4a9112a20550",
+   "records": 1530
+  },
+  {
+   "path": "events/events_test_marketplace-lambda-role.jsonl",
+   "bytes": 5334102,
+   "sha256": "e67baeefe0e8632091edf0c27d428fee067c0b22c8847b631476891ad2c97039",
+   "records": 19834
+  },
+  {
+   "path": "events/events_test_marketplace-resolve-role-1.jsonl",
+   "bytes": 2013,
+   "sha256": "d798af86155c6a5dc1193fe9d8de90cdca5d8ce71332e3e786e42efb4d65f7bf",
+   "records": 9
+  },
+  {
+   "path": "events/events_test_marketplace-resolve-role-test.jsonl",
+   "bytes": 6991,
+   "sha256": "9e54da1eeaf9561fa2bf9f808ff031717777ba55ed25e6ee027fe9b207555007",
+   "records": 31
+  },
+  {
+   "path": "events/events_test_monitoring-role-rds.jsonl",
+   "bytes": 4634,
+   "sha256": "ed815cdb486d49351b46cae1ba660a9d55153e147d6352c30f43ffc157cf09e8",
+   "records": 23
+  },
+  {
+   "path": "events/events_test_secaudit-admin.jsonl",
+   "bytes": 229478,
+   "sha256": "9946462e61bb043e7d0ceb5baa53c919ece7bc9d6eb601754d64e523225f11da",
+   "records": 781
+  },
+  {
+   "path": "events/events_test_secaudit-role-b.jsonl",
+   "bytes": 318999,
+   "sha256": "e95a059349a7610d91027a8bc31511ef798d82536a873fa6cd0af63e76280f8a",
+   "records": 1645
+  },
+  {
+   "path": "events/events_test_secaudit-role.jsonl",
+   "bytes": 857356,
+   "sha256": "b7e4ac7cd439de27e5a645a382bde57d763d153ba133571cb281342c4b55247f",
+   "records": 2087
+  },
+  {
+   "path": "events/events_test_service-role-autoscaling.jsonl",
+   "bytes": 1275816,
+   "sha256": "7228330ab313a38e5b90d4fb9604637ceeb034090a7a9645edee299bd7c8dc50",
+   "records": 2802
+  },
+  {
+   "path": "events/events_test_service-role-devopsguru.jsonl",
+   "bytes": 545488,
+   "sha256": "b305a877fad4f4f897b968adf0a1d33f5b75fa7fb6155640c44fa0d8332470c3",
+   "records": 2472
+  },
+  {
+   "path": "events/events_test_service-role-ecs.jsonl",
+   "bytes": 102018653,
+   "sha256": "c65fe23830ff188403886c0a1aae910f7045850b39197503d08c36150052617d",
+   "records": 348464
+  },
+  {
+   "path": "events/events_test_service-role-eks.jsonl",
+   "bytes": 1794617,
+   "sha256": "5c3ba3a9a41f89abc56cf0c51bfcff1ef0661818f6aa747deef41df6813c0d29",
+   "records": 6049
+  },
+  {
+   "path": "events/events_test_service-role-elb.jsonl",
+   "bytes": 10344,
+   "sha256": "c9cae6c85176d2a636cc3c166f5f086a57ff1eb102b83835b5f4078ff595aaef",
+   "records": 53
+  },
+  {
+   "path": "events/events_test_service-role-rds.jsonl",
+   "bytes": 871,
+   "sha256": "6c1529f7da6bff3cc779e909de35729ec50af6d30eb77cd41f41e12dac538bb1",
+   "records": 4
+  },
+  {
+   "path": "events/events_test_service-role-sso.jsonl",
+   "bytes": 2441,
+   "sha256": "81b8fc5ac2c03c537fea45776aea4a57cc4149111ba5759b4e91d4fd3af68222",
+   "records": 15
+  },
+  {
+   "path": "events/events_train_admin-sso-role.jsonl",
+   "bytes": 63702248,
+   "sha256": "237f7a4a7754b0fa4500e7abb923c8183f5feb0f8f04c2469b68f1582c06a009",
+   "records": 155473
+  },
+  {
+   "path": "events/events_train_analytics-lambda-role.jsonl",
+   "bytes": 9514829,
+   "sha256": "8b87e8749152cbb99036a88f6262e59acfd7e3a3b7eb7ad3d54a6d93ee36eb93",
+   "records": 39816
+  },
+  {
+   "path": "events/events_train_apigw-logs-role.jsonl",
+   "bytes": 11670,
+   "sha256": "40a1192c35341fa13eab8e7d39fcd43fa5bca5a070f60b44889faa8ba4df41d5",
+   "records": 58
+  },
+  {
+   "path": "events/events_train_app-platform-role.jsonl",
+   "bytes": 788594079,
+   "sha256": "01df0bce215e300d23e67b84e5858a4b18f560b96f774b42621773ce31abdb0f",
+   "records": 4817372
+  },
+  {
+   "path": "events/events_train_backend-codedeploy-role.jsonl",
+   "bytes": 397725,
+   "sha256": "3f9ddee2b86174b966a9e30b36a80b41ebc0952f5064d1b02d4886cc3e397eef",
+   "records": 1372
+  },
+  {
+   "path": "events/events_train_ec2-instance-role.jsonl",
+   "bytes": 19008,
+   "sha256": "39bdd0642dc2e6f70d2051a2f5d104a5fc4f37ad32af855c917b690d2dc0113d",
+   "records": 88
+  },
+  {
+   "path": "events/events_train_ecs-task-exec-role.jsonl",
+   "bytes": 6347179,
+   "sha256": "7772e3231c46f6f53d10feac2685bf2feadaf6e76929721dd66ae7ed4b3bd5ea",
+   "records": 22402
+  },
+  {
+   "path": "events/events_train_logproc-lambda-role.jsonl",
+   "bytes": 433176,
+   "sha256": "d90168ddda3a2fbd204d54ebad916c9ba324d8a733cc87d082732eaa4fef8d15",
+   "records": 1811
+  },
+  {
+   "path": "events/events_train_marketplace-lambda-role.jsonl",
+   "bytes": 30720,
+   "sha256": "c7facb44db7a95cc56dd0e0795172e2571b41413a671154c62447285239af1f0",
+   "records": 146
+  },
+  {
+   "path": "events/events_train_marketplace-resolve-role-1.jsonl",
+   "bytes": 41359,
+   "sha256": "615ec32929037a1c18a7eccda1172e06f1bc2e2b29f874eaf518d5e970eb5e4d",
+   "records": 186
+  },
+  {
+   "path": "events/events_train_marketplace-resolve-role-test.jsonl",
+   "bytes": 20310,
+   "sha256": "0a774b2da34ed56f2d2875c5da9d2a835f782918e95c4ae387c642e5cc5d1ac5",
+   "records": 93
+  },
+  {
+   "path": "events/events_train_monitoring-role-rds.jsonl",
+   "bytes": 26056,
+   "sha256": "fe6c8b100806b4fdb5e4337084920b6b8143e0053c502afdacd2255a28e684be",
+   "records": 129
+  },
+  {
+   "path": "events/events_train_secaudit-admin.jsonl",
+   "bytes": 1408931,
+   "sha256": "5287737bd2da9a539a46fde4957d102208daa3e7aef6382cf7879e3d02c34be0",
+   "records": 4927
+  },
+  {
+   "path": "events/events_train_secaudit-role-b.jsonl",
+   "bytes": 37783950,
+   "sha256": "08c686e8354a172b43028a9d4934dd8fa75ba7f452c5206cca354c2d982d0df2",
+   "records": 185715
+  },
+  {
+   "path": "events/events_train_secaudit-role.jsonl",
+   "bytes": 9030881,
+   "sha256": "8c6126b3eb483c3bc00d6b964046581ad34aa57e1717064657d999b001573d07",
+   "records": 22004
+  },
+  {
+   "path": "events/events_train_service-role-autoscaling.jsonl",
+   "bytes": 18615549,
+   "sha256": "689594508a99c8810f6d0fcf3022c9e01654617db0efc3b42304c8aeadec2c9c",
+   "records": 56795
+  },
+  {
+   "path": "events/events_train_service-role-devopsguru.jsonl",
+   "bytes": 3588962,
+   "sha256": "c844aeb4882b2a95f838483d96ad009c617b934dcea3ae0b7f098fd8f36f87a3",
+   "records": 16279
+  },
+  {
+   "path": "events/events_train_service-role-ecs.jsonl",
+   "bytes": 761455136,
+   "sha256": "92872eb7300c398c8091251ba7b34500d898735d571d38a999ab05e8f404c31c",
+   "records": 2635200
+  },
+  {
+   "path": "events/events_train_service-role-eks.jsonl",
+   "bytes": 51096,
+   "sha256": "6cab462840cdcf9baa1b686f0463f04f067fd28214a6d2f434fd46df3906d045",
+   "records": 187
+  },
+  {
+   "path": "events/events_train_service-role-elb.jsonl",
+   "bytes": 64368,
+   "sha256": "732936cc85b2b6c773614531ba487d215d2c30459c6588e23f74e46768cb110a",
+   "records": 284
+  },
+  {
+   "path": "events/events_train_service-role-rds.jsonl",
+   "bytes": 23978,
+   "sha256": "2224a27a2a956427643cd9482076c8b2dad4596a65eb22b65604ecdd8663132d",
+   "records": 101
+  },
+  {
+   "path": "events/events_train_service-role-sso.jsonl",
+   "bytes": 125432,
+   "sha256": "d327339d0d0674073e2d6c6195ccc4837fdcf2c6c0f6a880705f4aef167b562c",
+   "records": 753
+  },
+  {
+   "path": "kinds/kinds_test_admin-sso-role.txt",
+   "bytes": 1025534,
+   "sha256": "888c420eb9cb0e29d765d732593b44a66f36291d0fe016cfb85d3a42b4d8dcb5",
+   "records": 512767
+  },
+  {
+   "path": "kinds/kinds_test_analytics-lambda-role.txt",
+   "bytes": 17900,
+   "sha256": "0405720d5863fb28d44506e3f87f177cd4aa2cbc33054a5745c8ba145559c932",
+   "records": 8950
+  },
+  {
+   "path": "kinds/kinds_test_apigw-logs-role.txt",
+   "bytes": 18,
+   "sha256": "b4bf17ebabe2a82549f499420b145793fb7a36e061c3f35734aaa622ba220fba",
+   "records": 9
+  },
+  {
+   "path": "kinds/kinds_test_app-platform-role.txt",
+   "bytes": 2049993,
+   "sha256": "9964e48f5852ded5df7cc36fb25cde4fdfa5a9362cafa55c872846497ec2d9ac",
+   "records": 783232
+  },
+  {
+   "path": "kinds/kinds_test_backend-codedeploy-role.txt",
+   "bytes": 62,
+   "sha256": "aaddb1baa8d3708835b6319479d9f05585707670eae50b9ed55d103cbbe1de00",
+   "records": 31
+  },
+  {
+   "path": "kinds/kinds_test_ec2-instance-role.txt",
+   "bytes": 18,
+   "sha256": "406b56cb84cb1d73807fef0915cc9f5d6710fd82f78b507c3e5fc616e378b0f4",
+   "records": 9
+  },
+  {
+   "path": "kinds/kinds_test_ecs-task-exec-role.txt",
+   "bytes": 57479,
+   "sha256": "e59128a2c3367f011a885114a7beb9a1b8fc07e500c78fbdb8af5e42e472993a",
+   "records": 27987
+  },
+  {
+   "path": "kinds/kinds_test_logproc-lambda-role.txt",
+   "bytes": 3060,
+   "sha256": "05fc27ffa887243127f09b6844b6b8b13de68dfad67fe8d3eea5c815abadf14b",
+   "records": 1530
+  },
+  {
+   "path": "kinds/kinds_test_marketplace-lambda-role.txt",
+   "bytes": 39668,
+   "sha256": "55bda396947c6760da8389832c84009efdde0dd1105c6c7b6e506c8bea2c2ced",
+   "records": 19834
+  },
+  {
+   "path": "kinds/kinds_test_marketplace-resolve-role-1.txt",
+   "bytes": 18,
+   "sha256": "e1db0064c62497d39b6d1b8b1d8dcc682c71d7d4e3c7207cde997fc775808412",
+   "records": 9
+  },
+  {
+   "path": "kinds/kinds_test_marketplace-resolve-role-test.txt",
+   "bytes": 62,
+   "sha256": "63f3e450037e798f3e40e9db3fe3f48e4d41b62633571f21bbe9eb2f48cd3a44",
+   "records": 31
+  },
+  {
+   "path": "kinds/kinds_test_monitoring-role-rds.txt",
+   "bytes": 46,
+   "sha256": "27b603f57efea9c5847cf442da83e00a39b6373bcc6eb364b872467b32401a1f",
+   "records": 23
+  },
+  {
+   "path": "kinds/kinds_test_secaudit-admin.txt",
+   "bytes": 1835,
+   "sha256": "3a23e3f2ddfe8533cb29e5ca0542d041c140847b33ff75e09d5f39320034cf72",
+   "records": 781
+  },
+  {
+   "path": "kinds/kinds_test_secaudit-role-b.txt",
+   "bytes": 5814,
+   "sha256": "b4f0c1ce730e8e568a6cadf6b86c94e3240137878fbb59c08db21e7a223d2b72",
+   "records": 1645
+  },
+  {
+   "path": "kinds/kinds_test_secaudit-role.txt",
+   "bytes": 4174,
+   "sha256": "5cae851784b32679b3a7a239b4e08b41f7994122c62ccfbbcdcb762458ee9027",
+   "records": 2087
+  },
+  {
+   "path": "kinds/kinds_test_service-role-autoscaling.txt",
+   "bytes": 7212,
+   "sha256": "8777229dc46c64931e59c9f8518e2e326938cb232d4adb73473879ac05e2a633",
+   "records": 2802
+  },
+  {
+   "path": "kinds/kinds_test_service-role-devopsguru.txt",
+   "bytes": 4944,
+   "sha256": "30469e4881e25ac11af17c4eba2781aff9ef55121a418900ca079d840bd0b8bc",
+   "records": 2472
+  },
+  {
+   "path": "kinds/kinds_test_service-role-ecs.txt",
+   "bytes": 1029927,
+   "sha256": "955a1e9c8b9a6f44ae25671cca2c9784c3390afd7f3c045bf13841f0fd723320",
+   "records": 348464
+  },
+  {
+   "path": "kinds/kinds_test_service-role-eks.txt",
+   "bytes": 12253,
+   "sha256": "500c9911b879555e5d329847bb1bedafa19ba3a8414401ec790b7de8fed0b6f6",
+   "records": 6049
+  },
+  {
+   "path": "kinds/kinds_test_service-role-elb.txt",
+   "bytes": 106,
+   "sha256": "27a30c8359eba734cd1ee335373430aba3ea042f89e449abdeaf5738134b0b19",
+   "records": 53
+  },
+  {
+   "path": "kinds/kinds_test_service-role-rds.txt",
+   "bytes": 8,
+   "sha256": "7a77297fd1c80cd10ff800297d1d5cb6a3279be7197fbd0fe7ea3519a7b4ee38",
+   "records": 4
+  },
+  {
+   "path": "kinds/kinds_test_service-role-sso.txt",
+   "bytes": 30,
+   "sha256": "7183c298f3a4a26eeead64a6514674d8416c9566e23815991bb5d1354788884b",
+   "records": 15
+  },
+  {
+   "path": "kinds/kinds_train_admin-sso-role.txt",
+   "bytes": 312026,
+   "sha256": "9d4bf3a3ed2b07e9ad3233ca99d643c83ed7ee1b867934a3098eec00c1407d3a",
+   "records": 155473
+  },
+  {
+   "path": "kinds/kinds_train_analytics-lambda-role.txt",
+   "bytes": 79632,
+   "sha256": "7798fb0fd4da05fc3677d5899833bbfce9b618623acc8df8ed7a8e52cdd109a9",
+   "records": 39816
+  },
+  {
+   "path": "kinds/kinds_train_apigw-logs-role.txt",
+   "bytes": 116,
+   "sha256": "9841227be36c6c9599716f6c96869afcf96cb29f8073c95b9ec1b526177386cb",
+   "records": 58
+  },
+  {
+   "path": "kinds/kinds_train_app-platform-role.txt",
+   "bytes": 12027560,
+   "sha256": "1388ac20b3131247721bdaf8a4ed24acc00cd711a332cf328df97d0f83880aab",
+   "records": 4817372
+  },
+  {
+   "path": "kinds/kinds_train_backend-codedeploy-role.txt",
+   "bytes": 2744,
+   "sha256": "16926b0dc43277ea4a12c948011f6a5eb7a0ef5fd0cfc8fa2b7bdd1bd0780fdf",
+   "records": 1372
+  },
+  {
+   "path": "kinds/kinds_train_ec2-instance-role.txt",
+   "bytes": 176,
+   "sha256": "cf953762a2a5819ff0ad99e6cf7efdac107000c6bc2a03d3b74dbbe56c6a5f3f",
+   "records": 88
+  },
+  {
+   "path": "kinds/kinds_train_ecs-task-exec-role.txt",
+   "bytes": 50190,
+   "sha256": "42d11df473c960d12fb1bba1f5b7e42c4846fd7b16da1ac56f923cf8c0b639e7",
+   "records": 22402
+  },
+  {
+   "path": "kinds/kinds_train_logproc-lambda-role.txt",
+   "bytes": 3622,
+   "sha256": "79bb237ad1db562f03ae5a6e3f8bf2e07db71894ac92674417456cad25886c88",
+   "records": 1811
+  },
+  {
+   "path": "kinds/kinds_train_marketplace-lambda-role.txt",
+   "bytes": 292,
+   "sha256": "3c53e6f003cc2eee525faf5145c67139355385b1ad6a0adfde665871428c318b",
+   "records": 146
+  },
+  {
+   "path": "kinds/kinds_train_marketplace-resolve-role-1.txt",
+   "bytes": 372,
+   "sha256": "0cca4cce344c89611d2ca00f52359f2066cc27d7c97507a40a7a8425d32af9fb",
+   "records": 186
+  },
+  {
+   "path": "kinds/kinds_train_marketplace-resolve-role-test.txt",
+   "bytes": 186,
+   "sha256": "9b7c345ca08ab8e329e4453d5c654788799ded1cc062822e90b63f2f4cefdafd",
+   "records": 93
+  },
+  {
+   "path": "kinds/kinds_train_monitoring-role-rds.txt",
+   "bytes": 258,
+   "sha256": "5ad218fcdb57ee2796cb936e3d806f8e1c4dbcc21e8f828cc2509f4e59339b14",
+   "records": 129
+  },
+  {
+   "path": "kinds/kinds_train_secaudit-admin.txt",
+   "bytes": 11987,
+   "sha256": "98e60e9da25921b10f2c8987cb6599ed7ac59db54fe1265ced190d9af22f0c24",
+   "records": 4927
+  },
+  {
+   "path": "kinds/kinds_train_secaudit-role-b.txt",
+   "bytes": 641133,
+   "sha256": "145e273569534147aa1f87b6d69a6b4cded24b597373a5487bf6cfb229904342",
+   "records": 185715
+  },
+  {
+   "path": "kinds/kinds_train_secaudit-role.txt",
+   "bytes": 44008,
+   "sha256": "b2a894bfb08c5991063252f275dab388492ed027c8d911a11c0734c722300a2d",
+   "records": 22004
+  },
+  {
+   "path": "kinds/kinds_train_service-role-autoscaling.txt",
+   "bytes": 139182,
+   "sha256": "9ec448493dba9fee4b7d5b8b57d5d7fa781aac937332bbb6f897fd041bf7a691",
+   "records": 56795
+  },
+  {
+   "path": "kinds/kinds_train_service-role-devopsguru.txt",
+   "bytes": 32558,
+   "sha256": "50ace737e79ea841f63d77ee4a86ef3eed63bd595485d8dd8dd8d1c3c5754a8b",
+   "records": 16279
+  },
+  {
+   "path": "kinds/kinds_train_service-role-ecs.txt",
+   "bytes": 7409702,
+   "sha256": "e5e5cfc413420acc3b567493b18b81326336d2ad731ae9e968be85a22118e1c2",
+   "records": 2635200
+  },
+  {
+   "path": "kinds/kinds_train_service-role-eks.txt",
+   "bytes": 374,
+   "sha256": "0d915d3abb41d4912c1e3032ea54b0ecab58d01a853b77cd991a653f66026e0a",
+   "records": 187
+  },
+  {
+   "path": "kinds/kinds_train_service-role-elb.txt",
+   "bytes": 568,
+   "sha256": "fd25240854fc01ba05bb52fd48fbdac16162fe4d93216fe5758eaf1695ba38d2",
+   "records": 284
+  },
+  {
+   "path": "kinds/kinds_train_service-role-rds.txt",
+   "bytes": 202,
+   "sha256": "9341ed0b1e69fa6cffb922be1bfc7b8467ef323b568d97168d323146a0b4d46b",
+   "records": 101
+  },
+  {
+   "path": "kinds/kinds_train_service-role-sso.txt",
+   "bytes": 1506,
+   "sha256": "11c050c6e377dc2a7166eb88c9f32d93991939f80426a40242d8cbba9ab52e19",
+   "records": 753
+  },
+  {
+   "path": "metadata/assumerole_inventory.json",
+   "bytes": 56102,
+   "sha256": "2680b12b80a69a906c4566771006ea925918d3dd053744096300a48e9b45c341"
+  },
+  {
+   "path": "metadata/change_calls.json",
+   "bytes": 397016,
+   "sha256": "de1557c76eaebaf39db4461bc6dff708f7b8a7268fc1a56e4a98699d38ce1e4d"
+  },
+  {
+   "path": "metadata/cohort_assignments.json",
+   "bytes": 112084,
+   "sha256": "c541772950921bae41481b635c29145b7490fe81cd0ea32ebf8bff089b605f53"
+  },
+  {
+   "path": "metadata/per_nhi_splits.json",
+   "bytes": 5421,
+   "sha256": "869dcdf3aceaa2de61708082f0c23c9fbf9548736173000fae84ebd3c8b82ba8"
+  },
+  {
+   "path": "metadata/vocab.json",
+   "bytes": 23053,
+   "sha256": "18f981f4284b74aaa3af2a863a5540483b679902024838d752c288c29df88f3d"
+  },
+  {
+   "path": "streams/cont_streams/CONT-admin-sso-role.json",
+   "bytes": 43022836,
+   "sha256": "d28a503f25f939d88321d5fcacdbb6698a5fb80d42fcfe63296b3416b7f404bd"
+  },
+  {
+   "path": "streams/cont_streams/CONT-analytics-lambda-role.json",
+   "bytes": 2203806,
+   "sha256": "a88f53c2248da1c12251a1649803eb2d94854662565f462b6f22dd9ddf3d7152"
+  },
+  {
+   "path": "streams/cont_streams/CONT-app-platform-role.json",
+   "bytes": 26729141,
+   "sha256": "81e36cc639c4c84a6c6cd767274e1aa503bdba5c6a9d81a5c4df94f00bb62d15"
+  },
+  {
+   "path": "streams/cont_streams/CONT-ecs-task-exec-role.json",
+   "bytes": 8306661,
+   "sha256": "05e1b84848fd1faf7a62a5f2bfbb2cf3f135071a12177962823584617ffd9842"
+  },
+  {
+   "path": "streams/cont_streams/CONT-marketplace-lambda-role.json",
+   "bytes": 5473277,
+   "sha256": "aa74e5e4f971c3ee828be9f916c65126f7049ddb072cf2e2eb726219d153fd06"
+  },
+  {
+   "path": "streams/cont_streams/CONT-secaudit-role.json",
+   "bytes": 872107,
+   "sha256": "020e1798cbff0597f6b3ff51efd598bec70d5c5743820cb6ceefdad3a4a8a9e7"
+  },
+  {
+   "path": "streams/cont_streams/CONT-service-role-autoscaling.json",
+   "bytes": 1295594,
+   "sha256": "953e3d56c52133e6bb3615301bc9f1d06c94806fbbba82c346353ceac7f17243"
+  },
+  {
+   "path": "streams/cont_streams/CONT-service-role-devopsguru.json",
+   "bytes": 562954,
+   "sha256": "32d3a5e853b9aacd5ac95807cdcb272edd73b01b4a83133111db2d3f0092aa2d"
+  },
+  {
+   "path": "streams/cont_streams/CONT-service-role-ecs.json",
+   "bytes": 44926552,
+   "sha256": "91a33c2bdec9186287ab64f43aa99ca6ceb9e10048bc61f9b249ea4b13abd5f6"
+  },
+  {
+   "path": "streams/cont_streams/CONT-service-role-eks.json",
+   "bytes": 1837166,
+   "sha256": "80cd60e0950d418dae7b94b2a7786d9de9e30fa8fa602b02263324cf42c93c8f"
+  },
+  {
+   "path": "streams/cont_streams/manifest.json",
+   "bytes": 2112,
+   "sha256": "aa66211c234508bb27be63c779406f7b5c9b27714442c240d3849b133ed91b43"
+  },
+  {
+   "path": "streams/fair_streams/A-COH-analytics.json",
+   "bytes": 5207730,
+   "sha256": "b0ac97f44c7da3cc4ae08a7616438be6e7a573803dab83b14cf1a970542dc17f"
+  },
+  {
+   "path": "streams/fair_streams/A-COH-app-platform.json",
+   "bytes": 3494118,
+   "sha256": "1f2095ea0cecf112efc0f511dccd94bee6b4f3e5b780909647064859817453cc"
+  },
+  {
+   "path": "streams/fair_streams/A-COH-logproc.json",
+   "bytes": 1759771,
+   "sha256": "caf364c0c642b63802162a0dd04feea89b670d1200b7a6fa3de4d6589b9f0381"
+  },
+  {
+   "path": "streams/fair_streams/A-COH-marketplace.json",
+   "bytes": 5482322,
+   "sha256": "5d7855fc801eb1c32562384070e54eac32bf291ef7ea268e3a055b6e42a2b9e4"
+  },
+  {
+   "path": "streams/fair_streams/AX-PAYLOAD-1.json",
+   "bytes": 6395045,
+   "sha256": "b5bd060c8d26a05b3cefce424da6ccd73ee9c843b5cddd3e2e71ccc5bc7723ed"
+  },
+  {
+   "path": "streams/fair_streams/AX-PAYLOAD-2.json",
+   "bytes": 3495676,
+   "sha256": "9cd3e95b9a34be83522d25b0554a97b2ca9aa77d6a60882c341215d00368be27"
+  },
+  {
+   "path": "streams/fair_streams/B-BURST-1.json",
+   "bytes": 6419472,
+   "sha256": "8e0748f8c6af2c252e56c8802a8ed95c3b774dcb9bf6a5766354e8d96cbe4c4f"
+  },
+  {
+   "path": "streams/fair_streams/B-RHYTHM-1.json",
+   "bytes": 2546850,
+   "sha256": "6b9278d5fa7519af4464c981867a0f4cc2a58e1fcfc3dda9571123d8ff485c72"
+  },
+  {
+   "path": "streams/fair_streams/B-RHYTHM-PURE.json",
+   "bytes": 2548402,
+   "sha256": "d936440f28098c2a436639f9d33284bcb57b44f808ab7149d9c38bba9586534f"
+  },
+  {
+   "path": "streams/fair_streams/FL-01.json",
+   "bytes": 6450680,
+   "sha256": "c94a21d89aa7b05c05d8ec145d60c01cfbdd410a0ae2437b455b0d9c73bbe6cc"
+  },
+  {
+   "path": "streams/fair_streams/FL-02.json",
+   "bytes": 1556567,
+   "sha256": "1c633ace77f9e47d861033afa12224ef2d4dae534902cec9c1bbddcfc878192d"
+  },
+  {
+   "path": "streams/fair_streams/FL-03.json",
+   "bytes": 5953469,
+   "sha256": "65d245c4ac62ff47255e2ede2c3115415e3d70285fc368f255552fa3d49915a4"
+  },
+  {
+   "path": "streams/fair_streams/FL-04.json",
+   "bytes": 5208947,
+   "sha256": "6724be506365d213a9ac209dec8ca65fc387ede2ce0737fca44a9e93ecb4892d"
+  },
+  {
+   "path": "streams/fair_streams/FL-05.json",
+   "bytes": 3500023,
+   "sha256": "cada2d3fead04b19190755a513edda8671a007f5377e6c16a278aeef70c848cd"
+  },
+  {
+   "path": "streams/fair_streams/SC-AMBERSQUID.json",
+   "bytes": 6431275,
+   "sha256": "2802a722675794b52583a812e8b2fe45e66382890c28800d45ceb2e44862605c"
+  },
+  {
+   "path": "streams/fair_streams/SC-CapitalOne.json",
+   "bytes": 3493383,
+   "sha256": "d50f8a8d2b38655ac28051974823777d930d073f48869e942eedda9a25e367e8"
+  },
+  {
+   "path": "streams/fair_streams/SC-Codecov-Lambda.json",
+   "bytes": 5209355,
+   "sha256": "ed76207af0dfcaa7e8b317f5f4476fdcd5021ce7290e8c159cfcf60f22eb180e"
+  },
+  {
+   "path": "streams/fair_streams/SC-LLMjacking.json",
+   "bytes": 5207795,
+   "sha256": "d1581001ee035b36d685d78f44aa61c46b404180041328fe97a960d24d2ef72d"
+  },
+  {
+   "path": "streams/fair_streams/SC-LUCR3-Full.json",
+   "bytes": 5948541,
+   "sha256": "f0969715becd3233057e307a1d705d6ad19bb794c432e3378f76494991339ab4"
+  },
+  {
+   "path": "streams/fair_streams/SC-Pacu-Privesc.json",
+   "bytes": 1551695,
+   "sha256": "e932f9ef20b7cf132d4c400cc1f47d0cfac01af78891f0e61eefb06649d66a19"
+  },
+  {
+   "path": "streams/fair_streams/SC-SCARLETEEL.json",
+   "bytes": 6119188,
+   "sha256": "ccbfead11ab26d18b211e2717e6b283fa67979e9dd9d854fe5bfed0587abc762"
+  },
+  {
+   "path": "streams/fair_streams/manifest.json",
+   "bytes": 2316,
+   "sha256": "5a21c4deb5526bf38fdeeb51af6381236b4cf8ef8a2a9be7daecc6a6a4871a47"
+  },
+  {
+   "path": "streams/fair_streams_pay_struct/PAYS-admin.json",
+   "bytes": 6008323,
+   "sha256": "3714c42b9f5aea4fec0c730963da09e730b1b4ede34511acc174e465014431ae"
+  },
+  {
+   "path": "streams/fair_streams_pay_struct/PAYS-analytics.json",
+   "bytes": 5241001,
+   "sha256": "edca6d82a87da4a486b62fccd8f68406ec46976999764bafa55dce1a6e52c2d7"
+  },
+  {
+   "path": "streams/fair_streams_pay_struct/PAYS-cloudtrail.json",
+   "bytes": 1793106,
+   "sha256": "1add77a2eaaf9ceba7144d3a383dc26a87bc3a79ab745ee93963aba0355f4bf9"
+  },
+  {
+   "path": "streams/fair_streams_pay_struct/PAYS-ecstaskexec.json",
+   "bytes": 6468193,
+   "sha256": "e4e1ba1ce8a36eeb042e44457914e63e708588b56fcc92887435ed7cb4a7200e"
+  },
+  {
+   "path": "streams/fair_streams_pay_struct/PAYS-secaudit.json",
+   "bytes": 4367075,
+   "sha256": "7b701c56f0c6a3b225ff77f241b6e646230c615944bc3dbb1dd9a29d69b4c2d8"
+  },
+  {
+   "path": "streams/fair_streams_pay_struct/manifest.json",
+   "bytes": 688,
+   "sha256": "24540c326afd7245ccfbe37a43866796d0584e35b0a17116eed3adc06240929a"
+  },
+  {
+   "path": "streams/fair_streams_v5/CS-01.json",
+   "bytes": 5249427,
+   "sha256": "ca28810da7a283dce4190c4825fb925eccc1c9b72a88e031643bb5dd8aa4fdbe"
+  },
+  {
+   "path": "streams/fair_streams_v5/CS-02.json",
+   "bytes": 5496795,
+   "sha256": "8f3d8d1ae2c4600fa5844b1009bcdac0be492cdcf02abb9596ab85bc9519b4d0"
+  },
+  {
+   "path": "streams/fair_streams_v5/FL-01.json",
+   "bytes": 7526009,
+   "sha256": "7c68c4bb59f3f99f36f0746268c69224229726f858677f5d07b7bfa1de3b6530"
+  },
+  {
+   "path": "streams/fair_streams_v5/FL-02.json",
+   "bytes": 1766368,
+   "sha256": "ca6c74b6d21abe31a1fc4df555507109ecab2a733cff8dcecd0b15fa22425a1c"
+  },
+  {
+   "path": "streams/fair_streams_v5/FL-03.json",
+   "bytes": 6133382,
+   "sha256": "9a43a02a0e0577246b2402b2e095e1075d6125d8b34ce7e4a2f6c960c7e0b47e"
+  },
+  {
+   "path": "streams/fair_streams_v5/FL-04.json",
+   "bytes": 5225891,
+   "sha256": "7d182a1690af246d07fddc2a96c4da5770f3f71c9cc73416c2bc293041be8019"
+  },
+  {
+   "path": "streams/fair_streams_v5/FL-05.json",
+   "bytes": 3696552,
+   "sha256": "ed667374978d8df74b7aab171d11d4aa5ffedab6347da14ef8bdf9f25e7dcb23"
+  },
+  {
+   "path": "streams/fair_streams_v5/SC-AMBERSQUID.json",
+   "bytes": 6450155,
+   "sha256": "6cca937e409b46605660e95dcac79a04b216c9c7da9ce6c627e280b52f39e003"
+  },
+  {
+   "path": "streams/fair_streams_v5/SC-CapitalOne.json",
+   "bytes": 3781584,
+   "sha256": "dac0a144a4cc55233b52b768d22637888313ab1cb2796aff36660fea6369562c"
+  },
+  {
+   "path": "streams/fair_streams_v5/SC-Codecov-Lambda.json",
+   "bytes": 5225171,
+   "sha256": "c15a18526b6058c9463cf22d380737cc51bd1048db461e2c4a896c3f77660bef"
+  },
+  {
+   "path": "streams/fair_streams_v5/SC-LLMjacking.json",
+   "bytes": 5291852,
+   "sha256": "d6d144beed87d707fac6274755918aaf5ce43333f5bbdf37731d7c88ce7f36c0"
+  },
+  {
+   "path": "streams/fair_streams_v5/SC-LUCR3-Full.json",
+   "bytes": 6027669,
+   "sha256": "a7c8950fcaa97aa4ab6296b2c35552f8a70e110cbd1516eb96449d4079d8eb4d"
+  },
+  {
+   "path": "streams/fair_streams_v5/SC-Pacu-Privesc.json",
+   "bytes": 1757704,
+   "sha256": "32ef65f9bf516479c27764249335b4921222b676daa72ab6e55c160f12fda65f"
+  },
+  {
+   "path": "streams/fair_streams_v5/SC-SCARLETEEL.json",
+   "bytes": 5524667,
+   "sha256": "53c9f537473605885003dc6a1fd3d25bb503e7084696b11a0391f43c952a780d"
+  },
+  {
+   "path": "streams/fair_streams_v5/WR-COHORT-1.json",
+   "bytes": 1595159,
+   "sha256": "ab475858527ae07452c2668477f228d9b6162ba7e50a0ebc5fcf0a53b3406014"
+  },
+  {
+   "path": "streams/fair_streams_v5/WR-PAYLOAD-1.json",
+   "bytes": 6442000,
+   "sha256": "88ddc74e460988500962f9fc9186afffd60f2bd827e7d4dfc6eca8e39110475e"
+  },
+  {
+   "path": "streams/fair_streams_v5/WR-PAYLOAD-2.json",
+   "bytes": 3542391,
+   "sha256": "bbe5290cc482b71cc8c9a1ed4774a4159aa711c9382dd9990fed535f52a44214"
+  },
+  {
+   "path": "streams/fair_streams_v5/WR-RATE-1.json",
+   "bytes": 3568887,
+   "sha256": "d5e75ef3b007e1f7020c748a7aedaf942284f66a2dcc127d9c735550ed5208ac"
+  },
+  {
+   "path": "streams/fair_streams_v5/WR-SEQ-1.json",
+   "bytes": 1590991,
+   "sha256": "1a9049e0cfdf7f1c5ec275e7a86534bb94b5a215e6c0c47c0e51ab99fbdcde1f"
+  },
+  {
+   "path": "streams/fair_streams_v5/WR-SUBTLE-1.json",
+   "bytes": 6502656,
+   "sha256": "02ea116f1c3e467c0de7bf1a334743cc7afab43a67241bc688496f2d795d5008"
+  },
+  {
+   "path": "streams/fair_streams_v5/manifest.json",
+   "bytes": 2170,
+   "sha256": "2d3daa3697fc482f01dd1fd612dc5e00bffcfd44228ae010608e5862157d4c05"
+  }
+ ],
+ "excluded_not_released": {
+  "cloudtrail_consolidated.jsonl": "21GB raw event firehose; not consumed by the released pipeline",
+  "iam_auth_details.json": "raw IAM authorization dump; replaced by derived assumerole_inventory.json",
+  "principals.jsonl": "principal metadata with IPs/principalIds/human emails; not consumed by the released pipeline",
+  "payload_pool.json": "input to scenario synthesis only; released scenarios already carry payloads",
+  "win_feats/win_meta/windows_summary": "window features; not consumed by the released code",
+  "flaws_*": "Scott Piper's already-public flaws.cloud dataset; not core",
+  "synthesized_attacks_v2..v4, v6 / *_rebudget": "other scenario versions"
+ },
+ "version": "2.1",
+ "changelog": {
+  "2.1": "Holds the files of 2.0. Renamed: metadata/vocab.json, metadata/cohort_assignments.json. Edited: descriptive strings (source, class_meta, technique, design_note) in six scenario files under attacks/, and README.md. No event, stream, target kind or score changed. Versions 1.0, 1.1 and 2.0 are withdrawn."
+ }
+}

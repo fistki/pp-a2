@@ -1,0 +1,3013 @@
+{
+ "built": "2026-11-26",
+ "source": "ladder_online6.py (server), tables by online6_table.py",
+ "definitions": {
+  "T1": "ladder_online4.py lines 45-58: other identities' events whose eventName the victim issues and whose (eventName, target) it never used; <=200 per (other identity, eventName); round-robin draw of 200 with random.Random(0)",
+  "T1new": "same rules with the action key (service, eventName), service = first label of eventSource: the victim issues the same (service, eventName) and never used the same (service, eventName, target); <=200 per (other identity, service, eventName); same draw with its own random.Random(0)",
+  "checkpoints": "the 20 checkpoints of ladder_online4.py (drawn from the T1 generator right after the original draw); boundary state identical to online4 (poisoning updates replayed with the original T1)",
+  "det": "[mean, min, checkpoints] of the fraction of the set's events with any group above its threshold; Lu = full Ambit (act/tgt/val), act = action group only (ladder_ablate.py act_only)",
+  "pooled": "mean over identities judged at the budget with events in the set of the identity mean (mean) and of the identity minimum (worst); lowest = smallest identity minimum"
+ },
+ "check": {
+  "online4_det_keys": 374,
+  "online4_T1_keys": 107,
+  "online4_T1_mismatch_or_missing": 0,
+  "online4_mismatch": [],
+  "online4_missing": [],
+  "online4_extra": [],
+  "ablate_det_t1_values": 88,
+  "ablate_mismatch": [],
+  "ablate_max_abs_diff": 0.0,
+  "poisoning_freeze_events": {
+   "admin-sso-role": 0,
+   "analytics-lambda-role": 0,
+   "apigw-logs-role": 0,
+   "app-platform-role": 0,
+   "backend-codedeploy-role": 0,
+   "ec2-instance-role": 0,
+   "ecs-task-exec-role": 0,
+   "logproc-lambda-role": 0,
+   "marketplace-lambda-role": 0,
+   "marketplace-resolve-role-1": 0,
+   "marketplace-resolve-role-test": 0,
+   "monitoring-role-rds": 0,
+   "secaudit-admin": 0,
+   "secaudit-role": 0,
+   "secaudit-role-b": 0,
+   "service-role-autoscaling": 0,
+   "service-role-devopsguru": 0,
+   "service-role-ecs": 0,
+   "service-role-eks": 0,
+   "service-role-elb": 0,
+   "service-role-rds": 0,
+   "service-role-sso": 0
+  },
+  "wall_s": 183.3114149570465,
+  "online4_pooled_T1": {
+   "1/30": {
+    "n": 11,
+    "mean": 0.6157670454545454
+   },
+   "1/7": {
+    "n": 18,
+    "mean": 0.824388888888889
+   },
+   "1/3": {
+    "n": 18,
+    "mean": 0.8637251461988305
+   },
+   "1": {
+    "n": 20,
+    "mean": 0.9163428571428571
+   },
+   "3": {
+    "n": 20,
+    "mean": 0.9347625
+   },
+   "10": {
+    "n": 20,
+    "mean": 0.947325
+   }
+  }
+ },
+ "sets": {
+  "admin-sso-role": {
+   "T1": {
+    "events": 200,
+    "bins": 15,
+    "candidates": 1515,
+    "svc_mismatch": 0,
+    "name_target_known": 0,
+    "actions": 4,
+    "services": 2
+   },
+   "T1new": {
+    "events": 200,
+    "bins": 15,
+    "candidates": 1515,
+    "svc_mismatch": 0,
+    "name_target_known": 0,
+    "actions": 4,
+    "services": 2
+   },
+   "shared_events": 200
+  },
+  "analytics-lambda-role": {
+   "T1": {
+    "events": 200,
+    "bins": 12,
+    "candidates": 1303,
+    "svc_mismatch": 0,
+    "name_target_known": 0,
+    "actions": 2,
+    "services": 2
+   },
+   "T1new": {
+    "events": 200,
+    "bins": 12,
+    "candidates": 1303,
+    "svc_mismatch": 0,
+    "name_target_known": 0,
+    "actions": 2,
+    "services": 2
+   },
+   "shared_events": 163
+  },
+  "apigw-logs-role": {
+   "shared_events": null
+  },
+  "app-platform-role": {
+   "T1": {
+    "events": 200,
+    "bins": 12,
+    "candidates": 505,
+    "svc_mismatch": 76,
+    "name_target_known": 0,
+    "actions": 9,
+    "services": 6
+   },
+   "T1new": {
+    "events": 200,
+    "bins": 6,
+    "candidates": 279,
+    "svc_mismatch": 0,
+    "name_target_known": 0,
+    "actions": 3,
+    "services": 2
+   },
+   "shared_events": 102
+  },
+  "backend-codedeploy-role": {
+   "T1": {
+    "events": 200,
+    "bins": 4,
+    "candidates": 525,
+    "svc_mismatch": 0,
+    "name_target_known": 0,
+    "actions": 4,
+    "services": 1
+   },
+   "T1new": {
+    "events": 200,
+    "bins": 4,
+    "candidates": 525,
+    "svc_mismatch": 0,
+    "name_target_known": 0,
+    "actions": 4,
+    "services": 1
+   },
+   "shared_events": 200
+  },
+  "ec2-instance-role": {
+   "shared_events": null
+  },
+  "ecs-task-exec-role": {
+   "T1": {
+    "events": 200,
+    "bins": 12,
+    "candidates": 1303,
+    "svc_mismatch": 0,
+    "name_target_known": 0,
+    "actions": 3,
+    "services": 2
+   },
+   "T1new": {
+    "events": 200,
+    "bins": 12,
+    "candidates": 1303,
+    "svc_mismatch": 0,
+    "name_target_known": 0,
+    "actions": 3,
+    "services": 2
+   },
+   "shared_events": 84
+  },
+  "logproc-lambda-role": {
+   "T1": {
+    "events": 200,
+    "bins": 14,
+    "candidates": 1315,
+    "svc_mismatch": 0,
+    "name_target_known": 0,
+    "actions": 3,
+    "services": 2
+   },
+   "T1new": {
+    "events": 200,
+    "bins": 14,
+    "candidates": 1315,
+    "svc_mismatch": 0,
+    "name_target_known": 0,
+    "actions": 3,
+    "services": 2
+   },
+   "shared_events": 168
+  },
+  "marketplace-lambda-role": {
+   "T1": {
+    "events": 200,
+    "bins": 18,
+    "candidates": 1537,
+    "svc_mismatch": 0,
+    "name_target_known": 0,
+    "actions": 3,
+    "services": 2
+   },
+   "T1new": {
+    "events": 200,
+    "bins": 18,
+    "candidates": 1537,
+    "svc_mismatch": 0,
+    "name_target_known": 0,
+    "actions": 3,
+    "services": 2
+   },
+   "shared_events": 145
+  },
+  "marketplace-resolve-role-1": {
+   "T1": {
+    "events": 200,
+    "bins": 12,
+    "candidates": 1500,
+    "svc_mismatch": 0,
+    "name_target_known": 0,
+    "actions": 2,
+    "services": 2
+   },
+   "T1new": {
+    "events": 200,
+    "bins": 12,
+    "candidates": 1500,
+    "svc_mismatch": 0,
+    "name_target_known": 0,
+    "actions": 2,
+    "services": 2
+   },
+   "shared_events": 166
+  },
+  "marketplace-resolve-role-test": {
+   "T1": {
+    "events": 200,
+    "bins": 12,
+    "candidates": 1492,
+    "svc_mismatch": 0,
+    "name_target_known": 0,
+    "actions": 2,
+    "services": 2
+   },
+   "T1new": {
+    "events": 200,
+    "bins": 12,
+    "candidates": 1492,
+    "svc_mismatch": 0,
+    "name_target_known": 0,
+    "actions": 2,
+    "services": 2
+   },
+   "shared_events": 166
+  },
+  "monitoring-role-rds": {
+   "T1": {
+    "events": 200,
+    "bins": 11,
+    "candidates": 1093,
+    "svc_mismatch": 0,
+    "name_target_known": 0,
+    "actions": 2,
+    "services": 1
+   },
+   "T1new": {
+    "events": 200,
+    "bins": 11,
+    "candidates": 1093,
+    "svc_mismatch": 0,
+    "name_target_known": 0,
+    "actions": 2,
+    "services": 1
+   },
+   "shared_events": 200
+  },
+  "secaudit-admin": {
+   "T1": {
+    "events": 200,
+    "bins": 15,
+    "candidates": 1472,
+    "svc_mismatch": 1,
+    "name_target_known": 0,
+    "actions": 5,
+    "services": 3
+   },
+   "T1new": {
+    "events": 200,
+    "bins": 14,
+    "candidates": 1471,
+    "svc_mismatch": 0,
+    "name_target_known": 0,
+    "actions": 4,
+    "services": 2
+   },
+   "shared_events": 82
+  },
+  "secaudit-role": {
+   "T1": {
+    "events": 200,
+    "bins": 2,
+    "candidates": 400,
+    "svc_mismatch": 0,
+    "name_target_known": 0,
+    "actions": 2,
+    "services": 1
+   },
+   "T1new": {
+    "events": 200,
+    "bins": 2,
+    "candidates": 400,
+    "svc_mismatch": 0,
+    "name_target_known": 0,
+    "actions": 2,
+    "services": 1
+   },
+   "shared_events": 200
+  },
+  "secaudit-role-b": {
+   "T1": {
+    "events": 200,
+    "bins": 14,
+    "candidates": 1222,
+    "svc_mismatch": 110,
+    "name_target_known": 0,
+    "actions": 13,
+    "services": 10
+   },
+   "T1new": {
+    "events": 200,
+    "bins": 8,
+    "candidates": 415,
+    "svc_mismatch": 0,
+    "name_target_known": 0,
+    "actions": 8,
+    "services": 5
+   },
+   "shared_events": 51
+  },
+  "service-role-autoscaling": {
+   "T1": {
+    "events": 200,
+    "bins": 7,
+    "candidates": 528,
+    "svc_mismatch": 0,
+    "name_target_known": 0,
+    "actions": 7,
+    "services": 3
+   },
+   "T1new": {
+    "events": 200,
+    "bins": 7,
+    "candidates": 528,
+    "svc_mismatch": 0,
+    "name_target_known": 0,
+    "actions": 7,
+    "services": 3
+   },
+   "shared_events": 200
+  },
+  "service-role-devopsguru": {
+   "T1": {
+    "events": 200,
+    "bins": 2,
+    "candidates": 202,
+    "svc_mismatch": 200,
+    "name_target_known": 0,
+    "actions": 1,
+    "services": 1
+   },
+   "T1new": {
+    "events": 0,
+    "bins": 0,
+    "candidates": 0,
+    "svc_mismatch": 0,
+    "name_target_known": 0,
+    "actions": 0,
+    "services": 0
+   },
+   "shared_events": 0
+  },
+  "service-role-ecs": {
+   "T1": {
+    "events": 200,
+    "bins": 19,
+    "candidates": 1037,
+    "svc_mismatch": 0,
+    "name_target_known": 0,
+    "actions": 8,
+    "services": 4
+   },
+   "T1new": {
+    "events": 200,
+    "bins": 19,
+    "candidates": 1037,
+    "svc_mismatch": 0,
+    "name_target_known": 0,
+    "actions": 8,
+    "services": 4
+   },
+   "shared_events": 200
+  },
+  "service-role-eks": {
+   "T1": {
+    "events": 200,
+    "bins": 19,
+    "candidates": 1383,
+    "svc_mismatch": 18,
+    "name_target_known": 0,
+    "actions": 5,
+    "services": 4
+   },
+   "T1new": {
+    "events": 200,
+    "bins": 17,
+    "candidates": 1181,
+    "svc_mismatch": 0,
+    "name_target_known": 0,
+    "actions": 4,
+    "services": 3
+   },
+   "shared_events": 92
+  },
+  "service-role-elb": {
+   "T1": {
+    "events": 200,
+    "bins": 3,
+    "candidates": 314,
+    "svc_mismatch": 0,
+    "name_target_known": 0,
+    "actions": 1,
+    "services": 1
+   },
+   "T1new": {
+    "events": 200,
+    "bins": 3,
+    "candidates": 314,
+    "svc_mismatch": 0,
+    "name_target_known": 0,
+    "actions": 1,
+    "services": 1
+   },
+   "shared_events": 200
+  },
+  "service-role-rds": {
+   "T1": {
+    "events": 29,
+    "bins": 2,
+    "candidates": 29,
+    "svc_mismatch": 0,
+    "name_target_known": 0,
+    "actions": 1,
+    "services": 1
+   },
+   "T1new": {
+    "events": 29,
+    "bins": 2,
+    "candidates": 29,
+    "svc_mismatch": 0,
+    "name_target_known": 0,
+    "actions": 1,
+    "services": 1
+   },
+   "shared_events": 29
+  },
+  "service-role-sso": {
+   "T1": {
+    "events": 118,
+    "bins": 4,
+    "candidates": 118,
+    "svc_mismatch": 0,
+    "name_target_known": 0,
+    "actions": 2,
+    "services": 1
+   },
+   "T1new": {
+    "events": 118,
+    "bins": 4,
+    "candidates": 118,
+    "svc_mismatch": 0,
+    "name_target_known": 0,
+    "actions": 2,
+    "services": 1
+   },
+   "shared_events": 118
+  }
+ },
+ "sets_total": {
+  "T1": {
+   "events": 3747,
+   "svc_mismatch": 405,
+   "name_target_known": 0
+  },
+  "T1new": {
+   "events": 3547,
+   "svc_mismatch": 0,
+   "name_target_known": 0
+  }
+ },
+ "sets_none": {
+  "T1": [],
+  "T1new": [
+   "service-role-devopsguru"
+  ],
+  "not_evaluated_under_100_events": [
+   "apigw-logs-role",
+   "ec2-instance-role"
+  ]
+ },
+ "det": {
+  "admin-sso-role": {
+   "T1new|Lu|0.03333333333333333": [
+    0.08499999999999999,
+    0.085,
+    20
+   ],
+   "T1new|Lu|0.14285714285714285": [
+    1.0,
+    1.0,
+    20
+   ],
+   "T1new|Lu|0.3333333333333333": [
+    1.0,
+    1.0,
+    20
+   ],
+   "T1new|Lu|1.0": [
+    1.0,
+    1.0,
+    20
+   ],
+   "T1new|Lu|10.0": [
+    1.0,
+    1.0,
+    20
+   ],
+   "T1new|Lu|3.0": [
+    1.0,
+    1.0,
+    20
+   ],
+   "T1new|act|0.14285714285714285": [
+    0.10500000000000001,
+    0.105,
+    20
+   ],
+   "T1new|act|1.0": [
+    0.10500000000000001,
+    0.105,
+    20
+   ],
+   "T1|Lu|0.03333333333333333": [
+    0.08499999999999999,
+    0.085,
+    20
+   ],
+   "T1|Lu|0.14285714285714285": [
+    1.0,
+    1.0,
+    20
+   ],
+   "T1|Lu|0.3333333333333333": [
+    1.0,
+    1.0,
+    20
+   ],
+   "T1|Lu|1.0": [
+    1.0,
+    1.0,
+    20
+   ],
+   "T1|Lu|10.0": [
+    1.0,
+    1.0,
+    20
+   ],
+   "T1|Lu|3.0": [
+    1.0,
+    1.0,
+    20
+   ],
+   "T1|act|0.14285714285714285": [
+    0.10500000000000001,
+    0.105,
+    20
+   ],
+   "T1|act|1.0": [
+    0.10500000000000001,
+    0.105,
+    20
+   ]
+  },
+  "analytics-lambda-role": {
+   "T1new|Lu|0.03333333333333333": [
+    1.0,
+    1.0,
+    20
+   ],
+   "T1new|Lu|0.14285714285714285": [
+    1.0,
+    1.0,
+    20
+   ],
+   "T1new|Lu|0.3333333333333333": [
+    1.0,
+    1.0,
+    20
+   ],
+   "T1new|Lu|1.0": [
+    1.0,
+    1.0,
+    20
+   ],
+   "T1new|Lu|10.0": [
+    1.0,
+    1.0,
+    20
+   ],
+   "T1new|Lu|3.0": [
+    1.0,
+    1.0,
+    20
+   ],
+   "T1new|act|0.14285714285714285": [
+    0.05500000000000001,
+    0.055,
+    20
+   ],
+   "T1new|act|1.0": [
+    0.05500000000000001,
+    0.055,
+    20
+   ],
+   "T1|Lu|0.03333333333333333": [
+    1.0,
+    1.0,
+    20
+   ],
+   "T1|Lu|0.14285714285714285": [
+    1.0,
+    1.0,
+    20
+   ],
+   "T1|Lu|0.3333333333333333": [
+    1.0,
+    1.0,
+    20
+   ],
+   "T1|Lu|1.0": [
+    1.0,
+    1.0,
+    20
+   ],
+   "T1|Lu|10.0": [
+    1.0,
+    1.0,
+    20
+   ],
+   "T1|Lu|3.0": [
+    1.0,
+    1.0,
+    20
+   ],
+   "T1|act|0.14285714285714285": [
+    0.05500000000000001,
+    0.055,
+    20
+   ],
+   "T1|act|1.0": [
+    0.05500000000000001,
+    0.055,
+    20
+   ]
+  },
+  "apigw-logs-role": {},
+  "app-platform-role": {
+   "T1new|Lu|0.03333333333333333": [
+    0.1171875,
+    0.0,
+    16
+   ],
+   "T1new|Lu|0.14285714285714285": [
+    0.625,
+    0.625,
+    20
+   ],
+   "T1new|Lu|0.3333333333333333": [
+    0.625,
+    0.625,
+    20
+   ],
+   "T1new|Lu|1.0": [
+    0.7375,
+    0.625,
+    20
+   ],
+   "T1new|Lu|10.0": [
+    0.925,
+    0.625,
+    20
+   ],
+   "T1new|Lu|3.0": [
+    0.85,
+    0.625,
+    20
+   ],
+   "T1new|act|0.14285714285714285": [
+    0.0,
+    0.0,
+    20
+   ],
+   "T1new|act|1.0": [
+    0.0,
+    0.0,
+    20
+   ],
+   "T1|Lu|0.03333333333333333": [
+    0.42843749999999997,
+    0.375,
+    16
+   ],
+   "T1|Lu|0.14285714285714285": [
+    0.6495000000000001,
+    0.645,
+    20
+   ],
+   "T1|Lu|0.3333333333333333": [
+    0.6500000000000001,
+    0.65,
+    20
+   ],
+   "T1|Lu|1.0": [
+    0.7550000000000001,
+    0.65,
+    20
+   ],
+   "T1|Lu|10.0": [
+    0.93,
+    0.65,
+    20
+   ],
+   "T1|Lu|3.0": [
+    0.86,
+    0.65,
+    20
+   ],
+   "T1|act|0.14285714285714285": [
+    0.008500000000000002,
+    0.0,
+    20
+   ],
+   "T1|act|1.0": [
+    0.009500000000000003,
+    0.0,
+    20
+   ]
+  },
+  "backend-codedeploy-role": {
+   "T1new|Lu|1.0": [
+    1.0,
+    1.0,
+    11
+   ],
+   "T1new|Lu|10.0": [
+    1.0,
+    1.0,
+    20
+   ],
+   "T1new|Lu|3.0": [
+    1.0,
+    1.0,
+    20
+   ],
+   "T1new|act|1.0": [
+    0.0,
+    0.0,
+    20
+   ],
+   "T1|Lu|1.0": [
+    1.0,
+    1.0,
+    11
+   ],
+   "T1|Lu|10.0": [
+    1.0,
+    1.0,
+    20
+   ],
+   "T1|Lu|3.0": [
+    1.0,
+    1.0,
+    20
+   ],
+   "T1|act|1.0": [
+    0.0,
+    0.0,
+    20
+   ]
+  },
+  "ec2-instance-role": {},
+  "ecs-task-exec-role": {
+   "T1new|Lu|0.03333333333333333": [
+    0.8999999999999998,
+    0.9,
+    20
+   ],
+   "T1new|Lu|0.14285714285714285": [
+    1.0,
+    1.0,
+    20
+   ],
+   "T1new|Lu|0.3333333333333333": [
+    1.0,
+    1.0,
+    20
+   ],
+   "T1new|Lu|1.0": [
+    1.0,
+    1.0,
+    20
+   ],
+   "T1new|Lu|10.0": [
+    1.0,
+    1.0,
+    20
+   ],
+   "T1new|Lu|3.0": [
+    1.0,
+    1.0,
+    20
+   ],
+   "T1new|act|0.14285714285714285": [
+    0.05000000000000001,
+    0.05,
+    20
+   ],
+   "T1new|act|1.0": [
+    0.05000000000000001,
+    0.05,
+    20
+   ],
+   "T1|Lu|0.03333333333333333": [
+    0.8949999999999999,
+    0.895,
+    20
+   ],
+   "T1|Lu|0.14285714285714285": [
+    1.0,
+    1.0,
+    20
+   ],
+   "T1|Lu|0.3333333333333333": [
+    1.0,
+    1.0,
+    20
+   ],
+   "T1|Lu|1.0": [
+    1.0,
+    1.0,
+    20
+   ],
+   "T1|Lu|10.0": [
+    1.0,
+    1.0,
+    20
+   ],
+   "T1|Lu|3.0": [
+    1.0,
+    1.0,
+    20
+   ],
+   "T1|act|0.14285714285714285": [
+    0.05000000000000001,
+    0.05,
+    20
+   ],
+   "T1|act|1.0": [
+    0.05000000000000001,
+    0.05,
+    20
+   ]
+  },
+  "logproc-lambda-role": {
+   "T1new|Lu|0.14285714285714285": [
+    0.9450000000000001,
+    0.945,
+    7
+   ],
+   "T1new|Lu|0.3333333333333333": [
+    0.9477499999999999,
+    0.945,
+    20
+   ],
+   "T1new|Lu|1.0": [
+    1.0,
+    1.0,
+    20
+   ],
+   "T1new|Lu|10.0": [
+    1.0,
+    1.0,
+    20
+   ],
+   "T1new|Lu|3.0": [
+    1.0,
+    1.0,
+    20
+   ],
+   "T1new|act|0.14285714285714285": [
+    0.06925,
+    0.05,
+    20
+   ],
+   "T1new|act|1.0": [
+    0.10500000000000001,
+    0.105,
+    20
+   ],
+   "T1|Lu|0.14285714285714285": [
+    0.9450000000000001,
+    0.945,
+    7
+   ],
+   "T1|Lu|0.3333333333333333": [
+    0.9477499999999999,
+    0.945,
+    20
+   ],
+   "T1|Lu|1.0": [
+    1.0,
+    1.0,
+    20
+   ],
+   "T1|Lu|10.0": [
+    1.0,
+    1.0,
+    20
+   ],
+   "T1|Lu|3.0": [
+    1.0,
+    1.0,
+    20
+   ],
+   "T1|act|0.14285714285714285": [
+    0.06925,
+    0.05,
+    20
+   ],
+   "T1|act|1.0": [
+    0.10500000000000001,
+    0.105,
+    20
+   ]
+  },
+  "marketplace-lambda-role": {
+   "T1new|Lu|0.03333333333333333": [
+    0.945,
+    0.945,
+    20
+   ],
+   "T1new|Lu|0.14285714285714285": [
+    1.0,
+    1.0,
+    20
+   ],
+   "T1new|Lu|0.3333333333333333": [
+    1.0,
+    1.0,
+    20
+   ],
+   "T1new|Lu|1.0": [
+    1.0,
+    1.0,
+    20
+   ],
+   "T1new|Lu|10.0": [
+    1.0,
+    1.0,
+    20
+   ],
+   "T1new|Lu|3.0": [
+    1.0,
+    1.0,
+    20
+   ],
+   "T1new|act|0.14285714285714285": [
+    0.10500000000000001,
+    0.105,
+    20
+   ],
+   "T1new|act|1.0": [
+    0.10500000000000001,
+    0.105,
+    20
+   ],
+   "T1|Lu|0.03333333333333333": [
+    0.945,
+    0.945,
+    20
+   ],
+   "T1|Lu|0.14285714285714285": [
+    1.0,
+    1.0,
+    20
+   ],
+   "T1|Lu|0.3333333333333333": [
+    1.0,
+    1.0,
+    20
+   ],
+   "T1|Lu|1.0": [
+    1.0,
+    1.0,
+    20
+   ],
+   "T1|Lu|10.0": [
+    1.0,
+    1.0,
+    20
+   ],
+   "T1|Lu|3.0": [
+    1.0,
+    1.0,
+    20
+   ],
+   "T1|act|0.14285714285714285": [
+    0.10500000000000001,
+    0.105,
+    20
+   ],
+   "T1|act|1.0": [
+    0.10500000000000001,
+    0.105,
+    20
+   ]
+  },
+  "marketplace-resolve-role-1": {
+   "T1new|Lu|1.0": [
+    1.0,
+    1.0,
+    14
+   ],
+   "T1new|Lu|10.0": [
+    1.0,
+    1.0,
+    14
+   ],
+   "T1new|Lu|3.0": [
+    1.0,
+    1.0,
+    14
+   ],
+   "T1new|act|0.14285714285714285": [
+    0.055000000000000014,
+    0.055,
+    14
+   ],
+   "T1new|act|1.0": [
+    0.055000000000000014,
+    0.055,
+    14
+   ],
+   "T1|Lu|1.0": [
+    1.0,
+    1.0,
+    14
+   ],
+   "T1|Lu|10.0": [
+    1.0,
+    1.0,
+    14
+   ],
+   "T1|Lu|3.0": [
+    1.0,
+    1.0,
+    14
+   ],
+   "T1|act|0.14285714285714285": [
+    0.055000000000000014,
+    0.055,
+    14
+   ],
+   "T1|act|1.0": [
+    0.055000000000000014,
+    0.055,
+    14
+   ]
+  },
+  "marketplace-resolve-role-test": {
+   "T1new|Lu|0.14285714285714285": [
+    1.0,
+    1.0,
+    6
+   ],
+   "T1new|Lu|0.3333333333333333": [
+    1.0,
+    1.0,
+    6
+   ],
+   "T1new|Lu|1.0": [
+    1.0,
+    1.0,
+    6
+   ],
+   "T1new|Lu|10.0": [
+    1.0,
+    1.0,
+    6
+   ],
+   "T1new|Lu|3.0": [
+    1.0,
+    1.0,
+    6
+   ],
+   "T1new|act|0.14285714285714285": [
+    0.055,
+    0.055,
+    6
+   ],
+   "T1new|act|1.0": [
+    0.055,
+    0.055,
+    6
+   ],
+   "T1|Lu|0.14285714285714285": [
+    1.0,
+    1.0,
+    6
+   ],
+   "T1|Lu|0.3333333333333333": [
+    1.0,
+    1.0,
+    6
+   ],
+   "T1|Lu|1.0": [
+    1.0,
+    1.0,
+    6
+   ],
+   "T1|Lu|10.0": [
+    1.0,
+    1.0,
+    6
+   ],
+   "T1|Lu|3.0": [
+    1.0,
+    1.0,
+    6
+   ],
+   "T1|act|0.14285714285714285": [
+    0.055,
+    0.055,
+    6
+   ],
+   "T1|act|1.0": [
+    0.055,
+    0.055,
+    6
+   ]
+  },
+  "monitoring-role-rds": {
+   "T1new|Lu|0.14285714285714285": [
+    1.0,
+    1.0,
+    10
+   ],
+   "T1new|Lu|0.3333333333333333": [
+    1.0,
+    1.0,
+    10
+   ],
+   "T1new|Lu|1.0": [
+    1.0,
+    1.0,
+    10
+   ],
+   "T1new|Lu|10.0": [
+    1.0,
+    1.0,
+    10
+   ],
+   "T1new|Lu|3.0": [
+    1.0,
+    1.0,
+    10
+   ],
+   "T1new|act|0.14285714285714285": [
+    0.004999999999999999,
+    0.005,
+    10
+   ],
+   "T1new|act|1.0": [
+    0.004999999999999999,
+    0.005,
+    10
+   ],
+   "T1|Lu|0.14285714285714285": [
+    1.0,
+    1.0,
+    10
+   ],
+   "T1|Lu|0.3333333333333333": [
+    1.0,
+    1.0,
+    10
+   ],
+   "T1|Lu|1.0": [
+    1.0,
+    1.0,
+    10
+   ],
+   "T1|Lu|10.0": [
+    1.0,
+    1.0,
+    10
+   ],
+   "T1|Lu|3.0": [
+    1.0,
+    1.0,
+    10
+   ],
+   "T1|act|0.14285714285714285": [
+    0.004999999999999999,
+    0.005,
+    10
+   ],
+   "T1|act|1.0": [
+    0.004999999999999999,
+    0.005,
+    10
+   ]
+  },
+  "secaudit-admin": {
+   "T1new|Lu|0.14285714285714285": [
+    0.845,
+    0.845,
+    4
+   ],
+   "T1new|Lu|0.3333333333333333": [
+    0.8449999999999999,
+    0.845,
+    7
+   ],
+   "T1new|Lu|1.0": [
+    0.905,
+    0.845,
+    7
+   ],
+   "T1new|Lu|10.0": [
+    0.925,
+    0.85,
+    20
+   ],
+   "T1new|Lu|3.0": [
+    0.9175000000000001,
+    0.85,
+    20
+   ],
+   "T1new|act|0.14285714285714285": [
+    0.0,
+    0.0,
+    7
+   ],
+   "T1new|act|1.0": [
+    0.09974999999999999,
+    0.0,
+    20
+   ],
+   "T1|Lu|0.14285714285714285": [
+    0.84,
+    0.84,
+    4
+   ],
+   "T1|Lu|0.3333333333333333": [
+    0.84,
+    0.84,
+    7
+   ],
+   "T1|Lu|1.0": [
+    0.9028571428571429,
+    0.84,
+    7
+   ],
+   "T1|Lu|10.0": [
+    0.925,
+    0.85,
+    20
+   ],
+   "T1|Lu|3.0": [
+    0.9175000000000001,
+    0.85,
+    20
+   ],
+   "T1|act|0.14285714285714285": [
+    0.0007142857142857143,
+    0.0,
+    7
+   ],
+   "T1|act|1.0": [
+    0.1035,
+    0.0,
+    20
+   ]
+  },
+  "secaudit-role": {
+   "T1new|Lu|0.14285714285714285": [
+    1.0,
+    1.0,
+    14
+   ],
+   "T1new|Lu|0.3333333333333333": [
+    1.0,
+    1.0,
+    20
+   ],
+   "T1new|Lu|1.0": [
+    1.0,
+    1.0,
+    20
+   ],
+   "T1new|Lu|10.0": [
+    1.0,
+    1.0,
+    20
+   ],
+   "T1new|Lu|3.0": [
+    1.0,
+    1.0,
+    20
+   ],
+   "T1new|act|0.14285714285714285": [
+    0.0,
+    0.0,
+    20
+   ],
+   "T1new|act|1.0": [
+    0.0,
+    0.0,
+    20
+   ],
+   "T1|Lu|0.14285714285714285": [
+    1.0,
+    1.0,
+    14
+   ],
+   "T1|Lu|0.3333333333333333": [
+    1.0,
+    1.0,
+    20
+   ],
+   "T1|Lu|1.0": [
+    1.0,
+    1.0,
+    20
+   ],
+   "T1|Lu|10.0": [
+    1.0,
+    1.0,
+    20
+   ],
+   "T1|Lu|3.0": [
+    1.0,
+    1.0,
+    20
+   ],
+   "T1|act|0.14285714285714285": [
+    0.0,
+    0.0,
+    20
+   ],
+   "T1|act|1.0": [
+    0.0,
+    0.0,
+    20
+   ]
+  },
+  "secaudit-role-b": {
+   "T1new|Lu|0.14285714285714285": [
+    0.030500000000000006,
+    0.03,
+    10
+   ],
+   "T1new|Lu|0.3333333333333333": [
+    0.05210526315789474,
+    0.0,
+    19
+   ],
+   "T1new|Lu|1.0": [
+    0.3152500000000001,
+    0.0,
+    20
+   ],
+   "T1new|Lu|10.0": [
+    0.7615000000000001,
+    0.39,
+    20
+   ],
+   "T1new|Lu|3.0": [
+    0.5337500000000001,
+    0.075,
+    20
+   ],
+   "T1new|act|0.14285714285714285": [
+    0.018,
+    0.0,
+    20
+   ],
+   "T1new|act|1.0": [
+    0.03600000000000001,
+    0.0,
+    20
+   ],
+   "T1|Lu|0.14285714285714285": [
+    0.0455,
+    0.03,
+    10
+   ],
+   "T1|Lu|0.3333333333333333": [
+    0.11605263157894737,
+    0.0,
+    19
+   ],
+   "T1|Lu|1.0": [
+    0.41949999999999993,
+    0.0,
+    20
+   ],
+   "T1|Lu|10.0": [
+    0.8414999999999999,
+    0.47,
+    20
+   ],
+   "T1|Lu|3.0": [
+    0.66775,
+    0.195,
+    20
+   ],
+   "T1|act|0.14285714285714285": [
+    0.0045,
+    0.0,
+    20
+   ],
+   "T1|act|1.0": [
+    0.009000000000000003,
+    0.0,
+    20
+   ]
+  },
+  "service-role-autoscaling": {
+   "T1new|Lu|0.03333333333333333": [
+    0.295,
+    0.295,
+    5
+   ],
+   "T1new|Lu|0.14285714285714285": [
+    0.5405,
+    0.295,
+    20
+   ],
+   "T1new|Lu|0.3333333333333333": [
+    0.9975000000000002,
+    0.995,
+    20
+   ],
+   "T1new|Lu|1.0": [
+    0.9995,
+    0.995,
+    20
+   ],
+   "T1new|Lu|10.0": [
+    1.0,
+    1.0,
+    20
+   ],
+   "T1new|Lu|3.0": [
+    1.0,
+    1.0,
+    20
+   ],
+   "T1new|act|0.14285714285714285": [
+    0.0,
+    0.0,
+    20
+   ],
+   "T1new|act|1.0": [
+    0.0,
+    0.0,
+    20
+   ],
+   "T1|Lu|0.03333333333333333": [
+    0.295,
+    0.295,
+    5
+   ],
+   "T1|Lu|0.14285714285714285": [
+    0.5405,
+    0.295,
+    20
+   ],
+   "T1|Lu|0.3333333333333333": [
+    0.9975000000000002,
+    0.995,
+    20
+   ],
+   "T1|Lu|1.0": [
+    0.9995,
+    0.995,
+    20
+   ],
+   "T1|Lu|10.0": [
+    1.0,
+    1.0,
+    20
+   ],
+   "T1|Lu|3.0": [
+    1.0,
+    1.0,
+    20
+   ],
+   "T1|act|0.14285714285714285": [
+    0.0,
+    0.0,
+    20
+   ],
+   "T1|act|1.0": [
+    0.0,
+    0.0,
+    20
+   ]
+  },
+  "service-role-devopsguru": {
+   "T1|Lu|0.03333333333333333": [
+    1.0,
+    1.0,
+    18
+   ],
+   "T1|Lu|0.14285714285714285": [
+    1.0,
+    1.0,
+    20
+   ],
+   "T1|Lu|0.3333333333333333": [
+    1.0,
+    1.0,
+    20
+   ],
+   "T1|Lu|1.0": [
+    1.0,
+    1.0,
+    20
+   ],
+   "T1|Lu|10.0": [
+    1.0,
+    1.0,
+    20
+   ],
+   "T1|Lu|3.0": [
+    1.0,
+    1.0,
+    20
+   ],
+   "T1|act|0.14285714285714285": [
+    0.0,
+    0.0,
+    20
+   ],
+   "T1|act|1.0": [
+    0.0,
+    0.0,
+    20
+   ]
+  },
+  "service-role-ecs": {
+   "T1new|Lu|0.03333333333333333": [
+    0.125,
+    0.125,
+    19
+   ],
+   "T1new|Lu|0.14285714285714285": [
+    0.9885000000000002,
+    0.885,
+    20
+   ],
+   "T1new|Lu|0.3333333333333333": [
+    0.9957499999999999,
+    0.915,
+    20
+   ],
+   "T1new|Lu|1.0": [
+    1.0,
+    1.0,
+    20
+   ],
+   "T1new|Lu|10.0": [
+    1.0,
+    1.0,
+    20
+   ],
+   "T1new|Lu|3.0": [
+    1.0,
+    1.0,
+    20
+   ],
+   "T1new|act|0.14285714285714285": [
+    0.10500000000000001,
+    0.105,
+    20
+   ],
+   "T1new|act|1.0": [
+    0.10500000000000001,
+    0.105,
+    20
+   ],
+   "T1|Lu|0.03333333333333333": [
+    0.125,
+    0.125,
+    19
+   ],
+   "T1|Lu|0.14285714285714285": [
+    0.9885000000000002,
+    0.885,
+    20
+   ],
+   "T1|Lu|0.3333333333333333": [
+    0.9957499999999999,
+    0.915,
+    20
+   ],
+   "T1|Lu|1.0": [
+    1.0,
+    1.0,
+    20
+   ],
+   "T1|Lu|10.0": [
+    1.0,
+    1.0,
+    20
+   ],
+   "T1|Lu|3.0": [
+    1.0,
+    1.0,
+    20
+   ],
+   "T1|act|0.14285714285714285": [
+    0.10500000000000001,
+    0.105,
+    20
+   ],
+   "T1|act|1.0": [
+    0.10500000000000001,
+    0.105,
+    20
+   ]
+  },
+  "service-role-eks": {
+   "T1new|Lu|0.14285714285714285": [
+    0.82,
+    0.82,
+    20
+   ],
+   "T1new|Lu|0.3333333333333333": [
+    1.0,
+    1.0,
+    20
+   ],
+   "T1new|Lu|1.0": [
+    1.0,
+    1.0,
+    20
+   ],
+   "T1new|Lu|10.0": [
+    1.0,
+    1.0,
+    20
+   ],
+   "T1new|Lu|3.0": [
+    1.0,
+    1.0,
+    20
+   ],
+   "T1new|act|0.14285714285714285": [
+    0.10500000000000001,
+    0.105,
+    20
+   ],
+   "T1new|act|1.0": [
+    0.10500000000000001,
+    0.105,
+    20
+   ],
+   "T1|Lu|0.14285714285714285": [
+    0.8299999999999998,
+    0.83,
+    20
+   ],
+   "T1|Lu|0.3333333333333333": [
+    1.0,
+    1.0,
+    20
+   ],
+   "T1|Lu|1.0": [
+    1.0,
+    1.0,
+    20
+   ],
+   "T1|Lu|10.0": [
+    1.0,
+    1.0,
+    20
+   ],
+   "T1|Lu|3.0": [
+    1.0,
+    1.0,
+    20
+   ],
+   "T1|act|0.14285714285714285": [
+    0.19499999999999998,
+    0.195,
+    20
+   ],
+   "T1|act|1.0": [
+    0.19499999999999998,
+    0.195,
+    20
+   ]
+  },
+  "service-role-elb": {
+   "T1new|Lu|0.03333333333333333": [
+    1.0,
+    1.0,
+    18
+   ],
+   "T1new|Lu|0.14285714285714285": [
+    1.0,
+    1.0,
+    18
+   ],
+   "T1new|Lu|0.3333333333333333": [
+    1.0,
+    1.0,
+    18
+   ],
+   "T1new|Lu|1.0": [
+    1.0,
+    1.0,
+    18
+   ],
+   "T1new|Lu|10.0": [
+    1.0,
+    1.0,
+    18
+   ],
+   "T1new|Lu|3.0": [
+    1.0,
+    1.0,
+    18
+   ],
+   "T1new|act|0.14285714285714285": [
+    0.48000000000000004,
+    0.48,
+    18
+   ],
+   "T1new|act|1.0": [
+    0.48000000000000004,
+    0.48,
+    18
+   ],
+   "T1|Lu|0.03333333333333333": [
+    1.0,
+    1.0,
+    18
+   ],
+   "T1|Lu|0.14285714285714285": [
+    1.0,
+    1.0,
+    18
+   ],
+   "T1|Lu|0.3333333333333333": [
+    1.0,
+    1.0,
+    18
+   ],
+   "T1|Lu|1.0": [
+    1.0,
+    1.0,
+    18
+   ],
+   "T1|Lu|10.0": [
+    1.0,
+    1.0,
+    18
+   ],
+   "T1|Lu|3.0": [
+    1.0,
+    1.0,
+    18
+   ],
+   "T1|act|0.14285714285714285": [
+    0.48000000000000004,
+    0.48,
+    18
+   ],
+   "T1|act|1.0": [
+    0.48000000000000004,
+    0.48,
+    18
+   ]
+  },
+  "service-role-rds": {
+   "T1new|Lu|0.03333333333333333": [
+    1.0,
+    1.0,
+    1
+   ],
+   "T1new|Lu|0.14285714285714285": [
+    1.0,
+    1.0,
+    1
+   ],
+   "T1new|Lu|0.3333333333333333": [
+    1.0,
+    1.0,
+    1
+   ],
+   "T1new|Lu|1.0": [
+    1.0,
+    1.0,
+    1
+   ],
+   "T1new|Lu|10.0": [
+    1.0,
+    1.0,
+    1
+   ],
+   "T1new|Lu|3.0": [
+    1.0,
+    1.0,
+    1
+   ],
+   "T1new|act|0.14285714285714285": [
+    0.0,
+    0.0,
+    1
+   ],
+   "T1new|act|1.0": [
+    0.0,
+    0.0,
+    1
+   ],
+   "T1|Lu|0.03333333333333333": [
+    1.0,
+    1.0,
+    1
+   ],
+   "T1|Lu|0.14285714285714285": [
+    1.0,
+    1.0,
+    1
+   ],
+   "T1|Lu|0.3333333333333333": [
+    1.0,
+    1.0,
+    1
+   ],
+   "T1|Lu|1.0": [
+    1.0,
+    1.0,
+    1
+   ],
+   "T1|Lu|10.0": [
+    1.0,
+    1.0,
+    1
+   ],
+   "T1|Lu|3.0": [
+    1.0,
+    1.0,
+    1
+   ],
+   "T1|act|0.14285714285714285": [
+    0.0,
+    0.0,
+    1
+   ],
+   "T1|act|1.0": [
+    0.0,
+    0.0,
+    1
+   ]
+  },
+  "service-role-sso": {
+   "T1new|Lu|0.03333333333333333": [
+    0.0,
+    0.0,
+    4
+   ],
+   "T1new|Lu|0.14285714285714285": [
+    0.0,
+    0.0,
+    20
+   ],
+   "T1new|Lu|0.3333333333333333": [
+    0.0,
+    0.0,
+    20
+   ],
+   "T1new|Lu|1.0": [
+    0.25,
+    0.0,
+    20
+   ],
+   "T1new|Lu|10.0": [
+    0.25,
+    0.0,
+    20
+   ],
+   "T1new|Lu|3.0": [
+    0.25,
+    0.0,
+    20
+   ],
+   "T1new|act|0.14285714285714285": [
+    0.0,
+    0.0,
+    20
+   ],
+   "T1new|act|1.0": [
+    0.0,
+    0.0,
+    20
+   ],
+   "T1|Lu|0.03333333333333333": [
+    0.0,
+    0.0,
+    4
+   ],
+   "T1|Lu|0.14285714285714285": [
+    0.0,
+    0.0,
+    20
+   ],
+   "T1|Lu|0.3333333333333333": [
+    0.0,
+    0.0,
+    20
+   ],
+   "T1|Lu|1.0": [
+    0.25,
+    0.0,
+    20
+   ],
+   "T1|Lu|10.0": [
+    0.25,
+    0.0,
+    20
+   ],
+   "T1|Lu|3.0": [
+    0.25,
+    0.0,
+    20
+   ],
+   "T1|act|0.14285714285714285": [
+    0.0,
+    0.0,
+    20
+   ],
+   "T1|act|1.0": [
+    0.0,
+    0.0,
+    20
+   ]
+  }
+ },
+ "judge": {
+  "admin-sso-role": {
+   "full": [
+    "1/30",
+    "1/7",
+    "1/3",
+    "1",
+    "3",
+    "10"
+   ],
+   "act_only": [
+    "1/7",
+    "1"
+   ]
+  },
+  "analytics-lambda-role": {
+   "full": [
+    "1/30",
+    "1/7",
+    "1/3",
+    "1",
+    "3",
+    "10"
+   ],
+   "act_only": [
+    "1/7",
+    "1"
+   ]
+  },
+  "apigw-logs-role": {
+   "full": [],
+   "act_only": []
+  },
+  "app-platform-role": {
+   "full": [
+    "1/30",
+    "1/7",
+    "1/3",
+    "1",
+    "3",
+    "10"
+   ],
+   "act_only": [
+    "1/7",
+    "1"
+   ]
+  },
+  "backend-codedeploy-role": {
+   "full": [
+    "1/7",
+    "1/3",
+    "1",
+    "3",
+    "10"
+   ],
+   "act_only": [
+    "1/7",
+    "1"
+   ]
+  },
+  "ec2-instance-role": {
+   "full": [],
+   "act_only": []
+  },
+  "ecs-task-exec-role": {
+   "full": [
+    "1/30",
+    "1/7",
+    "1/3",
+    "1",
+    "3",
+    "10"
+   ],
+   "act_only": [
+    "1/7",
+    "1"
+   ]
+  },
+  "logproc-lambda-role": {
+   "full": [
+    "1/7",
+    "1/3",
+    "1",
+    "3",
+    "10"
+   ],
+   "act_only": [
+    "1/7",
+    "1"
+   ]
+  },
+  "marketplace-lambda-role": {
+   "full": [
+    "1/30",
+    "1/7",
+    "1/3",
+    "1",
+    "3",
+    "10"
+   ],
+   "act_only": [
+    "1/7",
+    "1"
+   ]
+  },
+  "marketplace-resolve-role-1": {
+   "full": [
+    "1",
+    "3",
+    "10"
+   ],
+   "act_only": [
+    "1/7",
+    "1"
+   ]
+  },
+  "marketplace-resolve-role-test": {
+   "full": [
+    "1/7",
+    "1/3",
+    "1",
+    "3",
+    "10"
+   ],
+   "act_only": [
+    "1/7",
+    "1"
+   ]
+  },
+  "monitoring-role-rds": {
+   "full": [
+    "1/7",
+    "1/3",
+    "1",
+    "3",
+    "10"
+   ],
+   "act_only": [
+    "1/7",
+    "1"
+   ]
+  },
+  "secaudit-admin": {
+   "full": [
+    "1/7",
+    "1/3",
+    "1",
+    "3",
+    "10"
+   ],
+   "act_only": [
+    "1/7",
+    "1"
+   ]
+  },
+  "secaudit-role": {
+   "full": [
+    "1/7",
+    "1/3",
+    "1",
+    "3",
+    "10"
+   ],
+   "act_only": [
+    "1/7",
+    "1"
+   ]
+  },
+  "secaudit-role-b": {
+   "full": [
+    "1/7",
+    "1/3",
+    "1",
+    "3",
+    "10"
+   ],
+   "act_only": [
+    "1/7",
+    "1"
+   ]
+  },
+  "service-role-autoscaling": {
+   "full": [
+    "1/30",
+    "1/7",
+    "1/3",
+    "1",
+    "3",
+    "10"
+   ],
+   "act_only": [
+    "1/7",
+    "1"
+   ]
+  },
+  "service-role-devopsguru": {
+   "full": [
+    "1/30",
+    "1/7",
+    "1/3",
+    "1",
+    "3",
+    "10"
+   ],
+   "act_only": [
+    "1/7",
+    "1"
+   ]
+  },
+  "service-role-ecs": {
+   "full": [
+    "1/30",
+    "1/7",
+    "1/3",
+    "1",
+    "3",
+    "10"
+   ],
+   "act_only": [
+    "1/7",
+    "1"
+   ]
+  },
+  "service-role-eks": {
+   "full": [
+    "1/7",
+    "1/3",
+    "1",
+    "3",
+    "10"
+   ],
+   "act_only": [
+    "1/7",
+    "1"
+   ]
+  },
+  "service-role-elb": {
+   "full": [
+    "1/30",
+    "1/7",
+    "1/3",
+    "1",
+    "3",
+    "10"
+   ],
+   "act_only": [
+    "1/7",
+    "1"
+   ]
+  },
+  "service-role-rds": {
+   "full": [
+    "1/30",
+    "1/7",
+    "1/3",
+    "1",
+    "3",
+    "10"
+   ],
+   "act_only": [
+    "1/7",
+    "1"
+   ]
+  },
+  "service-role-sso": {
+   "full": [
+    "1/30",
+    "1/7",
+    "1/3",
+    "1",
+    "3",
+    "10"
+   ],
+   "act_only": [
+    "1/7",
+    "1"
+   ]
+  }
+ },
+ "pooled": {
+  "Lu|1/30": {
+   "judged": 11,
+   "T1": {
+    "n": 11,
+    "mean": 0.6157670454545454,
+    "worst": 0.610909090909091,
+    "lowest": 0.0,
+    "identities": [
+     "admin-sso-role",
+     "analytics-lambda-role",
+     "app-platform-role",
+     "ecs-task-exec-role",
+     "marketplace-lambda-role",
+     "service-role-autoscaling",
+     "service-role-devopsguru",
+     "service-role-ecs",
+     "service-role-elb",
+     "service-role-rds",
+     "service-role-sso"
+    ]
+   },
+   "T1new": {
+    "n": 10,
+    "mean": 0.5467187499999999,
+    "worst": 0.5349999999999999,
+    "lowest": 0.0,
+    "identities": [
+     "admin-sso-role",
+     "analytics-lambda-role",
+     "app-platform-role",
+     "ecs-task-exec-role",
+     "marketplace-lambda-role",
+     "service-role-autoscaling",
+     "service-role-ecs",
+     "service-role-elb",
+     "service-role-rds",
+     "service-role-sso"
+    ]
+   },
+   "T1_on_T1new_identities": {
+    "n": 10,
+    "mean": 0.57734375,
+    "worst": 0.5720000000000001,
+    "lowest": 0.0,
+    "identities": [
+     "admin-sso-role",
+     "analytics-lambda-role",
+     "app-platform-role",
+     "ecs-task-exec-role",
+     "marketplace-lambda-role",
+     "service-role-autoscaling",
+     "service-role-ecs",
+     "service-role-elb",
+     "service-role-rds",
+     "service-role-sso"
+    ]
+   }
+  },
+  "Lu|1/7": {
+   "judged": 19,
+   "T1": {
+    "n": 18,
+    "mean": 0.824388888888889,
+    "worst": 0.8038888888888889,
+    "lowest": 0.0,
+    "identities": [
+     "admin-sso-role",
+     "analytics-lambda-role",
+     "app-platform-role",
+     "ecs-task-exec-role",
+     "logproc-lambda-role",
+     "marketplace-lambda-role",
+     "marketplace-resolve-role-test",
+     "monitoring-role-rds",
+     "secaudit-admin",
+     "secaudit-role",
+     "secaudit-role-b",
+     "service-role-autoscaling",
+     "service-role-devopsguru",
+     "service-role-ecs",
+     "service-role-eks",
+     "service-role-elb",
+     "service-role-rds",
+     "service-role-sso"
+    ]
+   },
+   "T1new": {
+    "n": 17,
+    "mean": 0.8114411764705882,
+    "worst": 0.7908823529411765,
+    "lowest": 0.0,
+    "identities": [
+     "admin-sso-role",
+     "analytics-lambda-role",
+     "app-platform-role",
+     "ecs-task-exec-role",
+     "logproc-lambda-role",
+     "marketplace-lambda-role",
+     "marketplace-resolve-role-test",
+     "monitoring-role-rds",
+     "secaudit-admin",
+     "secaudit-role",
+     "secaudit-role-b",
+     "service-role-autoscaling",
+     "service-role-ecs",
+     "service-role-eks",
+     "service-role-elb",
+     "service-role-rds",
+     "service-role-sso"
+    ]
+   },
+   "T1_on_T1new_identities": {
+    "n": 17,
+    "mean": 0.8140588235294118,
+    "worst": 0.7923529411764705,
+    "lowest": 0.0,
+    "identities": [
+     "admin-sso-role",
+     "analytics-lambda-role",
+     "app-platform-role",
+     "ecs-task-exec-role",
+     "logproc-lambda-role",
+     "marketplace-lambda-role",
+     "marketplace-resolve-role-test",
+     "monitoring-role-rds",
+     "secaudit-admin",
+     "secaudit-role",
+     "secaudit-role-b",
+     "service-role-autoscaling",
+     "service-role-ecs",
+     "service-role-eks",
+     "service-role-elb",
+     "service-role-rds",
+     "service-role-sso"
+    ]
+   }
+  },
+  "Lu|1/3": {
+   "judged": 19,
+   "T1": {
+    "n": 18,
+    "mean": 0.8637251461988305,
+    "worst": 0.8524999999999999,
+    "lowest": 0.0,
+    "identities": [
+     "admin-sso-role",
+     "analytics-lambda-role",
+     "app-platform-role",
+     "ecs-task-exec-role",
+     "logproc-lambda-role",
+     "marketplace-lambda-role",
+     "marketplace-resolve-role-test",
+     "monitoring-role-rds",
+     "secaudit-admin",
+     "secaudit-role",
+     "secaudit-role-b",
+     "service-role-autoscaling",
+     "service-role-devopsguru",
+     "service-role-ecs",
+     "service-role-eks",
+     "service-role-elb",
+     "service-role-rds",
+     "service-role-sso"
+    ]
+   },
+   "T1new": {
+    "n": 17,
+    "mean": 0.8507708978328173,
+    "worst": 0.8426470588235294,
+    "lowest": 0.0,
+    "identities": [
+     "admin-sso-role",
+     "analytics-lambda-role",
+     "app-platform-role",
+     "ecs-task-exec-role",
+     "logproc-lambda-role",
+     "marketplace-lambda-role",
+     "marketplace-resolve-role-test",
+     "monitoring-role-rds",
+     "secaudit-admin",
+     "secaudit-role",
+     "secaudit-role-b",
+     "service-role-autoscaling",
+     "service-role-ecs",
+     "service-role-eks",
+     "service-role-elb",
+     "service-role-rds",
+     "service-role-sso"
+    ]
+   },
+   "T1_on_T1new_identities": {
+    "n": 17,
+    "mean": 0.8557089783281734,
+    "worst": 0.8438235294117646,
+    "lowest": 0.0,
+    "identities": [
+     "admin-sso-role",
+     "analytics-lambda-role",
+     "app-platform-role",
+     "ecs-task-exec-role",
+     "logproc-lambda-role",
+     "marketplace-lambda-role",
+     "marketplace-resolve-role-test",
+     "monitoring-role-rds",
+     "secaudit-admin",
+     "secaudit-role",
+     "secaudit-role-b",
+     "service-role-autoscaling",
+     "service-role-ecs",
+     "service-role-eks",
+     "service-role-elb",
+     "service-role-rds",
+     "service-role-sso"
+    ]
+   }
+  },
+  "Lu|1": {
+   "judged": 20,
+   "T1": {
+    "n": 20,
+    "mean": 0.9163428571428571,
+    "worst": 0.87425,
+    "lowest": 0.0,
+    "identities": [
+     "admin-sso-role",
+     "analytics-lambda-role",
+     "app-platform-role",
+     "backend-codedeploy-role",
+     "ecs-task-exec-role",
+     "logproc-lambda-role",
+     "marketplace-lambda-role",
+     "marketplace-resolve-role-1",
+     "marketplace-resolve-role-test",
+     "monitoring-role-rds",
+     "secaudit-admin",
+     "secaudit-role",
+     "secaudit-role-b",
+     "service-role-autoscaling",
+     "service-role-devopsguru",
+     "service-role-ecs",
+     "service-role-eks",
+     "service-role-elb",
+     "service-role-rds",
+     "service-role-sso"
+    ]
+   },
+   "T1new": {
+    "n": 19,
+    "mean": 0.9056447368421053,
+    "worst": 0.866578947368421,
+    "lowest": 0.0,
+    "identities": [
+     "admin-sso-role",
+     "analytics-lambda-role",
+     "app-platform-role",
+     "backend-codedeploy-role",
+     "ecs-task-exec-role",
+     "logproc-lambda-role",
+     "marketplace-lambda-role",
+     "marketplace-resolve-role-1",
+     "marketplace-resolve-role-test",
+     "monitoring-role-rds",
+     "secaudit-admin",
+     "secaudit-role",
+     "secaudit-role-b",
+     "service-role-autoscaling",
+     "service-role-ecs",
+     "service-role-eks",
+     "service-role-elb",
+     "service-role-rds",
+     "service-role-sso"
+    ]
+   },
+   "T1_on_T1new_identities": {
+    "n": 19,
+    "mean": 0.9119398496240602,
+    "worst": 0.8676315789473684,
+    "lowest": 0.0,
+    "identities": [
+     "admin-sso-role",
+     "analytics-lambda-role",
+     "app-platform-role",
+     "backend-codedeploy-role",
+     "ecs-task-exec-role",
+     "logproc-lambda-role",
+     "marketplace-lambda-role",
+     "marketplace-resolve-role-1",
+     "marketplace-resolve-role-test",
+     "monitoring-role-rds",
+     "secaudit-admin",
+     "secaudit-role",
+     "secaudit-role-b",
+     "service-role-autoscaling",
+     "service-role-ecs",
+     "service-role-eks",
+     "service-role-elb",
+     "service-role-rds",
+     "service-role-sso"
+    ]
+   }
+  },
+  "Lu|3": {
+   "judged": 20,
+   "T1": {
+    "n": 20,
+    "mean": 0.9347625,
+    "worst": 0.88475,
+    "lowest": 0.0,
+    "identities": [
+     "admin-sso-role",
+     "analytics-lambda-role",
+     "app-platform-role",
+     "backend-codedeploy-role",
+     "ecs-task-exec-role",
+     "logproc-lambda-role",
+     "marketplace-lambda-role",
+     "marketplace-resolve-role-1",
+     "marketplace-resolve-role-test",
+     "monitoring-role-rds",
+     "secaudit-admin",
+     "secaudit-role",
+     "secaudit-role-b",
+     "service-role-autoscaling",
+     "service-role-devopsguru",
+     "service-role-ecs",
+     "service-role-eks",
+     "service-role-elb",
+     "service-role-rds",
+     "service-role-sso"
+    ]
+   },
+   "T1new": {
+    "n": 19,
+    "mean": 0.92375,
+    "worst": 0.8710526315789474,
+    "lowest": 0.0,
+    "identities": [
+     "admin-sso-role",
+     "analytics-lambda-role",
+     "app-platform-role",
+     "backend-codedeploy-role",
+     "ecs-task-exec-role",
+     "logproc-lambda-role",
+     "marketplace-lambda-role",
+     "marketplace-resolve-role-1",
+     "marketplace-resolve-role-test",
+     "monitoring-role-rds",
+     "secaudit-admin",
+     "secaudit-role",
+     "secaudit-role-b",
+     "service-role-autoscaling",
+     "service-role-ecs",
+     "service-role-eks",
+     "service-role-elb",
+     "service-role-rds",
+     "service-role-sso"
+    ]
+   },
+   "T1_on_T1new_identities": {
+    "n": 19,
+    "mean": 0.9313289473684211,
+    "worst": 0.8786842105263158,
+    "lowest": 0.0,
+    "identities": [
+     "admin-sso-role",
+     "analytics-lambda-role",
+     "app-platform-role",
+     "backend-codedeploy-role",
+     "ecs-task-exec-role",
+     "logproc-lambda-role",
+     "marketplace-lambda-role",
+     "marketplace-resolve-role-1",
+     "marketplace-resolve-role-test",
+     "monitoring-role-rds",
+     "secaudit-admin",
+     "secaudit-role",
+     "secaudit-role-b",
+     "service-role-autoscaling",
+     "service-role-ecs",
+     "service-role-eks",
+     "service-role-elb",
+     "service-role-rds",
+     "service-role-sso"
+    ]
+   }
+  },
+  "Lu|10": {
+   "judged": 20,
+   "T1": {
+    "n": 20,
+    "mean": 0.947325,
+    "worst": 0.8985,
+    "lowest": 0.0,
+    "identities": [
+     "admin-sso-role",
+     "analytics-lambda-role",
+     "app-platform-role",
+     "backend-codedeploy-role",
+     "ecs-task-exec-role",
+     "logproc-lambda-role",
+     "marketplace-lambda-role",
+     "marketplace-resolve-role-1",
+     "marketplace-resolve-role-test",
+     "monitoring-role-rds",
+     "secaudit-admin",
+     "secaudit-role",
+     "secaudit-role-b",
+     "service-role-autoscaling",
+     "service-role-devopsguru",
+     "service-role-ecs",
+     "service-role-eks",
+     "service-role-elb",
+     "service-role-rds",
+     "service-role-sso"
+    ]
+   },
+   "T1new": {
+    "n": 19,
+    "mean": 0.940078947368421,
+    "worst": 0.8876315789473685,
+    "lowest": 0.0,
+    "identities": [
+     "admin-sso-role",
+     "analytics-lambda-role",
+     "app-platform-role",
+     "backend-codedeploy-role",
+     "ecs-task-exec-role",
+     "logproc-lambda-role",
+     "marketplace-lambda-role",
+     "marketplace-resolve-role-1",
+     "marketplace-resolve-role-test",
+     "monitoring-role-rds",
+     "secaudit-admin",
+     "secaudit-role",
+     "secaudit-role-b",
+     "service-role-autoscaling",
+     "service-role-ecs",
+     "service-role-eks",
+     "service-role-elb",
+     "service-role-rds",
+     "service-role-sso"
+    ]
+   },
+   "T1_on_T1new_identities": {
+    "n": 19,
+    "mean": 0.9445526315789474,
+    "worst": 0.893157894736842,
+    "lowest": 0.0,
+    "identities": [
+     "admin-sso-role",
+     "analytics-lambda-role",
+     "app-platform-role",
+     "backend-codedeploy-role",
+     "ecs-task-exec-role",
+     "logproc-lambda-role",
+     "marketplace-lambda-role",
+     "marketplace-resolve-role-1",
+     "marketplace-resolve-role-test",
+     "monitoring-role-rds",
+     "secaudit-admin",
+     "secaudit-role",
+     "secaudit-role-b",
+     "service-role-autoscaling",
+     "service-role-ecs",
+     "service-role-eks",
+     "service-role-elb",
+     "service-role-rds",
+     "service-role-sso"
+    ]
+   }
+  },
+  "act|1/7": {
+   "judged_act": 20,
+   "judged_full": 19,
+   "T1_own": {
+    "n": 19,
+    "mean": 0.06805075187969925,
+    "worst": 0.06631578947368422,
+    "lowest": 0.0,
+    "identities": [
+     "admin-sso-role",
+     "analytics-lambda-role",
+     "app-platform-role",
+     "ecs-task-exec-role",
+     "logproc-lambda-role",
+     "marketplace-lambda-role",
+     "marketplace-resolve-role-1",
+     "marketplace-resolve-role-test",
+     "monitoring-role-rds",
+     "secaudit-admin",
+     "secaudit-role",
+     "secaudit-role-b",
+     "service-role-autoscaling",
+     "service-role-devopsguru",
+     "service-role-ecs",
+     "service-role-eks",
+     "service-role-elb",
+     "service-role-rds",
+     "service-role-sso"
+    ]
+   },
+   "T1new_own": {
+    "n": 18,
+    "mean": 0.06706944444444446,
+    "worst": 0.065,
+    "lowest": 0.0,
+    "identities": [
+     "admin-sso-role",
+     "analytics-lambda-role",
+     "app-platform-role",
+     "ecs-task-exec-role",
+     "logproc-lambda-role",
+     "marketplace-lambda-role",
+     "marketplace-resolve-role-1",
+     "marketplace-resolve-role-test",
+     "monitoring-role-rds",
+     "secaudit-admin",
+     "secaudit-role",
+     "secaudit-role-b",
+     "service-role-autoscaling",
+     "service-role-ecs",
+     "service-role-eks",
+     "service-role-elb",
+     "service-role-rds",
+     "service-role-sso"
+    ]
+   },
+   "T1_common": {
+    "n": 18,
+    "mean": 0.06877579365079366,
+    "worst": 0.06694444444444445,
+    "lowest": 0.0,
+    "identities": [
+     "admin-sso-role",
+     "analytics-lambda-role",
+     "app-platform-role",
+     "ecs-task-exec-role",
+     "logproc-lambda-role",
+     "marketplace-lambda-role",
+     "marketplace-resolve-role-test",
+     "monitoring-role-rds",
+     "secaudit-admin",
+     "secaudit-role",
+     "secaudit-role-b",
+     "service-role-autoscaling",
+     "service-role-devopsguru",
+     "service-role-ecs",
+     "service-role-eks",
+     "service-role-elb",
+     "service-role-rds",
+     "service-role-sso"
+    ]
+   },
+   "T1new_common": {
+    "n": 17,
+    "mean": 0.06777941176470588,
+    "worst": 0.06558823529411764,
+    "lowest": 0.0,
+    "identities": [
+     "admin-sso-role",
+     "analytics-lambda-role",
+     "app-platform-role",
+     "ecs-task-exec-role",
+     "logproc-lambda-role",
+     "marketplace-lambda-role",
+     "marketplace-resolve-role-test",
+     "monitoring-role-rds",
+     "secaudit-admin",
+     "secaudit-role",
+     "secaudit-role-b",
+     "service-role-autoscaling",
+     "service-role-ecs",
+     "service-role-eks",
+     "service-role-elb",
+     "service-role-rds",
+     "service-role-sso"
+    ]
+   },
+   "T1_common_on_T1new_identities": {
+    "n": 17,
+    "mean": 0.07282142857142858,
+    "worst": 0.07088235294117648,
+    "lowest": 0.0,
+    "identities": [
+     "admin-sso-role",
+     "analytics-lambda-role",
+     "app-platform-role",
+     "ecs-task-exec-role",
+     "logproc-lambda-role",
+     "marketplace-lambda-role",
+     "marketplace-resolve-role-test",
+     "monitoring-role-rds",
+     "secaudit-admin",
+     "secaudit-role",
+     "secaudit-role-b",
+     "service-role-autoscaling",
+     "service-role-ecs",
+     "service-role-eks",
+     "service-role-elb",
+     "service-role-rds",
+     "service-role-sso"
+    ]
+   }
+  },
+  "act|1": {
+   "judged_act": 20,
+   "judged_full": 20,
+   "T1_own": {
+    "n": 20,
+    "mean": 0.07185,
+    "worst": 0.06575,
+    "lowest": 0.0,
+    "identities": [
+     "admin-sso-role",
+     "analytics-lambda-role",
+     "app-platform-role",
+     "backend-codedeploy-role",
+     "ecs-task-exec-role",
+     "logproc-lambda-role",
+     "marketplace-lambda-role",
+     "marketplace-resolve-role-1",
+     "marketplace-resolve-role-test",
+     "monitoring-role-rds",
+     "secaudit-admin",
+     "secaudit-role",
+     "secaudit-role-b",
+     "service-role-autoscaling",
+     "service-role-devopsguru",
+     "service-role-ecs",
+     "service-role-eks",
+     "service-role-elb",
+     "service-role-rds",
+     "service-role-sso"
+    ]
+   },
+   "T1new_own": {
+    "n": 19,
+    "mean": 0.07161842105263158,
+    "worst": 0.06447368421052632,
+    "lowest": 0.0,
+    "identities": [
+     "admin-sso-role",
+     "analytics-lambda-role",
+     "app-platform-role",
+     "backend-codedeploy-role",
+     "ecs-task-exec-role",
+     "logproc-lambda-role",
+     "marketplace-lambda-role",
+     "marketplace-resolve-role-1",
+     "marketplace-resolve-role-test",
+     "monitoring-role-rds",
+     "secaudit-admin",
+     "secaudit-role",
+     "secaudit-role-b",
+     "service-role-autoscaling",
+     "service-role-ecs",
+     "service-role-eks",
+     "service-role-elb",
+     "service-role-rds",
+     "service-role-sso"
+    ]
+   },
+   "T1_common": {
+    "n": 20,
+    "mean": 0.07185,
+    "worst": 0.06575,
+    "lowest": 0.0,
+    "identities": [
+     "admin-sso-role",
+     "analytics-lambda-role",
+     "app-platform-role",
+     "backend-codedeploy-role",
+     "ecs-task-exec-role",
+     "logproc-lambda-role",
+     "marketplace-lambda-role",
+     "marketplace-resolve-role-1",
+     "marketplace-resolve-role-test",
+     "monitoring-role-rds",
+     "secaudit-admin",
+     "secaudit-role",
+     "secaudit-role-b",
+     "service-role-autoscaling",
+     "service-role-devopsguru",
+     "service-role-ecs",
+     "service-role-eks",
+     "service-role-elb",
+     "service-role-rds",
+     "service-role-sso"
+    ]
+   },
+   "T1new_common": {
+    "n": 19,
+    "mean": 0.07161842105263158,
+    "worst": 0.06447368421052632,
+    "lowest": 0.0,
+    "identities": [
+     "admin-sso-role",
+     "analytics-lambda-role",
+     "app-platform-role",
+     "backend-codedeploy-role",
+     "ecs-task-exec-role",
+     "logproc-lambda-role",
+     "marketplace-lambda-role",
+     "marketplace-resolve-role-1",
+     "marketplace-resolve-role-test",
+     "monitoring-role-rds",
+     "secaudit-admin",
+     "secaudit-role",
+     "secaudit-role-b",
+     "service-role-autoscaling",
+     "service-role-ecs",
+     "service-role-eks",
+     "service-role-elb",
+     "service-role-rds",
+     "service-role-sso"
+    ]
+   },
+   "T1_common_on_T1new_identities": {
+    "n": 19,
+    "mean": 0.07563157894736842,
+    "worst": 0.06921052631578947,
+    "lowest": 0.0,
+    "identities": [
+     "admin-sso-role",
+     "analytics-lambda-role",
+     "app-platform-role",
+     "backend-codedeploy-role",
+     "ecs-task-exec-role",
+     "logproc-lambda-role",
+     "marketplace-lambda-role",
+     "marketplace-resolve-role-1",
+     "marketplace-resolve-role-test",
+     "monitoring-role-rds",
+     "secaudit-admin",
+     "secaudit-role",
+     "secaudit-role-b",
+     "service-role-autoscaling",
+     "service-role-ecs",
+     "service-role-eks",
+     "service-role-elb",
+     "service-role-rds",
+     "service-role-sso"
+    ]
+   }
+  }
+ }
+}

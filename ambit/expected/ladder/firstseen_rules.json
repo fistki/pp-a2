@@ -1,0 +1,647 @@
+{
+ "first-seen action group": {
+  "all": 0.6522002253339771,
+  "first": 0.6052631578947368,
+  "within3": 0.6578947368421053,
+  "n": 38,
+  "above_2b": {
+   "0.14285714285714285": 1,
+   "1.0": 1,
+   "10.0": 1
+  },
+  "alert_events_per_day": {
+   "admin-sso-role": 0.0,
+   "analytics-lambda-role": 0.0,
+   "app-platform-role": 0.0,
+   "ecs-task-exec-role": 0.0,
+   "marketplace-lambda-role": 0.0,
+   "secaudit-role": 0.0,
+   "service-role-autoscaling": 0.0,
+   "service-role-devopsguru": 0.0,
+   "service-role-ecs": 0.0,
+   "service-role-eks": 5245.76
+  },
+  "per_scenario": {
+   "v5|FL-03": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "v5|SC-LUCR3-Full": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "v7|FL-03": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "v7|SC-LUCR3-Full": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "pay_struct|PAYS-admin": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "v5|CS-01": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "v5|FL-04": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "v5|SC-Codecov-Lambda": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "v5|SC-LLMjacking": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "v7|A-COH-analytics": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "v7|FL-04": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "v7|SC-Codecov-Lambda": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "v7|SC-LLMjacking": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "pay_struct|PAYS-analytics": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "v5|FL-05": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "v5|SC-CapitalOne": [
+    0.8302752293577982,
+    0.0,
+    1.0
+   ],
+   "v5|WR-PAYLOAD-2": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "v5|WR-RATE-1": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "v7|A-COH-app-platform": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "v7|AX-PAYLOAD-2": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "v7|FL-05": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "v7|SC-CapitalOne": [
+    0.8,
+    0.0,
+    1.0
+   ],
+   "v5|SC-AMBERSQUID": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "v7|SC-AMBERSQUID": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "pay_struct|PAYS-ecstaskexec": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "v5|CS-02": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "v5|SC-SCARLETEEL": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "v7|A-COH-marketplace": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "pay_struct|PAYS-secaudit": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "v5|FL-01": [
+    0.9533333333333334,
+    1.0,
+    1.0
+   ],
+   "v5|WR-PAYLOAD-1": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "v5|WR-SUBTLE-1": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "v7|AX-PAYLOAD-1": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "v7|B-BURST-1": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "v7|FL-01": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "v7|B-RHYTHM-1": [
+    0.2,
+    0.0,
+    0.0
+   ],
+   "v7|B-RHYTHM-PURE": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "v7|SC-SCARLETEEL": [
+    1.0,
+    1.0,
+    1.0
+   ]
+  }
+ },
+ "first-seen action and target": {
+  "all": 0.6522002253339771,
+  "first": 0.6052631578947368,
+  "within3": 0.6578947368421053,
+  "n": 38,
+  "above_2b": {
+   "0.14285714285714285": 3,
+   "1.0": 2,
+   "10.0": 2
+  },
+  "alert_events_per_day": {
+   "admin-sso-role": 0.0,
+   "analytics-lambda-role": 0.0,
+   "app-platform-role": 313.21,
+   "ecs-task-exec-role": 0.0,
+   "marketplace-lambda-role": 0.0,
+   "secaudit-role": 0.0,
+   "service-role-autoscaling": 0.0,
+   "service-role-devopsguru": 0.0,
+   "service-role-ecs": 1.35,
+   "service-role-eks": 5466.02
+  },
+  "per_scenario": {
+   "v5|FL-03": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "v5|SC-LUCR3-Full": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "v7|FL-03": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "v7|SC-LUCR3-Full": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "pay_struct|PAYS-admin": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "v5|CS-01": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "v5|FL-04": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "v5|SC-Codecov-Lambda": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "v5|SC-LLMjacking": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "v7|A-COH-analytics": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "v7|FL-04": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "v7|SC-Codecov-Lambda": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "v7|SC-LLMjacking": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "pay_struct|PAYS-analytics": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "v5|FL-05": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "v5|SC-CapitalOne": [
+    0.8302752293577982,
+    0.0,
+    1.0
+   ],
+   "v5|WR-PAYLOAD-2": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "v5|WR-RATE-1": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "v7|A-COH-app-platform": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "v7|AX-PAYLOAD-2": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "v7|FL-05": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "v7|SC-CapitalOne": [
+    0.8,
+    0.0,
+    1.0
+   ],
+   "v5|SC-AMBERSQUID": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "v7|SC-AMBERSQUID": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "pay_struct|PAYS-ecstaskexec": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "v5|CS-02": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "v5|SC-SCARLETEEL": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "v7|A-COH-marketplace": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "pay_struct|PAYS-secaudit": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "v5|FL-01": [
+    0.9533333333333334,
+    1.0,
+    1.0
+   ],
+   "v5|WR-PAYLOAD-1": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "v5|WR-SUBTLE-1": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "v7|AX-PAYLOAD-1": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "v7|B-BURST-1": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "v7|FL-01": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "v7|B-RHYTHM-1": [
+    0.2,
+    0.0,
+    0.0
+   ],
+   "v7|B-RHYTHM-PURE": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "v7|SC-SCARLETEEL": [
+    1.0,
+    1.0,
+    1.0
+   ]
+  }
+ },
+ "first-seen any slot": {
+  "all": 0.9484087725259461,
+  "first": 0.8947368421052632,
+  "within3": 1.0,
+  "n": 38,
+  "above_2b": {
+   "0.14285714285714285": 6,
+   "1.0": 6,
+   "10.0": 6
+  },
+  "alert_events_per_day": {
+   "admin-sso-role": 0.0,
+   "analytics-lambda-role": 111.98,
+   "app-platform-role": 660.77,
+   "ecs-task-exec-role": 42.75,
+   "marketplace-lambda-role": 1293.94,
+   "secaudit-role": 0.0,
+   "service-role-autoscaling": 0.06,
+   "service-role-devopsguru": 0.0,
+   "service-role-ecs": 214.86,
+   "service-role-eks": 10680.32
+  },
+  "per_scenario": {
+   "v5|FL-03": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "v5|SC-LUCR3-Full": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "v7|FL-03": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "v7|SC-LUCR3-Full": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "pay_struct|PAYS-admin": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "v5|CS-01": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "v5|FL-04": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "v5|SC-Codecov-Lambda": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "v5|SC-LLMjacking": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "v7|A-COH-analytics": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "v7|FL-04": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "v7|SC-Codecov-Lambda": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "v7|SC-LLMjacking": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "pay_struct|PAYS-analytics": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "v5|FL-05": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "v5|SC-CapitalOne": [
+    0.9770642201834863,
+    0.0,
+    1.0
+   ],
+   "v5|WR-PAYLOAD-2": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "v5|WR-RATE-1": [
+    0.4691358024691358,
+    0.0,
+    1.0
+   ],
+   "v7|A-COH-app-platform": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "v7|AX-PAYLOAD-2": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "v7|FL-05": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "v7|SC-CapitalOne": [
+    0.8,
+    0.0,
+    1.0
+   ],
+   "v5|SC-AMBERSQUID": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "v7|SC-AMBERSQUID": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "pay_struct|PAYS-ecstaskexec": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "v5|CS-02": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "v5|SC-SCARLETEEL": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "v7|A-COH-marketplace": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "pay_struct|PAYS-secaudit": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "v5|FL-01": [
+    0.9933333333333333,
+    1.0,
+    1.0
+   ],
+   "v5|WR-PAYLOAD-1": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "v5|WR-SUBTLE-1": [
+    0.8,
+    0.0,
+    1.0
+   ],
+   "v7|AX-PAYLOAD-1": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "v7|B-BURST-1": [
+    0.6,
+    1.0,
+    1.0
+   ],
+   "v7|FL-01": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "v7|B-RHYTHM-1": [
+    0.5,
+    1.0,
+    1.0
+   ],
+   "v7|B-RHYTHM-PURE": [
+    0.9,
+    1.0,
+    1.0
+   ],
+   "v7|SC-SCARLETEEL": [
+    1.0,
+    1.0,
+    1.0
+   ]
+  }
+ }
+}

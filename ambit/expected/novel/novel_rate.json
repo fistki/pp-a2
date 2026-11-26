@@ -1,0 +1,200 @@
+{
+ "admin-sso-role": {
+  "n_train": 155473,
+  "vocab_train": 12,
+  "n_test": 512767,
+  "new_events": 0,
+  "new_distinct": 0,
+  "test_days": 44,
+  "new_days": 0
+ },
+ "analytics-lambda-role": {
+  "n_train": 39816,
+  "vocab_train": 2,
+  "n_test": 8950,
+  "new_events": 0,
+  "new_distinct": 0,
+  "test_days": 44,
+  "new_days": 0
+ },
+ "apigw-logs-role": {
+  "n_train": 58,
+  "vocab_train": 4,
+  "n_test": 9,
+  "new_events": 0,
+  "new_distinct": 0,
+  "test_days": 2,
+  "new_days": 0
+ },
+ "app-platform-role": {
+  "n_train": 4817372,
+  "vocab_train": 105,
+  "n_test": 783232,
+  "new_events": 0,
+  "new_distinct": 0,
+  "test_days": 35,
+  "new_days": 0
+ },
+ "backend-codedeploy-role": {
+  "n_train": 1372,
+  "vocab_train": 13,
+  "n_test": 31,
+  "new_events": 0,
+  "new_distinct": 0,
+  "test_days": 3,
+  "new_days": 0
+ },
+ "ec2-instance-role": {
+  "n_train": 88,
+  "vocab_train": 1,
+  "n_test": 9,
+  "new_events": 0,
+  "new_distinct": 0,
+  "test_days": 2,
+  "new_days": 0
+ },
+ "ecs-task-exec-role": {
+  "n_train": 22402,
+  "vocab_train": 4,
+  "n_test": 27987,
+  "new_events": 0,
+  "new_distinct": 0,
+  "test_days": 35,
+  "new_days": 0
+ },
+ "logproc-lambda-role": {
+  "n_train": 1811,
+  "vocab_train": 3,
+  "n_test": 1530,
+  "new_events": 0,
+  "new_distinct": 0,
+  "test_days": 10,
+  "new_days": 0
+ },
+ "marketplace-lambda-role": {
+  "n_train": 146,
+  "vocab_train": 5,
+  "n_test": 19834,
+  "new_events": 0,
+  "new_distinct": 0,
+  "test_days": 16,
+  "new_days": 0
+ },
+ "marketplace-resolve-role-1": {
+  "n_train": 186,
+  "vocab_train": 4,
+  "n_test": 9,
+  "new_events": 0,
+  "new_distinct": 0,
+  "test_days": 2,
+  "new_days": 0
+ },
+ "marketplace-resolve-role-test": {
+  "n_train": 93,
+  "vocab_train": 3,
+  "n_test": 31,
+  "new_events": 4,
+  "new_distinct": 1,
+  "test_days": 4,
+  "new_days": 1
+ },
+ "monitoring-role-rds": {
+  "n_train": 129,
+  "vocab_train": 4,
+  "n_test": 23,
+  "new_events": 0,
+  "new_distinct": 0,
+  "test_days": 6,
+  "new_days": 0
+ },
+ "secaudit-admin": {
+  "n_train": 4927,
+  "vocab_train": 10,
+  "n_test": 781,
+  "new_events": 0,
+  "new_distinct": 0,
+  "test_days": 10,
+  "new_days": 0
+ },
+ "secaudit-role-b": {
+  "n_train": 185715,
+  "vocab_train": 189,
+  "n_test": 1645,
+  "new_events": 0,
+  "new_distinct": 0,
+  "test_days": 1,
+  "new_days": 0
+ },
+ "secaudit-role": {
+  "n_train": 22004,
+  "vocab_train": 3,
+  "n_test": 2087,
+  "new_events": 0,
+  "new_distinct": 0,
+  "test_days": 5,
+  "new_days": 0
+ },
+ "service-role-autoscaling": {
+  "n_train": 56795,
+  "vocab_train": 26,
+  "n_test": 2802,
+  "new_events": 0,
+  "new_distinct": 0,
+  "test_days": 34,
+  "new_days": 0
+ },
+ "service-role-devopsguru": {
+  "n_train": 16279,
+  "vocab_train": 4,
+  "n_test": 2472,
+  "new_events": 0,
+  "new_distinct": 0,
+  "test_days": 35,
+  "new_days": 0
+ },
+ "service-role-ecs": {
+  "n_train": 2635200,
+  "vocab_train": 36,
+  "n_test": 348464,
+  "new_events": 0,
+  "new_distinct": 0,
+  "test_days": 35,
+  "new_days": 0
+ },
+ "service-role-eks": {
+  "n_train": 187,
+  "vocab_train": 17,
+  "n_test": 6049,
+  "new_events": 2385,
+  "new_distinct": 24,
+  "test_days": 1,
+  "new_days": 1
+ },
+ "service-role-elb": {
+  "n_train": 284,
+  "vocab_train": 6,
+  "n_test": 53,
+  "new_events": 0,
+  "new_distinct": 0,
+  "test_days": 35,
+  "new_days": 0
+ },
+ "service-role-rds": {
+  "n_train": 101,
+  "vocab_train": 11,
+  "n_test": 4,
+  "new_events": 0,
+  "new_distinct": 0,
+  "test_days": 1,
+  "new_days": 0
+ },
+ "service-role-sso": {
+  "n_train": 753,
+  "vocab_train": 6,
+  "n_test": 15,
+  "new_events": 4,
+  "new_distinct": 4,
+  "test_days": 1,
+  "new_days": 1
+ }
+}

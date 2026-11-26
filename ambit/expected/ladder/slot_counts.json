@@ -1,0 +1,80 @@
+{
+ "identity": "app-platform-role",
+ "action": "ListTagsForResource",
+ "training_events": 4817372,
+ "events_of_action": 436874,
+ "slots": [
+  {
+   "slot": "(A)",
+   "N": 4817372,
+   "D": 105,
+   "score_of_unused": 10.73
+  },
+  {
+   "slot": "(E, a)",
+   "N": 436874,
+   "D": 2,
+   "score_of_unused": 12.07
+  },
+  {
+   "slot": "(T, a, 0)",
+   "N": 436874,
+   "D": 7,
+   "score_of_unused": 10.97
+  },
+  {
+   "slot": "(T, a, 1)",
+   "N": 218601,
+   "D": 8,
+   "score_of_unused": 10.15
+  },
+  {
+   "slot": "(T, a, 2)",
+   "N": 218583,
+   "D": 54,
+   "score_of_unused": 8.3
+  },
+  {
+   "slot": "(V, a, resourceArn)",
+   "N": 212367,
+   "D": 491,
+   "score_of_unused": 6.07
+  },
+  {
+   "slot": "(T, a, 3)",
+   "N": 187217,
+   "D": 459,
+   "score_of_unused": 6.01
+  },
+  {
+   "slot": "(V, a, resource)",
+   "N": 5339,
+   "D": 1,
+   "score_of_unused": 8.18
+  },
+  {
+   "slot": "(T, a, 4)",
+   "N": 895,
+   "D": 1,
+   "score_of_unused": 6.39
+  },
+  {
+   "slot": "(V, a, resourceARN)",
+   "N": 895,
+   "D": 1,
+   "score_of_unused": 6.39
+  },
+  {
+   "slot": "(V, a, resourceType)",
+   "N": 3490,
+   "D": 1,
+   "score_of_unused": 7.75
+  },
+  {
+   "slot": "(V, a, resourceId)",
+   "N": 3490,
+   "D": 2,
+   "score_of_unused": 7.24
+  }
+ ]
+}

@@ -1,0 +1,28 @@
+{
+ "_comment": "The aggregation scripts were written to turn original identity names into public ones and to shift times. On the released files both steps are the identity.",
+ "nhis": {
+  "admin-sso-role": "admin-sso-role",
+  "analytics-lambda-role": "analytics-lambda-role",
+  "apigw-logs-role": "apigw-logs-role",
+  "app-platform-role": "app-platform-role",
+  "backend-codedeploy-role": "backend-codedeploy-role",
+  "ec2-instance-role": "ec2-instance-role",
+  "ecs-task-exec-role": "ecs-task-exec-role",
+  "logproc-lambda-role": "logproc-lambda-role",
+  "marketplace-lambda-role": "marketplace-lambda-role",
+  "marketplace-resolve-role-1": "marketplace-resolve-role-1",
+  "marketplace-resolve-role-test": "marketplace-resolve-role-test",
+  "monitoring-role-rds": "monitoring-role-rds",
+  "secaudit-admin": "secaudit-admin",
+  "secaudit-role": "secaudit-role",
+  "secaudit-role-b": "secaudit-role-b",
+  "service-role-autoscaling": "service-role-autoscaling",
+  "service-role-devopsguru": "service-role-devopsguru",
+  "service-role-ecs": "service-role-ecs",
+  "service-role-eks": "service-role-eks",
+  "service-role-elb": "service-role-elb",
+  "service-role-rds": "service-role-rds",
+  "service-role-sso": "service-role-sso"
+ },
+ "time_shift_seconds": 0
+}
