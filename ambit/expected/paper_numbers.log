@@ -373,5 +373,4 @@ ignored, events the policy allows) and on who issues change calls are computed f
 
 Not recomputable from the released files:
   Sec. IV, Finding 5: volume of one identity varies by more than an order of magnitude from day to day (paper: several identities). a reading of Figure 2(b), not a number
-  Sec. VI-A, Baselines: tuning budget of each learned baseline per seed (paper: about six GPU-hours). results/ holds the per-event scores of the baselines, not their training or tuning logs
   Sec. VI-F, Attack scores admitted: size of the foreign-target set (paper: 200). the size of the set is a constant of ladder_online4.py and is not written to online4.json

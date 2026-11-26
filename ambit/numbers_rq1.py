@@ -43,10 +43,7 @@ WITHIN = 0.95                                        # within-action: at least t
 WORDS = ["zero", "one", "two", "three", "four", "five", "six", "seven", "eight", "nine", "ten"]
 
 # Numbers of the scope that the files in results/ cannot give: (where, what, paper, reason)
-UNAVAILABLE = [
-    ("Sec. VI-A, Baselines", "tuning budget of each learned baseline per seed", "about six GPU-hours",
-     "results/ holds the per-event scores of the baselines, not their training or tuning logs"),
-]
+UNAVAILABLE = []
 
 
 def RAW(r):
